@@ -26,7 +26,7 @@ const WhoWeAre = () => {
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full">
         {/* Top-left label */}
-        <div className="absolute top-32 left-0">
+        <div className="absolute top-56 left-0">
           <h1 className="text-3xl font-light tracking-wide text-gray-300">
             Who we are -
           </h1>
