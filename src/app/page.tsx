@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title:
-    "Weularity - Premier Full-Service Digital Agency in Gurugram | Web Design & Digital Marketing",
+    "Weularity - Premier Full-Service Digital Agency in Jammu | Web Design & Digital Marketing",
   description:
     "Transform your business with Weularity, the leading digital agency in Gurugram. We create stunning modern websites, powerful web applications, and drive results through strategic digital marketing.",
   keywords: [
