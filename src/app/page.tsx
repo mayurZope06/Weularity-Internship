@@ -1,6 +1,12 @@
 import HeroSection from "@/components/HeroSection";
 import WhoWeAre from "@/components/WhoWeAre";
-import ProjectsCarousel from "@/components/ProjectsCarousel"
+import ProjectsCarousel from "@/components/ProjectsCarousel";
+import Successful from "@/components/Successful";
+import Navbar from "@/components/Navbar";
+import Services from "@/components/Services";
+import Partners from "@/components/Partners";
+import Review from "@/components/Review";
+import BlogSection from "@/components/BlogSection";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -86,12 +92,17 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-
   return (
     <div>
+      <Navbar />
       <HeroSection />
-      <WhoWeAre/>
-      <ProjectsCarousel/>
+      <WhoWeAre />
+      <Successful />
+      <ProjectsCarousel />
+      <Services />
+      <Partners />
+      <Review />
+      <BlogSection />
     </div>
   );
 }

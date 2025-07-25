@@ -114,11 +114,11 @@ export default function HeroSection() {
         </section>
 
         {/* Main Content with proper semantic structure */}
-        <div className="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between h-full px-6 lg:px-16 py-8 lg:py-0">
+        <div className="relative z-10   flex flex-col lg:flex-row lg:items-center lg:justify-between h-full px-6 lg:px-22 py-8 lg:py-0">
           {/* Main Title Section */}
-          <header className="flex-1 max-w-4xl mt-16 lg:mt-0">
+          <header className="flex-1   max-w-4xl mt-16 lg:mt-0">
             <div className="overflow-hidden">
-              <h1 className="text-white font-normal leading-[0.85] lg:leading-[0.9] md:tracking-[-0.5rem] tracking-tighter">
+              <h1 className="text-white  font-normal mt-34 lg:mt-0 leading-[0.85] lg:leading-[0.9] md:tracking-[-0.5rem] tracking-tighter">
                 <motion.div
                   className="text-4xl sm:text-5xl md:text-6xl lg:text-8xl xl:text-9xl"
                   initial={{ y: 100, opacity: 0 }}
@@ -132,7 +132,7 @@ export default function HeroSection() {
                   FULL-SERVICE
                 </motion.div>
 
-                <div className="flex items-center text-4xl sm:text-5xl md:text-6xl lg:text-8xl xl:text-9xl overflow-hidden">
+                <div className="flex items-center  text-4xl sm:text-5xl md:text-6xl lg:text-8xl xl:text-9xl overflow-hidden">
                   <motion.div
                     className="h-[2px] bg-white mr-4 lg:mr-8"
                     initial={{ width: 0 }}
@@ -175,9 +175,9 @@ export default function HeroSection() {
           </header>
 
           {/* Subtitle Section */}
-          <section className="flex-1 flex flex-col items-start lg:items-end justify-start lg:justify-center max-w-md mt-8 lg:mt-0">
+          <section className="flex-1 flex  flex-col items-start lg:items-end justify-start lg:justify-center max-w-md mt-8 lg:mt-0">
             <motion.p
-              className="text-white text-lg lg:text-xl font-light leading-relaxed text-left lg:text-right mb-8 lg:mb-12"
+              className="text-white  text-lg lg:text-xl font-light leading-relaxed text-left lg:text-left mb-8 lg:mb-12"
               initial={{ x: 0, y: 30, opacity: 0 }}
               animate={{ x: 0, y: 0, opacity: 1 }}
               transition={{
@@ -210,7 +210,7 @@ export default function HeroSection() {
                 <span className="mr-2" aria-hidden="true">
                   →
                 </span>
-                Contact Us
+                Get Started
               </button>
             </motion.div>
           </section>
@@ -218,7 +218,7 @@ export default function HeroSection() {
 
         {/* Bottom Left - Location with Real Time */}
         <motion.div
-          className="absolute bottom-8 left-6 lg:left-16 z-10"
+          className="absolute bottom-8  left-6 lg:left-22 z-10"
           initial={{ y: 30, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{
@@ -229,20 +229,20 @@ export default function HeroSection() {
           role="status"
           aria-label="Current location and time"
         >
-          <div className="flex items-center text-white text-sm">
+          <div className="flex  items-center text-white text-sm">
             <div
               className="w-2 h-2 bg-green-500 rounded-full mr-3 animate-pulse"
               aria-hidden="true"
             ></div>
             <time dateTime={new Date().toISOString()}>
-              Jammu, {currentTime}
+              India, {currentTime}
             </time>
           </div>
         </motion.div>
 
         {/* Bottom Right - Scroll Indicator */}
         <motion.div
-          className="absolute bottom-8 right-6 lg:right-16 z-10"
+          className="hidden sm:block absolute bottom-8 right-6 lg:right-22 z-10"
           initial={{ y: 30, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
           transition={{
@@ -252,7 +252,7 @@ export default function HeroSection() {
           }}
         >
           <button
-            className="flex flex-col lg:flex-row items-center lg:items-center text-white text-sm cursor-pointer group"
+            className="flex flex-col lg:flex-row items-center text-white text-sm cursor-pointer group"
             aria-label="Scroll down to view more content"
             onClick={() =>
               window.scrollTo({ top: window.innerHeight, behavior: "smooth" })
