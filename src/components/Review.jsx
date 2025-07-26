@@ -30,70 +30,102 @@ export default function Reviews() {
   const testimonials = [
     {
       quote:
-        "The attention to detail and innovative features have completely transformed our workflow. This is exactly what we've been looking for.",
-      name: "Sarah Chen",
-      designation: "Product Manager at TechFlow",
-      src: "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?q=80&w=3560&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "Working with this team has been an absolute pleasure. Their dedication to excellence is unmatched!",
+      name: "Nirupam Garg",
+      designation: "Owner - YP Gold Spices",
+      src: "/images/nipum.jpg",
     },
     {
       quote:
-        "Implementation was seamless and the results exceeded our expectations. The platform's flexibility is remarkable.",
-      name: "Michael Rodriguez",
-      designation: "CTO at InnovateSphere",
-      src: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "Their ability to transform ideas into reality is remarkable. Their team exceeded our expectations!",
+      name: "Er. Sheetal Gondotra",
+      designation: "Professor GCET Jammu",
+      src: "/images/sheetal.png",
     },
     {
       quote:
-        "This solution has significantly improved our team's productivity. The intuitive interface makes complex tasks simple.",
-      name: "Emily Watson",
-      designation: "Operations Director at CloudScale",
-      src: "https://images.unsplash.com/photo-1623582854588-d60de57fa33f?q=80&w=3540&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "Exceptional service and results. They understood our goals and delivered beyond what we imagined!",
+      name: "Saksham",
+      designation: "UI/UX Designer",
+      src: "/images/saksham.jpg",
     },
     {
       quote:
-        "Outstanding support and robust features. It's rare to find a product that delivers on all its promises.",
-      name: "James Kim",
-      designation: "Engineering Lead at DataPro",
-      src: "https://images.unsplash.com/photo-1636041293178-808a6762ab39?q=80&w=3464&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "Designed a stunning UI/UX that's both eye-catching and super functional—managing users has never been this easy! Amazing",
+      name: "Bhanu Priya",
+      designation: "Owner - The Aesthetic Trove",
+      src: "/images/nopic.png",
     },
     {
       quote:
-        "The scalability and performance have been game-changing for our organization. Highly recommend to any growing business.",
-      name: "Lisa Thompson",
-      designation: "VP of Technology at FutureNet",
-      src: "https://images.unsplash.com/photo-1624561172888-ac93c696e10c?q=80&w=2592&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+        "Weularity's team is a powerhouse of talent and creativity. They brought our vision to life with precision and flair.",
+      name: "Dr. Simmi Dutta",
+      designation: "HOD Computer Science - GCET",
+      src: "/images/simmi.jpg",
+    },
+    // {
+    //   quote:
+    //     "Made my website for cloud kitchen. Their attention to detail and commitment to quality is truly impressive. They are a great team to work with!",
+    //   name: "Vikas Choudhary",
+    //   designation: "Owner of Treat Foods",
+    //   src: "/images/nopic.png",
+    // },
+    // {
+    //   quote: " They have the skills to develop a cutting edge product.",
+    //   name: "Dr. Joyti Mahajan",
+    //   designation: "Professor GCET",
+    //   src: "/images/nopic.png",
+    // },
+    // {
+    //   quote:
+    //     " Bright Team with bright minds. Their attention to detail and commitment to quality is truly impressive. They are a great team to work with! ",
+    //   name: "Er. Neeraj Dubey",
+    //   designation: "Professor GCET",
+    //   src: "/images/nopic.png",
+    // },
+    {
+      quote:
+        "The creativity and professionalism they brought to my project was phenomenal. Highly recommend!",
+      name: "Gayatri Deshpande",
+      designation: "Operations Specialist - Citi India",
+      src: "/images/gport2.png",
     },
   ];
 
   return (
-    <section className="relative bg-black">
-      {/* Animated Heading Section */}
+    <section className="relative bg-black overflow-hidden">
+      {/* Heading Section */}
       <motion.div
-        className="h-[60vh] px-4 md:px-16 flex items-center"
+        className="h-auto md:h-[60vh] px-4 md:px-16 flex items-center py-16 md:py-0"
         variants={staggerContainer}
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.3 }}
       >
-        <div className="flex w-full justify-between px-8 items-start">
+        <div className="flex flex-col md:flex-row w-full justify-between gap-8 px-4 md:px-8">
+          {/* Left Header */}
           <motion.div className="pt-[0.2em]" variants={fadeInUp}>
-            <h2 className="text-base md:text-2xl font-light text-white">
-              Services We Provide -
+            <h2 className="text-sm sm:text-base md:text-2xl font-light text-white">
+              What People Say -
             </h2>
           </motion.div>
 
-          <motion.div className="text-right uppercase" variants={fadeInUp}>
-            <h1 className="text-[12vw] md:text-[6vw] text-left leading-none text-white font-light tracking-tight">
-              Expert Services
+          {/* Right Header */}
+          <motion.div
+            className="uppercase text-left md:text-right"
+            variants={fadeInUp}
+          >
+            <h1 className="text-[10vw] sm:text-[8vw] md:text-[6vw] leading-tight font-light tracking-tight break-words text-white">
+              Real Feedback
             </h1>
-            <h1 className="text-[12vw] md:text-[6vw] leading-none text-white font-light tracking-tight mt-2">
-              To Drive Success
+            <h1 className="text-[10vw] sm:text-[8vw] md:text-[6vw] leading-tight font-light tracking-tight mt-2 break-words text-white">
+              From Real Clients
             </h1>
           </motion.div>
         </div>
       </motion.div>
 
-      {/* Animated Testimonials Section */}
+      {/* Testimonials Section */}
       <motion.div
         variants={fadeInUp}
         initial="hidden"

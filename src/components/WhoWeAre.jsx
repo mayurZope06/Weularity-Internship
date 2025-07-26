@@ -87,7 +87,7 @@ export default function WhoWeAre() {
       </Head>
 
       <motion.section
-        className="bg-black text-white min-h-screen relative overflow-hidden flex items-center"
+        className="bg-black text-white min-h-screen relative overflow-x-hidden flex items-center"
         role="main"
         aria-labelledby="who-we-are-heading"
         variants={containerVariants}
@@ -97,7 +97,7 @@ export default function WhoWeAre() {
         <div className="relative z-10 max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-8 w-full">
           {/* Left label */}
           <motion.div
-            className="absolute md:top-30 top-20 left-4 sm:left-10 text-white text-xl sm:text-2xl font-medium"
+            className="absolute top-20 left-4 right-4 sm:left-10 sm:right-auto text-white text-base sm:text-xl font-medium max-w-full overflow-hidden whitespace-nowrap"
             variants={itemVariants}
           >
             <span>Who we are –</span>
@@ -114,7 +114,7 @@ export default function WhoWeAre() {
             >
               <motion.h1
                 id="who-we-are-heading"
-                className="text-2xl sm:text-3xl md:text-3xl lg:text-5xl font-normal leading-[1.2] tracking-tight"
+                className="text-2xl sm:text-3xl lg:text-5xl font-normal leading-snug tracking-tight max-w-[90vw] break-words"
                 variants={itemVariants}
               >
                 TRANSFORMING YOUR DIGITAL BRAND WITH AN IMPACTFUL DESIGN
@@ -122,7 +122,7 @@ export default function WhoWeAre() {
               </motion.h1>
 
               <motion.p
-                className="text-sm sm:text-base md:text-lg text-[#6F6F6F] font-light"
+                className="text-sm sm:text-base md:text-lg text-[#6F6F6F] font-light max-w-[90vw]"
                 variants={itemVariants}
               >
                 We specialize in transforming your digital brand through

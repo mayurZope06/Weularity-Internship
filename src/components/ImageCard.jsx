@@ -15,7 +15,7 @@ export default function ImageCard({ p }) {
 
   return (
     <motion.div
-      className="relative w-[70vw] sm:w-[50vw] md:w-[35vw] max-w-[500px] md:aspect-[1/1] aspect-[4/5] flex-shrink-0 overflow-hidden rounded-xl group cursor-pointer"
+      className="relative w-[90vw] sm:w-[50vw] md:w-[35vw] max-w-[500px] md:aspect-[1/1] aspect-[4/5] flex-shrink-0 overflow-hidden rounded-sm group cursor-pointer"
       onMouseEnter={() => setIsCardHovered(true)}
       onMouseLeave={() => setIsCardHovered(false)}
       onMouseMove={(e) => {
@@ -53,7 +53,7 @@ export default function ImageCard({ p }) {
         {p.categories.map((cat, idx) => (
           <motion.span
             key={idx}
-            className="bg-black/80 backdrop-blur-sm text-white px-3 py-1.5 rounded-full text-xs md:text-sm font-medium"
+            className="bg-black backdrop-blur-sm text-white px-3 py-1.5 rounded-full text-xs md:text-sm font-medium"
             initial={{ opacity: 0, scale: 0.8 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{

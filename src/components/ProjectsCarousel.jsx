@@ -2,8 +2,8 @@
 import { useRef, useState, useEffect } from "react";
 import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { ArrowRight } from "lucide-react";
-import Image from "next/image";
 import ImageCard from "./ImageCard";
+import * as GiIcons from "react-icons/gi";
 
 export default function ProjectsCarousel() {
   const containerRef = useRef(null);
@@ -54,7 +54,7 @@ export default function ProjectsCarousel() {
       type: "text",
       title: "All Works",
       badge: "10+ Works",
-      icon: "/icon.svg",
+      icon: "GiFallingStar",
       description:
         "Empowering businesses to succeed online through customized web development solutions.",
     },
@@ -71,10 +71,10 @@ export default function ProjectsCarousel() {
             </h1>
           </div>
           <div className="text-left md:text-right">
-            <h1 className="text-[10vw] md:text-[6vw] leading-none text-white font-light tracking-tight">
+            <h1 className="text-2xl md:text-[6vw] leading-none text-white font-light tracking-tight">
               OUR WORK SPEAKS
             </h1>
-            <h1 className="text-[10vw] md:text-[6vw] leading-none text-white font-light tracking-tight mt-2">
+            <h1 className="text-2xl md:text-[6vw] leading-none text-white font-light tracking-tight mt-2">
               LOUDER THAN WORDS
             </h1>
           </div>
@@ -88,21 +88,23 @@ export default function ProjectsCarousel() {
             return <ImageCard key={i} p={p} />;
           }
 
+          const IconComponent = GiIcons[p.icon.trim()];
+
           return (
             <div
               key={i}
-              className="relative w-full aspect-[4/5] overflow-hidden rounded-xl bg-[#1f1f1f] p-6 flex flex-col justify-between"
+              className="relative w-full aspect-[4/5] overflow-hidden rounded-sm bg-[#151517] p-6 flex flex-col justify-between  border border-[#6F6F6F]"
             >
               <div className="absolute top-4 right-4 bg-white text-black text-sm font-semibold px-4 py-2 rounded-full">
                 {p.badge}
               </div>
               <div className="text-white text-4xl mb-4">
-                <Image src={p.icon} alt="Icon" width={40} height={40} />
+                {IconComponent && <IconComponent size={40} />}
               </div>
-              <p className="text-gray-300 text-sm leading-relaxed mb-6">
+              <p className="text-[#6F6F6F] text-sm leading-relaxed mt-42">
                 {p.description}
               </p>
-              <button className="flex items-center gap-2 text-white border border-white px-4 py-2 rounded-full hover:bg-white hover:text-black transition-colors duration-300">
+              <button className="flex items-center gap-2 w-1/2 text-white border border-[#6F6F6F] px-4 py-2 rounded-full hover:bg-white hover:text-black transition-colors duration-300">
                 <ArrowRight className="w-4 h-4" />
                 {p.title}
               </button>
@@ -125,10 +127,12 @@ export default function ProjectsCarousel() {
                 return <ImageCard key={i} p={p} />;
               }
 
+              const IconComponent = GiIcons[p.icon.trim()];
+
               return (
                 <motion.div
                   key={i}
-                  className="relative w-[70vw] sm:w-[50vw] md:w-[35vw] max-w-[500px] aspect-[1/1] flex-shrink-0 overflow-hidden rounded-xl bg-[#1f1f1f] p-6 flex flex-col justify-between"
+                  className="relative w-[70vw] sm:w-[50vw] md:w-[35vw] max-w-[500px] aspect-[1/1] flex-shrink-0 overflow-hidden rounded-xl bg-[#151517] border border-[#6F6F6F] p-6 flex flex-col justify-between"
                   whileHover={{ scale: 1.02 }}
                   transition={{ duration: 0.3 }}
                 >
@@ -136,12 +140,12 @@ export default function ProjectsCarousel() {
                     {p.badge}
                   </div>
                   <div className="text-white text-4xl mb-4">
-                    <Image src={p.icon} alt="Icon" width={40} height={40} />
+                    {IconComponent && <IconComponent size={40} />}
                   </div>
-                  <p className="text-gray-300 text-sm md:text-base leading-relaxed mb-6">
+                  <p className="text-[#6F6F6F] text-sm md:text-base leading-relaxed mt-48">
                     {p.description}
                   </p>
-                  <button className="flex items-center gap-2 text-white border border-white px-4 py-2 rounded-full hover:bg-white hover:text-black transition-colors duration-300">
+                  <button className="flex items-center gap-2 w-1/3 text-white border border-[#6F6F6F] px-4 py-2 rounded-full hover:bg-white hover:text-black transition-colors duration-300">
                     <ArrowRight className="w-4 h-4" />
                     {p.title}
                   </button>

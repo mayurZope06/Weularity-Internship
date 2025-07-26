@@ -7,6 +7,7 @@ import Services from "@/components/Services";
 import Partners from "@/components/Partners";
 import Review from "@/components/Review";
 import BlogSection from "@/components/BlogSection";
+import Footer from "@/components/Footer";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -103,6 +104,7 @@ export default function Home() {
       <Partners />
       <Review />
       <BlogSection />
+      <Footer />
     </div>
   );
 }

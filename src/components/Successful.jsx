@@ -30,18 +30,18 @@ export default function Successful() {
   return (
     <div
       ref={ref}
-      className="w-full min-h-[80vh] bg-black flex items-center justify-center px-4"
+      className="w-full min-h-screen bg-black flex items-center justify-center px-4 py-10"
     >
-      <div className="max-w-7xl w-full flex flex-col lg:flex-row items-center gap-6">
+      <div className="max-w-7xl w-full flex flex-col lg:flex-row items-center gap-8">
         {/* Left Panel - Stats */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="bg-[#151517] text-white p-10 rounded-xl w-full lg:w-[27%] h-[30rem] flex flex-col"
+          className="bg-[#151517] text-white p-6 sm:p-10 rounded-xl w-full lg:w-[27%] flex flex-col h-auto lg:h-[30rem]"
         >
           <div>
-            <h2 className="text-2xl font-normal leading-tight mb-8">
+            <h2 className="text-xl sm:text-2xl font-normal leading-tight mb-16 sm:mb-8">
               Successfully built brands
               <br />
               experience that drives
@@ -51,21 +51,24 @@ export default function Successful() {
           </div>
 
           <div className="mt-auto">
-            <AnimatedNumber value={25} className="text-8xl font-bold" />
-            <p className="text-[#9A9A9A] text-xl font-normal mt-2">
+            <AnimatedNumber
+              value={25}
+              className="text-3xl sm:text-8xl font-bold"
+            />
+            <p className="text-[#9A9A9A] text-lg sm:text-xl font-normal mt-2">
               Successful Project
             </p>
           </div>
         </motion.div>
 
-        {/* Right Panel - Image */}
+        {/* Right Panel - Responsive Image */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, ease: "easeOut", delay: 0.3 }}
-          className="w-full lg:w-[70%] relative"
+          className="w-full lg:w-[70%]"
         >
-          <div className="relative rounded-xl overflow-hidden h-[30rem]">
+          <div className="relative rounded-sm overflow-hidden w-full aspect-[1.88]">
             <Image
               src="/images/img2.webp"
               alt="Workspace"
@@ -74,7 +77,7 @@ export default function Successful() {
               priority
             />
 
-            {/* Curtain reveal animation using motion.div */}
+            {/* Curtain Animation */}
             <motion.div
               initial={{ scaleY: 1 }}
               animate={isInView ? { scaleY: 0 } : { scaleY: 1 }}

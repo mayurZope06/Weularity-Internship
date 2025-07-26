@@ -33,7 +33,7 @@ export default function Services() {
         variants={fadeUp}
         transition={{ duration: 0.8, ease: "easeOut" }}
       >
-        <div className="flex w-full justify-between px-8 items-start">
+        <div className="md:flex space-y-6 md:space-y-0 w-full justify-between px-2  md:px-8 items-start">
           <motion.div className="pt-[0.2em]">
             <h1 className="text-base md:text-2xl font-light text-white">
               Services We Provide -
@@ -41,13 +41,13 @@ export default function Services() {
           </motion.div>
           <div className="text-right uppercase">
             <motion.h1
-              className="text-[12vw] md:text-[6vw] text-left leading-none text-white font-light tracking-tight"
+              className="text-3xl md:text-[6vw] text-left leading-none text-white font-light tracking-tight"
               variants={fadeUp}
             >
               Expert Services
             </motion.h1>
             <motion.h1
-              className="text-[12vw] md:text-[6vw] leading-none text-white font-light tracking-tight mt-2"
+              className="text-3xl md:text-[6vw] text-left leading-none text-white font-light tracking-tight mt-2"
               variants={fadeUp}
             >
               To Drive Success
@@ -69,8 +69,8 @@ export default function Services() {
             className="lg:row-span-1 flex items-center justify-center lg:justify-start"
             variants={fadeUp}
           >
-            <div className="text-white">
-              <div className="text-8xl md:text-9xl font-light leading-none mb-4">
+            <div className="text-white px-2 h-full  w-full ">
+              <div className="text-5xl md:text-9xl font-light leading-none mb-4">
                 90%
               </div>
               <p className="text-lg font-light text-gray-300">
@@ -129,18 +129,18 @@ export default function Services() {
 
           {/* Bottom Right - Button */}
           <motion.div
-            className="lg:col-start-3 lg:row-start-2 flex items-center justify-center"
+            className="lg:col-start-3  lg:row-start-2 flex  md:py-6 items-end justify-center"
             variants={fadeUp}
           >
-            <div className="text-center lg:text-right">
-              <p className="text-gray-400 text-sm mb-6 max-w-xs">
+            <div className="text-center lg:text-left">
+              <p className="text-[#6F6F6F] text-sm mb-6 max-w-xs">
                 Enable businesses to thrive online by delivering tailored web
                 development
               </p>
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="border border-gray-600 hover:border-gray-400 rounded-full px-6 py-3 text-white text-sm transition-colors flex items-center gap-2 mx-auto lg:mx-0"
+                className="border border-[#6F6F6F] hover:border-gray-400 rounded-full px-6 py-3 text-white text-sm transition-colors flex items-center gap-2 mx-auto lg:mx-0"
               >
                 <ArrowRight size={16} />
                 View All Services
