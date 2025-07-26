@@ -1,67 +1,112 @@
 "use client";
+
 import { useRef } from "react";
+import { motion } from "framer-motion";
+import Image from "next/image";
 import AnimatedNumber from "./AnimatedNumber";
+
+const logos = [
+  "/logos/pandit.png",
+  "/logos/aif.png",
+  "/logos/pandit.png",
+  "/logos/cg.png",
+  "/logos/pandit.png",
+  "/logos/aif.png",
+];
 
 export default function Partners() {
   const containerRef = useRef(null);
 
   return (
-    <div
-      ref={containerRef}
-      className="relative bg-black text-white py-24 overflow-hidden"
-    >
-      {/* Header Section */}
-      <div className="px-4 md:px-24 flex  flex-col md:flex-row justify-between gap-12">
-        {/* Left Title */}
-        <div className="pt-1">
-          <h1 className="text-sm sm:text-base md:text-2xl font-light">
-            Our Partners -
-          </h1>
-        </div>
+    <>
+      {/* Background + Stats Section */}
+      <div
+        ref={containerRef}
+        className="relative bg-black text-white py-24 overflow-hidden"
+      >
+        {/* Header Section */}
+        <div className="px-4 md:px-24 flex flex-col md:flex-row justify-between gap-12">
+          {/* Left Title */}
+          <div className="pt-1">
+            <h1 className="text-sm sm:text-base md:text-2xl font-light">
+              Our Partners -
+            </h1>
+          </div>
 
-        {/* Right Text */}
-        <div className="w-full md:w-3/4 text-left md:text-right uppercase">
-          <h1 className="text-[10vw] sm:text-[8vw] md:text-[3vw] leading-tight font-light tracking-tight break-words">
-            Weularity WORKS WITH THE
-          </h1>
-          <h1 className="text-[10vw] sm:text-[8vw] md:text-[3vw] leading-tight font-light tracking-tight break-words mt-2">
-            INDUSTRY&apos;S TOP PLATFORMS.
-          </h1>
+          {/* Right Content */}
+          <div className="w-full md:w-3/4 text-left md:text-right uppercase">
+            <h1 className="text-[10vw] sm:text-[8vw] md:text-[3vw] leading-tight font-light tracking-tight break-words">
+              Weularity WORKS WITH THE
+            </h1>
+            <h1 className="text-[10vw] sm:text-[8vw] md:text-[3vw] leading-tight font-light tracking-tight break-words mt-2">
+              INDUSTRY&apos;S TOP PLATFORMS.
+            </h1>
 
-          {/* Stats */}
-          <div className="mt-10 flex flex-col md:flex-row justify-end items-start md:items-center gap-10 md:gap-20">
-            {/* Stat 1 */}
-            <div className="text-left">
-              <AnimatedNumber
-                value={60}
-                className="text-5xl sm:text-6xl md:text-8xl font-bold"
-              />
-              <p className="text-xs sm:text-sm md:text-base mt-2 font-light">
-                Successful Project
-              </p>
-            </div>
-
-            {/* Divider */}
-            <div className="hidden md:block h-20 w-px bg-white/40" />
-
-            {/* Stat 2 */}
-            <div className="text-left">
-              <div className="flex items-baseline">
+            {/* Stats */}
+            <div className="mt-10 flex flex-col md:flex-row justify-end items-start md:items-center gap-10 md:gap-20">
+              {/* Stat 1 */}
+              <div className="text-left">
                 <AnimatedNumber
-                  value={90}
-                  className="text-5xl sm:text-6xl md:text-8xl font-bold"
+                  value={60}
+                  className="text-5xl text-white sm:text-6xl md:text-8xl font-bold"
                 />
-                <span className="text-2xl sm:text-3xl md:text-6xl font-bold ml-1">
-                  %
-                </span>
+                <p className="text-xs sm:text-sm md:text-base mt-2 font-light">
+                  Successful Project
+                </p>
               </div>
-              <p className="text-xs sm:text-sm md:text-base mt-2 font-light">
-                Client Satisfaction Rate
-              </p>
+
+              {/* Divider */}
+              <div className="hidden md:block h-20 w-px bg-white/40" />
+
+              {/* Stat 2 */}
+              <div className="text-left">
+                <div className="flex items-baseline">
+                  <AnimatedNumber
+                    value={90}
+                    className="text-5xl sm:text-6xl md:text-8xl font-bold"
+                  />
+                  <span className="text-2xl sm:text-3xl md:text-6xl font-bold ml-1">
+                    %
+                  </span>
+                </div>
+                <p className="text-xs sm:text-sm md:text-base mt-2 font-light">
+                  Client Satisfaction Rate
+                </p>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
+
+      {/* Moving Logos Row */}
+      <div className="bg-black   py-10 overflow-hidden">
+        <motion.div
+          className="flex  w-max"
+          initial={{ x: 0 }}
+          animate={{ x: "-50%" }}
+          transition={{
+            repeat: Infinity,
+            repeatType: "loop",
+            duration: 30,
+            ease: "linear",
+          }}
+        >
+          {[...logos, ...logos].map((src, index) => (
+            <div
+              key={index}
+              className="w-[70vw] sm:w-[50vw] bg-black border border-[#262626] md:w-[300px] aspect-[16/9]   overflow-hidden shrink-0"
+            >
+              <Image
+                src={src}
+                alt={`Logo ${index}`}
+                width={600}
+                height={800}
+                className="w-full h-full object-cover"
+              />
+            </div>
+          ))}
+        </motion.div>
+      </div>
+    </>
   );
 }
