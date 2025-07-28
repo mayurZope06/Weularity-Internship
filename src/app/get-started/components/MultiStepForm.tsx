@@ -42,11 +42,10 @@ export default function MultiStepForm() {
 
   const { getValues, setValue } = methods;
 
-  // Fixed: Removed unnecessary getValues dependency and type assertion
   const updateFormData = useMemo(() => {
     return (newData: Partial<FormData>) => {
       Object.entries(newData).forEach(([key, value]) => {
-        setValue(key, value); // Simplified - let TypeScript infer the types
+        setValue(key, value);
       });
     };
   }, [setValue]);
@@ -82,8 +81,12 @@ export default function MultiStepForm() {
     }
   };
 
-  // Fixed: Removed unnecessary step dependency
-  const formData = useMemo(() => getValues(), [getValues]);
+  // FIXED: Add step dependency back to make formData reactive
+  const formData = useMemo(() => {
+    const currentData = getValues();
+    console.log("Current step:", step, "Form data:", currentData); // Debug log
+    return currentData;
+  }, [getValues, step]); // Added step dependency back
 
   return (
     <FormProvider {...methods}>

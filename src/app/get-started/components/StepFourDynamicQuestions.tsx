@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useMemo } from "react";
 import { serviceQuestions } from "../data/questions";
 import { FormData } from "./MultiStepForm";
 
@@ -19,27 +19,40 @@ export default function StepFourDynamicQuestions({
   const [answers, setAnswers] = useState<{ [key: string]: string }>({});
   const [questionsLoaded, setQuestionsLoaded] = useState(false);
 
-  // Get questions for selected services
-  const serviceSpecificQuestions = selectedServices.flatMap(
-    (service) => serviceQuestions[service] || []
-  );
+  // Generate questions based on selected services
+  const allQuestions = useMemo(() => {
+    console.log("Generating questions for services:", selectedServices);
 
-  // Get universal questions
-  const universalQuestions = serviceQuestions["universal"] || [];
+    const serviceSpecificQuestions = selectedServices.flatMap((service) => {
+      const questions = serviceQuestions[service] || [];
+      console.log(`Questions for ${service}:`, questions);
+      return questions;
+    });
 
-  // Combine all questions
-  const allQuestions = [...serviceSpecificQuestions, ...universalQuestions];
+    const universalQuestions = serviceQuestions["universal"] || [];
+    const combined = [...serviceSpecificQuestions, ...universalQuestions];
 
-  // Fixed: Initialize answers from formData with proper type handling
+    console.log("All questions:", combined);
+    return combined;
+  }, [selectedServices]);
+
+  // Reset questions loaded when questions change
+  useEffect(() => {
+    console.log("Questions changed, resetting questionsLoaded");
+    setQuestionsLoaded(false);
+  }, [allQuestions.length]); // Use length to avoid infinite re-renders
+
+  // Initialize answers when questions are available
   useEffect(() => {
     if (allQuestions.length > 0 && !questionsLoaded) {
+      console.log("Initializing answers for", allQuestions.length, "questions");
+
       const initialAnswers: { [key: string]: string } = {};
 
       allQuestions.forEach((_, index) => {
         const fieldName = `dynamic_question_${index}`;
         const fieldValue = formData[fieldName];
 
-        // Fixed: Safely handle both string and string[] types
         if (Array.isArray(fieldValue)) {
           initialAnswers[fieldName] = fieldValue.join(", ");
         } else {
@@ -47,30 +60,28 @@ export default function StepFourDynamicQuestions({
         }
       });
 
+      console.log("Initial answers:", initialAnswers);
       setAnswers(initialAnswers);
       setQuestionsLoaded(true);
     }
-  }, [allQuestions, formData, questionsLoaded]); // Added missing dependencies
+  }, [allQuestions, formData, questionsLoaded]);
 
   const handleInputChange = (index: number, value: string) => {
     const fieldName = `dynamic_question_${index}`;
 
-    // Update local state
     setAnswers((prev) => ({
       ...prev,
       [fieldName]: value,
     }));
 
-    // Update parent form data
     updateFormData({
       [fieldName]: value,
     });
   };
 
   const handleNext = () => {
-    // Ensure all answers are saved before proceeding
     updateFormData(answers);
-    console.log("Moving to step 5 with answers:", answers);
+    console.log("Proceeding to review with answers:", answers);
     nextStep();
   };
 
@@ -78,17 +89,27 @@ export default function StepFourDynamicQuestions({
     <div className="space-y-6">
       <h2 className="text-2xl font-semibold">Let&apos;s get more details</h2>
 
+      {/* Debug info */}
+      <div className="text-sm text-gray-500 bg-gray-100 p-2 rounded">
+        Debug: Services: {selectedServices.join(", ")} | Questions:{" "}
+        {allQuestions.length}
+      </div>
+
       {allQuestions.length === 0 ? (
-        <p className="text-gray-500">
-          No questions available for selected services.
-        </p>
+        <div className="text-center py-8">
+          <p className="text-gray-500">
+            Please go back and select at least one service to see relevant
+            questions.
+          </p>
+        </div>
       ) : (
         <div className="space-y-4">
           {allQuestions.map((question, index) => {
             const fieldName = `dynamic_question_${index}`;
             return (
-              <div key={index}>
-                <label className="block text-sm font-medium mb-1 text-gray-700">
+              <div key={`${question}-${index}`} className="space-y-2">
+                <label className="block text-sm font-medium text-gray-700">
+                  <span className="text-blue-600">Q{index + 1}:</span>{" "}
                   {question}
                 </label>
                 <textarea
@@ -115,7 +136,8 @@ export default function StepFourDynamicQuestions({
         <button
           type="button"
           onClick={handleNext}
-          className="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-colors"
+          disabled={allQuestions.length === 0}
+          className="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
         >
           Next
         </button>
