@@ -34,20 +34,20 @@ export default function ProjectsCarousel() {
   const projects = [
     {
       type: "image",
-      title: "RHRIVE - 2025",
-      img: "images/img1.jpg",
+      title: "ARORA PROJECTS - 2025",
+      img: "images/decor.avif",
       categories: ["Design", "Web Design"],
     },
     {
       type: "image",
-      title: "Q. ARCH - 2025",
-      img: "images/img2.webp",
+      title: "THE AESTHETIC TROVE - 2025",
+      img: "images/aes.avif",
       categories: ["Design", "Web Design"],
     },
     {
       type: "image",
-      title: "RHRIVE - 2025",
-      img: "images/img3.webp",
+      title: "TREATO FOOD - 2025",
+      img: "images/food.avif",
       categories: ["Design"],
     },
     {

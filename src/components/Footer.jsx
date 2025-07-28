@@ -102,8 +102,8 @@ const Footer = () => {
         viewport={{ once: true, margin: "-50px" }}
       >
         <motion.div className="space-y-4" variants={itemVariants}>
-          <h2 className="text-xl font-bold">Nava.Studio</h2>
-          <p>Connect with me:</p>
+          <h2 className="text-xl font-bold">WEULARITY</h2>
+          <p>Connect with us:</p>
           <div className="flex gap-3">
             {["🎨", "📘", "𝕏", "📸"].map((emoji, index) => (
               <motion.button
@@ -175,7 +175,8 @@ const Footer = () => {
             transition={{ delay: 0.2, duration: 0.6 }}
             viewport={{ once: true }}
           >
-            <span className="font-semibold">Email:</span> hello@navastudio.com
+            <span className="font-semibold">Email:</span>{" "}
+            weularity@weularity.com
           </motion.p>
           <motion.p
             initial={{ opacity: 0, x: 20 }}

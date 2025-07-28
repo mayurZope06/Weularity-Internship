@@ -165,12 +165,12 @@ export default function Dropdown({ isOpen, onClose }) {
   ];
 
   const imageMap = {
-    "HOME -": "/images/img1.jpg",
-    "ABOUT US -": "/images/about.jpg",
-    "WORKS -": "/images/works.jpg",
-    "SERVICE -": "/images/service.jpg",
-    "BLOGS -": "/images/blogs.jpg",
-    "CONTACT US -": "/images/contact.jpg",
+    "HOME -": "/images/home.avif",
+    "ABOUT US -": "/images/aboutus.avif",
+    "WORKS -": "/images/work.avif",
+    "SERVICE -": "/images/services.avif",
+    "BLOGS -": "/images/blogs.avif",
+    "CONTACT US -": "/images/contact.avif",
   };
 
   const handleMenuItemHover = (index, isHovering) => {

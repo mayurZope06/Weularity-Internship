@@ -7,11 +7,12 @@ import AnimatedNumber from "./AnimatedNumber";
 
 const logos = [
   "/logos/pandit.png",
-  "/logos/aif.png",
+  "/logos/aifblack.jpg",
   "/logos/pandit.png",
   "/logos/cg.png",
-  "/logos/pandit.png",
-  "/logos/aif.png",
+  "/logos/phoria.jpg",
+  "/logos/icare.jpg",
+  "/logos/gm.jpg",
 ];
 
 export default function Partners() {
@@ -22,10 +23,10 @@ export default function Partners() {
       {/* Background + Stats Section */}
       <div
         ref={containerRef}
-        className="relative bg-black text-white py-24 overflow-hidden"
+        className="relative bg-black  min-h-screen text-white md:py-32 py-24  overflow-hidden"
       >
         {/* Header Section */}
-        <div className="px-4 md:px-24 flex flex-col md:flex-row justify-between gap-12">
+        <div className="px-4 md:px-28 md:py-1 flex flex-col md:flex-row justify-between gap-12">
           {/* Left Title */}
           <div className="pt-1">
             <h1 className="text-sm sm:text-base md:text-2xl font-light">
@@ -35,15 +36,15 @@ export default function Partners() {
 
           {/* Right Content */}
           <div className="w-full md:w-3/4 text-left md:text-right uppercase">
-            <h1 className="text-[10vw] sm:text-[8vw] md:text-[3vw] leading-tight font-light tracking-tight break-words">
+            <h1 className="text-2xl sm:text-3xl md:text-[3vw] leading-tight font-light tracking-tight break-words">
               Weularity WORKS WITH THE
             </h1>
-            <h1 className="text-[10vw] sm:text-[8vw] md:text-[3vw] leading-tight font-light tracking-tight break-words mt-2">
+            <h1 className="text-2xl sm:text-3xl md:text-[3vw] leading-tight font-light tracking-tight break-words ">
               INDUSTRY&apos;S TOP PLATFORMS.
             </h1>
 
             {/* Stats */}
-            <div className="mt-10 flex flex-col md:flex-row justify-end items-start md:items-center gap-10 md:gap-20">
+            <div className="mt-18 flex flex-col md:flex-row justify-end items-start md:items-center gap-10 md:gap-20">
               {/* Stat 1 */}
               <div className="text-left">
                 <AnimatedNumber
@@ -76,36 +77,35 @@ export default function Partners() {
             </div>
           </div>
         </div>
-      </div>
-
-      {/* Moving Logos Row */}
-      <div className="bg-black   py-10 overflow-hidden">
-        <motion.div
-          className="flex  w-max"
-          initial={{ x: 0 }}
-          animate={{ x: "-50%" }}
-          transition={{
-            repeat: Infinity,
-            repeatType: "loop",
-            duration: 30,
-            ease: "linear",
-          }}
-        >
-          {[...logos, ...logos].map((src, index) => (
-            <div
-              key={index}
-              className="w-[70vw] sm:w-[50vw] bg-black border border-[#262626] md:w-[300px] aspect-[16/9]   overflow-hidden shrink-0"
-            >
-              <Image
-                src={src}
-                alt={`Logo ${index}`}
-                width={600}
-                height={800}
-                className="w-full h-full object-cover"
-              />
-            </div>
-          ))}
-        </motion.div>
+        {/* Moving Logos Row */}
+        <div className="bg-black mt-18  py-10 overflow-hidden">
+          <motion.div
+            className="flex w-max"
+            initial={{ x: 0 }}
+            animate={{ x: "-50%" }}
+            transition={{
+              repeat: Infinity,
+              repeatType: "loop",
+              duration: 30,
+              ease: "linear",
+            }}
+          >
+            {[...logos, ...logos].map((src, index) => (
+              <div
+                key={index}
+                className="w-[70vw] sm:w-[50vw] md:w-[300px] aspect-[16/9] bg-black border border-[#262626] overflow-hidden shrink-0"
+              >
+                <Image
+                  src={src}
+                  alt={`Logo ${index}`}
+                  width={600}
+                  height={800}
+                  className="w-full h-full object-cover grayscale brightness-[0.6] hover:grayscale-0 hover:brightness-100 transition duration-300"
+                />
+              </div>
+            ))}
+          </motion.div>
+        </div>
       </div>
     </>
   );

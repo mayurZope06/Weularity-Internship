@@ -1,7 +1,14 @@
 "use client";
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { ArrowRight, Monitor, Smartphone, Palette, Code } from "lucide-react";
+import {
+  ArrowRight,
+  Monitor,
+  Smartphone,
+  Send,
+  Palette,
+  Code,
+} from "lucide-react";
 import FlipCard from "./animata/card/flip-card";
 
 export default function Services() {
@@ -86,19 +93,19 @@ export default function Services() {
           >
             <motion.div variants={fadeUp}>
               <FlipCard
-                icon={Monitor}
-                title="BRANDING"
-                description="We master the art of shaping a unique identity that resonates with audiences and sets a business apart."
-                subtitle="Brand Strategy"
+                icon={Code}
+                title="WEB & APP DEVELOPMENT"
+                description="We build fast, responsive, and scalable websites and applications tailored to your business goals."
+                subtitle="Custom Development"
               />
             </motion.div>
 
             <motion.div variants={fadeUp}>
               <FlipCard
-                icon={Smartphone}
-                title="APP DESIGN"
-                description="We focus on creating user-friendly interfaces and seamless experiences for mobile and desktop applications."
-                subtitle="UI/UX Design"
+                icon={Palette}
+                title="BRANDING & IDENTITY"
+                description="We craft compelling brand visuals and guidelines that define and differentiate your presence."
+                subtitle="Brand Strategy"
               />
             </motion.div>
           </motion.div>
@@ -110,19 +117,19 @@ export default function Services() {
           >
             <motion.div variants={fadeUp}>
               <FlipCard
-                icon={Palette}
-                title="WEB DESIGN"
-                description="Streamline processes. AI-powered HR solutions built for smarter. Adipiscing sagittis diam potenti id convallis"
-                subtitle="Visual Design"
+                icon={Send}
+                title="SOCIAL MEDIA & CONTENT"
+                description="We create and manage engaging content that builds community and drives meaningful interactions."
+                subtitle="Content Strategy"
               />
             </motion.div>
 
             <motion.div variants={fadeUp}>
               <FlipCard
-                icon={Code}
-                title="DEVELOPMENT"
-                description="Turning design concepts into functional software through coding. It includes front-end, back-end, and full-stack d"
-                subtitle="Full Stack"
+                icon={Monitor}
+                title="UI/UX DESIGN"
+                description="We design intuitive and visually striking interfaces that enhance user experience across web and mobile."
+                subtitle="Experience Design"
               />
             </motion.div>
           </motion.div>
