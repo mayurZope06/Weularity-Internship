@@ -3,11 +3,28 @@ import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
+// Define proper interfaces for type safety
+interface FormData {
+  name?: string;
+  email: string;
+  phone?: string;
+  company?: string;
+  services?: string[];
+  budget?: string;
+  [key: string]: unknown; // For dynamic questions
+}
+
+// Remove this unused interface to eliminate the warning
+// interface DynamicQuestion {
+//   key: string;
+//   value: unknown;
+// }
+
 export async function POST(request: NextRequest) {
   console.log("🚀 Form submission started");
 
   try {
-    const formData = await request.json();
+    const formData: FormData = await request.json();
     console.log("📋 Form data received:", {
       name: formData.name,
       email: formData.email,
@@ -36,7 +53,10 @@ export async function POST(request: NextRequest) {
       }
     } catch (userError) {
       console.error("❌ User email error details:", userError);
-      console.error("❌ User email error message:", userError.message);
+      console.error(
+        "❌ User email error message:",
+        (userError as Error).message
+      );
     }
 
     // Send notification email to Weularity
@@ -61,7 +81,10 @@ export async function POST(request: NextRequest) {
       }
     } catch (businessError) {
       console.error("❌ Business email error details:", businessError);
-      console.error("❌ Business email error message:", businessError.message);
+      console.error(
+        "❌ Business email error message:",
+        (businessError as Error).message
+      );
     }
 
     console.log("📊 Email Summary:", {
@@ -89,10 +112,15 @@ export async function POST(request: NextRequest) {
   }
 }
 
-function generateProjectEmail(data: any) {
-  const dynamicQuestions = Object.entries(data)
-    .filter(([key]) => key.startsWith("dynamic_question_"))
-    .map(([key, value]) => `<p><strong>Answer:</strong> ${value}</p>`)
+// Fixed: Removed problematic type predicate
+function generateProjectEmail(data: FormData): string {
+  // Fixed: Simplified filter without type predicate that was causing compilation error
+  const dynamicQuestions: string = Object.entries(data)
+    .filter(([key]: [string, unknown]) => key.startsWith("dynamic_question_"))
+    .map(
+      ([, value]: [string, unknown]): string =>
+        `<p><strong>Answer:</strong> ${value}</p>`
+    )
     .join("");
 
   return `
@@ -130,7 +158,8 @@ function generateProjectEmail(data: any) {
   `;
 }
 
-function generateConfirmationEmail(data: any) {
+// Fixed: Replaced 'any' with proper FormData interface
+function generateConfirmationEmail(data: FormData): string {
   return `
     <!DOCTYPE html>
     <html>
@@ -151,8 +180,8 @@ function generateConfirmationEmail(data: any) {
             <ul>
               <li>📊 Our team will review your requirements</li>
               <li>💡 We'll prepare a detailed proposal</li>
-              <li>📧 You'll receive our response within 24 hours</li>
               <li>📞 We'll schedule a consultation call</li>
+              <li>📧 You'll receive our response within 24 hours</li>
             </ul>
           </div>
           

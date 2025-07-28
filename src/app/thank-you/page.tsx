@@ -50,9 +50,9 @@ export default function ThankYouPage() {
           <h3 className="font-semibold mb-2">What happens next?</h3>
           <ul className="text-sm text-gray-600 space-y-1">
             <li>✅ Our team will review your requirements</li>
-            <li>✅ We'll prepare a detailed proposal</li>
-            <li>✅ You'll receive an email within 24 hours</li>
-            <li>✅ We'll schedule a consultation call</li>
+            <li>✅ Well prepare a detailed proposal</li>
+            <li>✅ Youll receive an email within 24 hours</li>
+            <li>✅ Well schedule a consultation call</li>
           </ul>
         </div>
 

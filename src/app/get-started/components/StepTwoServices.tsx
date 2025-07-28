@@ -3,7 +3,7 @@
 import { useEffect } from "react";
 import { useForm, Controller } from "react-hook-form";
 import { Label } from "@/components/ui/label";
-import { Checkbox } from "@/components/ui/checkbox"; // ✅ Make sure this exists
+import { Checkbox } from "@/components/ui/checkbox";
 import { FormData } from "./MultiStepForm";
 
 const serviceOptions = [
@@ -30,7 +30,7 @@ export default function StepTwoServices({
     control,
     handleSubmit,
     setValue,
-    getValues,
+    // Removed unused getValues to fix the warning
     formState: { errors },
   } = useForm<FormData>({
     defaultValues: {
@@ -58,8 +58,9 @@ export default function StepTwoServices({
         name="services"
         control={control}
         rules={{
-          validate: (value) =>
-            value.length > 0 || "Please select at least one service",
+          // Fixed: Added proper undefined check to prevent TypeScript error
+          validate: (value: string[] | undefined) =>
+            (value && value.length > 0) || "Please select at least one service",
         }}
         render={({ field }) => (
           <div className="space-y-4">
@@ -69,9 +70,10 @@ export default function StepTwoServices({
                   id={option.value}
                   checked={field.value?.includes(option.value)}
                   onCheckedChange={(checked: boolean) => {
+                    const currentValue = field.value || []; // Handle undefined case
                     const newValue = checked
-                      ? [...field.value, option.value]
-                      : field.value.filter((v: string) => v !== option.value);
+                      ? [...currentValue, option.value]
+                      : currentValue.filter((v: string) => v !== option.value);
                     field.onChange(newValue);
                   }}
                 />
@@ -91,13 +93,13 @@ export default function StepTwoServices({
         <button
           type="button"
           onClick={prevStep}
-          className="text-gray-600 border border-gray-400 px-4 py-2 rounded-lg"
+          className="text-gray-600 border border-gray-400 px-4 py-2 rounded-lg hover:bg-gray-50 transition-colors"
         >
           Back
         </button>
         <button
           type="submit"
-          className="bg-black text-white px-4 py-2 rounded-lg"
+          className="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-colors"
         >
           Next
         </button>

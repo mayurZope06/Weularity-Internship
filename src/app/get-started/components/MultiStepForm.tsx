@@ -18,7 +18,7 @@ export interface FormData {
   budget?: string;
   hasDomain?: string;
   targetAudience?: string;
-  [key: string]: any;
+  [key: string]: string | string[] | undefined;
 }
 
 const TOTAL_STEPS = 5;
@@ -42,10 +42,11 @@ export default function MultiStepForm() {
 
   const { getValues, setValue } = methods;
 
+  // Fixed: Removed unnecessary getValues dependency and type assertion
   const updateFormData = useMemo(() => {
     return (newData: Partial<FormData>) => {
       Object.entries(newData).forEach(([key, value]) => {
-        setValue(key as keyof FormData, value);
+        setValue(key, value); // Simplified - let TypeScript infer the types
       });
     };
   }, [setValue]);
@@ -81,7 +82,8 @@ export default function MultiStepForm() {
     }
   };
 
-  const formData = useMemo(() => getValues(), [step]);
+  // Fixed: Removed unnecessary step dependency
+  const formData = useMemo(() => getValues(), [getValues]);
 
   return (
     <FormProvider {...methods}>
@@ -125,7 +127,7 @@ export default function MultiStepForm() {
           <StepFiveReview
             formData={formData}
             prevStep={prevStep}
-            onSubmit={handleFinalSubmit} // Changed from nextStep to onSubmit
+            onSubmit={handleFinalSubmit}
           />
         )}
       </div>

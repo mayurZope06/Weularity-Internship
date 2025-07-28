@@ -30,18 +30,27 @@ export default function StepFourDynamicQuestions({
   // Combine all questions
   const allQuestions = [...serviceSpecificQuestions, ...universalQuestions];
 
-  // Initialize answers from formData only once when questions change
+  // Fixed: Initialize answers from formData with proper type handling
   useEffect(() => {
     if (allQuestions.length > 0 && !questionsLoaded) {
       const initialAnswers: { [key: string]: string } = {};
+
       allQuestions.forEach((_, index) => {
         const fieldName = `dynamic_question_${index}`;
-        initialAnswers[fieldName] = formData[fieldName] || "";
+        const fieldValue = formData[fieldName];
+
+        // Fixed: Safely handle both string and string[] types
+        if (Array.isArray(fieldValue)) {
+          initialAnswers[fieldName] = fieldValue.join(", ");
+        } else {
+          initialAnswers[fieldName] = (fieldValue as string) || "";
+        }
       });
+
       setAnswers(initialAnswers);
       setQuestionsLoaded(true);
     }
-  }, [allQuestions.length]); // Only depend on questions length
+  }, [allQuestions, formData, questionsLoaded]); // Added missing dependencies
 
   const handleInputChange = (index: number, value: string) => {
     const fieldName = `dynamic_question_${index}`;
