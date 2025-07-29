@@ -50,13 +50,15 @@ function ThankYouContent() {
 
     setTimeout(() => {
       if (window.Calendly) {
-        const modalElement = document.querySelector("#calendly-modal-widget");
+        const modalElement = document.querySelector(
+          "#calendly-modal-widget"
+        ) as HTMLElement;
         if (modalElement) {
           modalElement.innerHTML = "";
 
           window.Calendly.initInlineWidget({
             url: "https://calendly.com/weularity/30min",
-            parentElement: modalElement,
+            parentElement: modalElement, // Now properly typed as HTMLElement
             prefill: {
               name: name !== "there" ? name : undefined,
             },
@@ -82,17 +84,6 @@ function ThankYouContent() {
         {/* Header Section - Centered Hero */}
         <div className="container mx-auto px-6 pt-20 pb-16">
           <div className="max-w-4xl mx-auto text-center">
-            {/* Success Animation */}
-            {/* <div className="relative mb-8">
-              <div className="inline-flex items-center justify-center w-28 h-28 bg-gradient-to-r from-green-400 to-emerald-500 rounded-full shadow-2xl shadow-green-500/25 relative">
-                <CheckCircle2
-                  className="w-14 h-14 text-white"
-                  strokeWidth={2.5}
-                />
-                <div className="absolute inset-0 rounded-full bg-gradient-to-r from-green-400 to-emerald-500 animate-ping opacity-20"></div>
-              </div>
-            </div> */}
-
             {/* Hero Text */}
             <div className="space-y-6 mb-12">
               <h1 className="text-5xl md:text-7xl font-light tracking-tight">
@@ -295,7 +286,7 @@ function ThankYouContent() {
         </div>
 
         {/* Bottom Section - Alternative Contact */}
-        <div className=" bg-[#0A0A0A] backdrop-blur-sm">
+        <div className="bg-[#0A0A0A] backdrop-blur-sm">
           <div className="container mx-auto px-6 py-16">
             <div className="max-w-4xl mx-auto text-center">
               <h3 className="text-2xl font-light mb-4">
@@ -308,14 +299,16 @@ function ThankYouContent() {
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center max-w-lg mx-auto">
                 <a
-                  href="mailto:weularity@weularity.com?subject=Urgent: Alternative Meeting Request"
+                  href="mailto:hello@weularity.com?subject=Urgent: Project Inquiry Follow-up"
                   className="flex items-center justify-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 text-white px-6 py-4 rounded-xl hover:bg-white/20 transition-all duration-300 font-medium"
                 >
                   <Mail className="w-5 h-5" />
                   Email Us
                 </a>
                 <a
-                  href="https://wa.me/yourphonenumber?text=Hi! I just submitted a project inquiry and would love to discuss it."
+                  href="https://wa.me/916006594966?text=Hi! I just submitted a project inquiry and would love to discuss it."
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center justify-center gap-3 bg-green-500/20 backdrop-blur-sm border border-green-500/30 text-green-400 px-6 py-4 rounded-xl hover:bg-green-500/30 transition-all duration-300 font-medium"
                 >
                   <MessageCircle className="w-5 h-5" />
@@ -345,11 +338,9 @@ function ThankYouContent() {
               </button>
 
               <div className="flex items-center gap-4 mb-4">
-                <img
-                  src="/images/weularity_logo.jpg"
-                  alt="Weularity"
-                  className="w-14 h-14 rounded-full object-cover border-2 border-white/20 shadow-xl"
-                />
+                <div className="w-14 h-14 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 flex items-center justify-center text-white font-bold text-xl border-2 border-white/20 shadow-xl">
+                  W
+                </div>
                 <div>
                   <h2 className="text-2xl font-light">
                     Book Your Strategy Call
@@ -400,6 +391,7 @@ function ThankYouContent() {
   );
 }
 
+// Enhanced global type declarations
 declare global {
   interface Window {
     Calendly: {
