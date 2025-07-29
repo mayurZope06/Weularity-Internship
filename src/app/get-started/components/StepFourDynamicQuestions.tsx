@@ -1,4 +1,11 @@
 import { useState, useEffect, useMemo } from "react";
+import {
+  ArrowRight,
+  ArrowLeft,
+  MessageSquare,
+  CheckCircle,
+  AlertCircle,
+} from "lucide-react";
 import { serviceQuestions } from "../data/questions";
 import { FormData } from "./MultiStepForm";
 
@@ -21,32 +28,39 @@ export default function StepFourDynamicQuestions({
 
   // Generate questions based on selected services
   const allQuestions = useMemo(() => {
-    console.log("Generating questions for services:", selectedServices);
-
     const serviceSpecificQuestions = selectedServices.flatMap((service) => {
       const questions = serviceQuestions[service] || [];
-      console.log(`Questions for ${service}:`, questions);
-      return questions;
+      return questions.map((q) => ({ question: q, service }));
     });
 
-    const universalQuestions = serviceQuestions["universal"] || [];
-    const combined = [...serviceSpecificQuestions, ...universalQuestions];
+    const universalQuestions = (serviceQuestions["universal"] || []).map(
+      (q) => ({
+        question: q,
+        service: "universal",
+      })
+    );
 
-    console.log("All questions:", combined);
-    return combined;
+    return [...serviceSpecificQuestions, ...universalQuestions];
   }, [selectedServices]);
+
+  // Calculate progress
+  const answeredQuestions = Object.values(answers).filter(
+    (answer) => answer.trim().length > 0
+  ).length;
+  const progressPercentage =
+    allQuestions.length > 0
+      ? (answeredQuestions / allQuestions.length) * 100
+      : 0;
+  const isComplete = answeredQuestions === allQuestions.length;
 
   // Reset questions loaded when questions change
   useEffect(() => {
-    console.log("Questions changed, resetting questionsLoaded");
     setQuestionsLoaded(false);
-  }, [allQuestions.length]); // Use length to avoid infinite re-renders
+  }, [allQuestions.length]);
 
   // Initialize answers when questions are available
   useEffect(() => {
     if (allQuestions.length > 0 && !questionsLoaded) {
-      console.log("Initializing answers for", allQuestions.length, "questions");
-
       const initialAnswers: { [key: string]: string } = {};
 
       allQuestions.forEach((_, index) => {
@@ -60,7 +74,6 @@ export default function StepFourDynamicQuestions({
         }
       });
 
-      console.log("Initial answers:", initialAnswers);
       setAnswers(initialAnswers);
       setQuestionsLoaded(true);
     }
@@ -81,66 +94,229 @@ export default function StepFourDynamicQuestions({
 
   const handleNext = () => {
     updateFormData(answers);
-    console.log("Proceeding to review with answers:", answers);
     nextStep();
   };
 
+  // Get service color for visual distinction
+  const getServiceColor = (service: string) => {
+    const colors = {
+      web_dev: { bg: "from-blue-500/20 to-blue-600/20", text: "text-blue-400" },
+      branding: {
+        bg: "from-purple-500/20 to-purple-600/20",
+        text: "text-purple-400",
+      },
+      marketing: {
+        bg: "from-green-500/20 to-green-600/20",
+        text: "text-green-400",
+      },
+      uiux: {
+        bg: "from-orange-500/20 to-orange-600/20",
+        text: "text-orange-400",
+      },
+      universal: {
+        bg: "from-gray-500/20 to-gray-600/20",
+        text: "text-gray-400",
+      },
+    };
+    return colors[service as keyof typeof colors] || colors.universal;
+  };
+
   return (
-    <div className="space-y-6">
-      <h2 className="text-2xl font-semibold">Let&apos;s get more details</h2>
-
-      {/* Debug info */}
-      <div className="text-sm text-gray-500 bg-gray-100 p-2 rounded">
-        Debug: Services: {selectedServices.join(", ")} | Questions:{" "}
-        {allQuestions.length}
+    <div className="space-y-6 sm:space-y-8 md:px-4 sm:px-0">
+      {" "}
+      {/* Added responsive spacing and padding */}
+      {/* Step Header */}
+      <div className="text-center mb-6 sm:mb-8">
+        <div className="inline-flex items-center gap-2 sm:gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-3 sm:px-4 py-2 mb-4">
+          <span className="text-xs font-medium text-gray-300">Step 4 of 4</span>
+        </div>
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-light text-white mb-3 px-2">
+          Tell Us More About Your Project
+        </h2>
+        <p className="text-base sm:text-lg text-gray-400 font-light px-2">
+          Help us understand your specific needs and requirements
+        </p>
       </div>
-
+      {/* Questions Section */}
       {allQuestions.length === 0 ? (
-        <div className="text-center py-8">
-          <p className="text-gray-500">
+        <div className="text-center py-12 sm:py-16">
+          <div className="w-12 h-12 sm:w-16 sm:h-16 bg-red-500/20 rounded-full flex items-center justify-center mx-auto mb-4">
+            <AlertCircle className="w-6 h-6 sm:w-8 sm:h-8 text-red-400" />
+          </div>
+          <h3 className="text-lg sm:text-xl font-medium text-white mb-2">
+            No Services Selected
+          </h3>
+          <p className="text-gray-400 mb-6 text-sm sm:text-base px-4">
             Please go back and select at least one service to see relevant
             questions.
           </p>
+          <button
+            onClick={prevStep}
+            className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 text-white px-4 sm:px-6 py-2 sm:py-3 rounded-xl hover:bg-white/20 transition-all duration-300 text-sm sm:text-base"
+          >
+            <ArrowLeft className="w-3 h-3 sm:w-4 sm:h-4" />
+            Go Back to Services
+          </button>
         </div>
       ) : (
-        <div className="space-y-4">
-          {allQuestions.map((question, index) => {
+        <div className="space-y-4 sm:space-y-6">
+          {allQuestions.map(({ question, service }, index) => {
             const fieldName = `dynamic_question_${index}`;
+            const currentAnswer = answers[fieldName] || "";
+            const isAnswered = currentAnswer.trim().length > 0;
+            const serviceColor = getServiceColor(service);
+
             return (
-              <div key={`${question}-${index}`} className="space-y-2">
-                <label className="block text-sm font-medium text-gray-700">
-                  <span className="text-blue-600">Q{index + 1}:</span>{" "}
-                  {question}
-                </label>
-                <textarea
-                  className="w-full p-3 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
-                  rows={3}
-                  value={answers[fieldName] || ""}
-                  onChange={(e) => handleInputChange(index, e.target.value)}
-                  placeholder="Please provide your answer..."
-                />
+              <div
+                key={`${question}-${index}`}
+                className={`bg-white/5 border border-white/20 rounded-xl p-4 sm:p-6 transition-all duration-300 ${
+                  isAnswered
+                    ? "border-white/40 bg-white/10"
+                    : "hover:border-white/30"
+                }`}
+              >
+                {/* Question Header */}
+                <div className="flex items-start gap-3 sm:gap-4 mb-3 sm:mb-4">
+                  <div
+                    className={`w-7 h-7 sm:w-8 sm:h-8 bg-gradient-to-r ${serviceColor.bg} rounded-lg flex items-center justify-center flex-shrink-0 mt-1`}
+                  >
+                    <span className="text-xs font-bold text-white">
+                      {index + 1}
+                    </span>
+                  </div>
+
+                  <div className="flex-1">
+                    <div className="flex items-center gap-2 mb-2">
+                      <span
+                        className={`text-xs font-medium px-2 py-1 rounded-full bg-gradient-to-r ${serviceColor.bg} ${serviceColor.text}`}
+                      >
+                        {service === "universal"
+                          ? "General"
+                          : service === "web_dev"
+                            ? "Development"
+                            : service === "branding"
+                              ? "Branding"
+                              : service === "marketing"
+                                ? "Marketing"
+                                : service === "uiux"
+                                  ? "UI/UX"
+                                  : service}
+                      </span>
+                      {isAnswered && (
+                        <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4 text-green-400" />
+                      )}
+                    </div>
+
+                    <label className="block text-sm sm:text-lg font-medium text-white leading-relaxed">
+                      {question}
+                    </label>
+                  </div>
+                </div>
+
+                {/* Answer Input */}
+                <div className="relative">
+                  <textarea
+                    className={`w-full bg-white/5 border ${
+                      isAnswered
+                        ? "border-white/40 focus:border-white/60"
+                        : "border-white/20 focus:border-white/40"
+                    } rounded-xl px-3 sm:px-4 py-3 sm:py-4 text-white placeholder-gray-500 focus:outline-none focus:ring-2 focus:ring-white/10 transition-all duration-300 resize-none text-sm sm:text-base`}
+                    rows={3}
+                    value={currentAnswer}
+                    onChange={(e) => handleInputChange(index, e.target.value)}
+                    placeholder="Share your thoughts, requirements, or any specific details..."
+                  />
+
+                  {/* Character Count */}
+                  <div className="absolute bottom-2 sm:bottom-3 right-2 sm:right-3 text-xs text-gray-500">
+                    {currentAnswer.length} characters
+                  </div>
+                </div>
+
+                {/* Answer Status */}
+                {isAnswered && (
+                  <div className="flex items-center gap-2 mt-3 text-green-400 text-xs sm:text-sm">
+                    <CheckCircle className="w-3 h-3 sm:w-4 sm:h-4" />
+                    <span>Answer provided</span>
+                  </div>
+                )}
               </div>
             );
           })}
         </div>
       )}
-
-      <div className="flex justify-between pt-6">
+      {/* Completion Status */}
+      {allQuestions.length > 0 && (
+        <div
+          className={`p-3 sm:p-4 rounded-xl border transition-all duration-300 ${
+            isComplete
+              ? "bg-green-500/10 border-green-500/20 text-green-400"
+              : "bg-blue-500/10 border-blue-500/20 text-blue-400"
+          }`}
+        >
+          <div className="flex items-center gap-3">
+            {isComplete ? (
+              <CheckCircle className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
+            ) : (
+              <MessageSquare className="w-4 h-4 sm:w-5 sm:h-5 flex-shrink-0" />
+            )}
+            <div>
+              {isComplete ? (
+                <p className="font-medium text-sm sm:text-base">
+                  All questions answered! Ready to proceed.
+                </p>
+              ) : (
+                <p className="font-medium text-sm sm:text-base">
+                  {allQuestions.length - answeredQuestions} question
+                  {allQuestions.length - answeredQuestions !== 1
+                    ? "s"
+                    : ""}{" "}
+                  remaining
+                </p>
+              )}
+              <p className="text-xs mt-1 opacity-80">
+                The more details you provide, the better we can tailor our
+                proposal to your needs.
+              </p>
+            </div>
+          </div>
+        </div>
+      )}
+      {/* Navigation Buttons */}
+      <div className="flex flex-col sm:flex-row justify-between gap-3 sm:gap-4 pt-6 sm:pt-8">
         <button
           type="button"
           onClick={prevStep}
-          className="text-gray-600 border border-gray-400 px-4 py-2 rounded-lg hover:bg-gray-50 transition-colors"
+          className="group inline-flex items-center justify-center gap-2 sm:gap-3 bg-white/10 backdrop-blur-sm border border-white/20 text-white px-6 sm:px-8 py-3 sm:py-4 rounded-xl hover:bg-white/20 transition-all duration-300 font-medium order-2 sm:order-1"
         >
-          Back
+          <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5 group-hover:-translate-x-1 transition-transform duration-300" />
+          <span className="text-sm sm:text-base">Previous Step</span>
         </button>
+
         <button
           type="button"
           onClick={handleNext}
           disabled={allQuestions.length === 0}
-          className="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+          className={`group relative flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-xl font-medium text-base sm:text-lg transition-all duration-300 order-1 sm:order-2 ${
+            allQuestions.length > 0
+              ? "bg-white text-black hover:bg-gray-100 hover:scale-[1.02] shadow-2xl"
+              : "bg-white/10 text-gray-500 cursor-not-allowed"
+          }`}
         >
-          Next
+          <span className="text-sm sm:text-base">Review & Submit</span>
+          <ArrowRight
+            className={`w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 ${
+              allQuestions.length > 0 ? "group-hover:translate-x-1" : ""
+            }`}
+          />
         </button>
+      </div>
+      {/* Form Footer */}
+      <div className="text-center pt-3 sm:pt-4">
+        <p className="text-xs text-gray-500 px-4">
+          Optional questions can be skipped, but detailed answers help us
+          provide better recommendations.
+        </p>
       </div>
     </div>
   );

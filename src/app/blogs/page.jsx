@@ -1,125 +1,79 @@
-"use client";
+// src/app/blogs/page.tsx
+import Link from "next/link";
+import { ArrowUpRight, Clock } from "lucide-react";
 import Image from "next/image";
-import { motion } from "framer-motion";
-
-const allBlogs = [
-  // Add more blogs here or fetch from CMS/API
-  {
-    id: 1,
-    title: "A key advantage lies in its powerful software capabilities.",
-    category: "Web Design",
-    readTime: "05 mins read",
-    date: "March 22, 2025",
-    image: "/images/blog.webp",
-  },
-  {
-    id: 2,
-    title: "Marketing strategies for digital domination.",
-    category: "Marketing",
-    readTime: "06 mins read",
-    date: "April 10, 2025",
-    image: "/images/blog.webp",
-  },
-  {
-    id: 3,
-    title: "Modern app development that scales.",
-    category: "Development",
-    readTime: "07 mins read",
-    date: "May 2, 2025",
-    image: "/images/blog.webp",
-  },
-  {
-    id: 4,
-    title: "SEO is not dead: it's evolving.",
-    category: "SEO",
-    readTime: "04 mins read",
-    date: "May 18, 2025",
-    image: "/images/blog.webp",
-  },
-  {
-    id: 5,
-    title: "Brand identity matters more than ever.",
-    category: "Branding",
-    readTime: "05 mins read",
-    date: "June 1, 2025",
-    image: "/images/blog.webp",
-  },
-  {
-    id: 6,
-    title: "Web animation and user attention.",
-    category: "UX/UI",
-    readTime: "08 mins read",
-    date: "June 12, 2025",
-    image: "/images/blog.webp",
-  },
-];
-
-const cardVariants = {
-  hidden: { opacity: 0, scale: 0.95 },
-  show: {
-    opacity: 1,
-    scale: 1,
-    transition: { duration: 0.6, ease: "easeOut" },
-  },
-};
+import blogs from "./data/blogsData"; // Updated import path for Next.js
 
 export default function BlogPage() {
   return (
-    <main className="bg-[#1e1e1e] text-white min-h-screen">
-      {/* Header */}
-      <section className="flex items-center justify-center min-h-screen px-4">
-        <div className="text-center">
-          <h1 className="text-4xl md:text-6xl font-light uppercase tracking-tight">
-            Recent Articles
-          </h1>
-          <p className="text-lg md:text-2xl text-gray-400 mt-4 max-w-2xl mx-auto">
-            Explore our latest insights in web design, branding, development,
-            and more.
-          </p>
-        </div>
-      </section>
+    <>
+      <section className="bg-[#111111] w-full py-20 px-4 md:px-8 overflow-hidden relative pb-32">
+        <div className="container mx-auto">
+          <h2 className="text-white md:text-sm font-semibold mt-24 text-center">
+            MY BLOGS
+          </h2>
+          <h2
+            className="text-white text-4xl md:text-6xl font-bold mb-20 mt-6 text-center"
+            style={{
+              fontFamily: "MangoGrotesque",
+              fontSize: "clamp(2rem, 16vw, 16vw)",
+            }}
+          >
+            TECH <span className="text-[#707070]">INSIGHTS</span>
+          </h2>
 
-      {/* Blog Cards */}
-      <section className="px-4 md:px-12 py-20">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-          {allBlogs.map((post) => (
-            <motion.div
-              key={post.id}
-              className="text-white"
-              initial="hidden"
-              whileInView="show"
-              variants={cardVariants}
-              viewport={{ once: true }}
-            >
-              <div className="relative overflow-hidden rounded-xl group">
-                <motion.div
-                  whileHover={{ scale: 1.05 }}
-                  transition={{ duration: 0.5 }}
-                  className="w-full h-[250px] overflow-hidden rounded-xl"
-                >
+          {/* Blog Cards */}
+          <div className="grid md:grid-cols-2 max-w-7xl mx-auto gap-10">
+            {blogs.map((blog) => (
+              <Link
+                href={`/blogs/${blog.id}`} // Changed from 'to' to 'href'
+                key={blog.id}
+                className="group overflow-hidden"
+              >
+                <div className="relative w-full h-[400px] overflow-hidden">
+                  {" "}
+                  {/* Fixed height value */}
                   <Image
-                    src={post.image}
-                    alt={post.title}
-                    width={500}
-                    height={300}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                    src={blog.image}
+                    alt={blog.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 768px) 100vw, 50vw"
                   />
-                </motion.div>
-                <div className="absolute top-4 right-4 bg-white text-black text-xs px-4 py-1 rounded-full font-medium shadow-md">
-                  {post.category}
+                  <div className="absolute top-4 left-4 bg-black text-white text-xs px-3 py-1 font-semibold">
+                    {blog.category}
+                  </div>
                 </div>
-              </div>
-              <div className="flex justify-between text-xs text-white/50 mt-4">
-                <span>{post.readTime}</span>
-                <span>{post.date}</span>
-              </div>
-              <h3 className="mt-2 text-lg font-medium leading-snug">
-                {post.title}
-              </h3>
-            </motion.div>
-          ))}
+
+                {/* Info box pulled slightly up */}
+                <div className="bg-[#222222] w-[90%] mx-auto -mt-7 p-6 flex justify-between items-center shadow-lg relative z-10">
+                  <div>
+                    <h3
+                      className="text-white font-extrabold text-lg leading-tight mb-2"
+                      style={{
+                        fontFamily: "Mangogrotesque",
+                        fontSize: "clamp(1.5rem, 3vw, 2rem)", // Adjusted for better responsiveness
+                      }}
+                    >
+                      {blog.title}
+                    </h3>
+                    <div className="flex items-center gap-2 text-[#AEAEAE] text-sm">
+                      <Clock className="w-4 h-4 text-white" />
+                      <span>
+                        Reading Time:{" "}
+                        <span className="text-white">{blog.readingTime}</span>
+                      </span>
+                    </div>
+                  </div>
+                  <div className="w-10 h-10 rounded-full bg-[#3E3E3E] border border-white flex items-center justify-center group-hover:bg-white transition-colors duration-300">
+                    <ArrowUpRight className="w-5 h-5 text-white group-hover:text-black transition-colors duration-300" />
+                  </div>
+                </div>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
-    </main>
+    </>
   );
 }

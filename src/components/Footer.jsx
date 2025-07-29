@@ -2,6 +2,17 @@
 "use client";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import Link from "next/link";
+import {
+  FaInstagram,
+  FaLinkedinIn,
+  FaTwitter,
+  FaDiscord,
+  FaPhone,
+  FaEnvelope,
+  FaMapMarkerAlt,
+  FaArrowRight,
+} from "react-icons/fa";
 
 const Footer = () => {
   // Animation variants
@@ -91,6 +102,13 @@ const Footer = () => {
         >
           LET&apos;S WORK TOGETHER
         </motion.h1>
+        <Link
+          href="/get-started"
+          className="group inline-flex items-center gap-3 bg-white text-black px-8 py-4 mt-4 rounded-full font-medium hover:bg-gray-100 transition-all duration-300 shadow-2xl hover:scale-105"
+        >
+          <span>Start Your Project</span>
+          <FaArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
+        </Link>
       </motion.div>
 
       {/* Footer Content */}

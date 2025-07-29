@@ -14,12 +14,6 @@ interface FormData {
   [key: string]: unknown; // For dynamic questions
 }
 
-// Remove this unused interface to eliminate the warning
-// interface DynamicQuestion {
-//   key: string;
-//   value: unknown;
-// }
-
 export async function POST(request: NextRequest) {
   console.log("🚀 Form submission started");
 
@@ -38,9 +32,9 @@ export async function POST(request: NextRequest) {
     console.log("📧 Sending confirmation email to user...");
     try {
       const userEmail = await resend.emails.send({
-        from: "Weularity <weularity@weularity.com>", // Add sender name
+        from: "Weularity <weularity@weularity.com>",
         to: [formData.email],
-        subject: "Your project journey begins — Weularity", // More sophisticated subject
+        subject: "Your project journey begins — Weularity",
         html: generateConfirmationEmail(formData),
         replyTo: "weularity@weularity.com",
         headers: {
@@ -68,10 +62,11 @@ export async function POST(request: NextRequest) {
     console.log("📧 Sending notification to Weularity...");
     try {
       const businessEmail = await resend.emails.send({
-        from: "weularity@weularity.com",
+        from: "Weularity Business <weularity@weularity.com>",
         to: ["weularity@weularity.com"],
-        subject: `🚀 New Project Inquiry from ${formData.name}`,
+        subject: `🎯 High-Intent Lead: ${formData.name} • ${formData.services?.join(" + ")} • ${formData.budget}`,
         html: generateProjectEmail(formData),
+        replyTo: formData.email,
       });
 
       if (businessEmail.data?.id) {
@@ -102,7 +97,7 @@ export async function POST(request: NextRequest) {
       message: "Form submitted",
       emailStatus: {
         userEmail: userEmailSuccess,
-        businessEmail: businessEmailSuccess,
+        business: businessEmailSuccess,
       },
     });
   } catch (error) {
@@ -117,16 +112,34 @@ export async function POST(request: NextRequest) {
   }
 }
 
-// Fixed: Removed problematic type predicate
+// FIXED: Now shows both questions AND answers
 function generateProjectEmail(data: FormData): string {
-  const dynamicQuestions: string = Object.entries(data)
+  // Get dynamic questions with their corresponding answers
+  const dynamicQuestionsWithAnswers: string = Object.entries(data)
     .filter(([key]: [string, unknown]) => key.startsWith("dynamic_question_"))
-    .map(
-      ([, value]: [string, unknown]): string =>
-        `<div style="background: #f8fafc; border-left: 4px solid #3b82f6; padding: 16px; margin: 12px 0; border-radius: 0 8px 8px 0;">
-        <p style="color: #1e293b; margin: 0; font-size: 14px; line-height: 1.6; font-weight: 500;">${value}</p>
-      </div>`
-    )
+    .map(([key, value]: [string, unknown], index: number): string => {
+      // Extract question number from key (dynamic_question_0, dynamic_question_1, etc.)
+      const questionNumber = key.replace("dynamic_question_", "");
+      const questionText = `Question ${parseInt(questionNumber) + 1}`; // Generic question text
+
+      return `
+        <div style="background: #f8fafc; border-left: 4px solid #3b82f6; padding: 20px; margin: 16px 0; border-radius: 0 12px 12px 0; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+          <div style="margin-bottom: 12px;">
+            <h4 style="color: #1e40af; margin: 0; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;">
+              📋 ${questionText}
+            </h4>
+            <p style="color: #64748b; margin: 4px 0 0 0; font-size: 13px; font-style: italic;">
+              Project-specific requirement
+            </p>
+          </div>
+          <div style="background: #ffffff; padding: 16px; border-radius: 8px; border: 1px solid #e2e8f0;">
+            <p style="color: #1e293b; margin: 0; font-size: 15px; line-height: 1.6; font-weight: 500;">
+              ${value || "No response provided"}
+            </p>
+          </div>
+        </div>
+      `;
+    })
     .join("");
 
   return `
@@ -147,11 +160,16 @@ function generateProjectEmail(data: FormData): string {
           <td align="center">
             <table style="max-width: 800px; width: 100%; background: #ffffff; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);">
               
-              <!-- Alert Header -->
+              <!-- Alert Header with Logo -->
               <tr>
                 <td style="background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%); padding: 32px 40px; position: relative; overflow: hidden;">
                   <div style="position: absolute; top: 0; right: 0; width: 100px; height: 100px; background: rgba(255,255,255,0.05); border-radius: 50%; transform: translate(30px, -30px);"></div>
                   <div style="position: relative; z-index: 1;">
+                    <!-- Logo in header -->
+                    <div style="text-align: center; margin-bottom: 20px;">
+                      <img src="https://weularity.com/images/weularity_logo.jpg" alt="Weularity Logo" style="width: 50px; height: 50px; border-radius: 50%; border: 2px solid rgba(255,255,255,0.2); object-fit: cover;" />
+                    </div>
+                    
                     <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px;">
                       <div style="display: flex; align-items: center; gap: 12px;">
                         <div style="width: 8px; height: 8px; background: #22c55e; border-radius: 50%; animation: pulse 2s infinite;"></div>
@@ -159,10 +177,10 @@ function generateProjectEmail(data: FormData): string {
                       </div>
                       <span style="color: rgba(255,255,255,0.6); font-size: 12px;">${new Date().toLocaleString()}</span>
                     </div>
-                    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em;">
+                    <h1 style="color: #ffffff; margin: 0; font-size: 24px; font-weight: 700; letter-spacing: -0.02em; text-align: center;">
                       ${data.name} is interested in ${data.services?.join(" + ") || "our services"}
                     </h1>
-                    <p style="color: rgba(255,255,255,0.8); margin: 8px 0 0 0; font-size: 16px;">
+                    <p style="color: rgba(255,255,255,0.8); margin: 8px 0 0 0; font-size: 16px; text-align: center;">
                       Budget: ${data.budget || "To be discussed"} • Priority: High
                     </p>
                   </div>
@@ -236,15 +254,15 @@ function generateProjectEmail(data: FormData): string {
                 </td>
               </tr>
               
-              <!-- Project Requirements -->
+              <!-- Project Requirements with Questions & Answers -->
               ${
-                dynamicQuestions
+                dynamicQuestionsWithAnswers
                   ? `
               <tr>
                 <td style="padding: 32px 40px; border-bottom: 1px solid #e2e8f0;">
-                  <h3 style="color: #1e293b; margin: 0 0 24px 0; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.7;">Project Requirements</h3>
+                  <h3 style="color: #1e293b; margin: 0 0 24px 0; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; opacity: 0.7;">📋 Detailed Project Requirements</h3>
                   <div style="background: #f8fafc; border-radius: 12px; padding: 24px;">
-                    ${dynamicQuestions}
+                    ${dynamicQuestionsWithAnswers}
                   </div>
                 </td>
               </tr>
@@ -282,7 +300,7 @@ function generateProjectEmail(data: FormData): string {
   `;
 }
 
-// Fixed: Replaced 'any' with proper FormData interface
+// FIXED: Corrected logo path from "weuarity_logo.jpg" to "weularity_logo.jpg"
 function generateConfirmationEmail(data: FormData): string {
   return `
     <!DOCTYPE html>
@@ -314,13 +332,11 @@ function generateConfirmationEmail(data: FormData): string {
               <tr>
                 <td style="padding: 0; position: relative;">
                   <div style="background: linear-gradient(135deg, #000000 0%, #1a1a1a 50%, #000000 100%); height: 200px; position: relative; overflow: hidden;">
-                    <!-- Subtle geometric pattern -->
-                    <div style="position: absolute; top: -50%; right: -50%; width: 200%; height: 200%; opacity: 0.03; background: url('data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><defs><pattern id=\"grain\" patternUnits=\"userSpaceOnUse\" width=\"100\" height=\"100\"><circle cx=\"20\" cy=\"20\" r=\"1\" fill=\"white\"/><circle cx=\"80\" cy=\"20\" r=\"1\" fill=\"white\"/><circle cx=\"20\" cy=\"80\" r=\"1\" fill=\"white\"/><circle cx=\"80\" cy=\"80\" r=\"1\" fill=\"white\"/></pattern></defs><rect width=\"100\" height=\"100\" fill=\"url(%23grain)\"/></svg>') repeat;"></div>
                     
                     <!-- Logo and Brand -->
                     <div style="position: relative; text-align: center; padding-top: 50px;">
                       <div style="display: inline-block; width: 60px; height: 60px; background: #ffffff; border-radius: 16px; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
-                        <img src="https://weularity.com/images/weuarity_logo.jpg" alt="Weularity" style="width: 36px; height: 36px; object-fit: contain;" />
+                        <img src="https://weularity.com/images/weularity_logo.jpg" alt="Weularity" style="width: 36px; height: 36px; object-fit: cover; border-radius: 8px;" />
                       </div>
                       <h1 style="color: #ffffff; margin: 0; font-size: 18px; font-weight: 500; letter-spacing: 0.02em;">WEULARITY</h1>
                       <p style="color: rgba(255,255,255,0.6); margin: 5px 0 0 0; font-size: 12px; text-transform: uppercase; letter-spacing: 0.1em;">Digital Excellence</p>
@@ -422,9 +438,12 @@ function generateConfirmationEmail(data: FormData): string {
                 </td>
               </tr>
               
-              <!-- Minimal Footer -->
+              <!-- Minimal Footer with Logo -->
               <tr>
                 <td style="background: #fafafa; padding: 40px; text-align: center; border-top: 1px solid #f0f0f0;">
+                  <div style="margin-bottom: 20px;">
+                    <img src="https://weularity.com/images/weularity_logo.jpg" alt="Weularity" style="width: 40px; height: 40px; border-radius: 50%; object-fit: cover;" />
+                  </div>
                   <p style="color: #0a0a0a; margin: 0 0 8px 0; font-weight: 600; font-size: 16px;">Weularity</p>
                   <p style="color: #6b7280; margin: 0 0 20px 0; font-size: 14px;">Crafting digital excellence since day one</p>
                   

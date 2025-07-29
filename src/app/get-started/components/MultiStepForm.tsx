@@ -73,8 +73,8 @@ export default function MultiStepForm() {
         throw new Error("Submission failed");
       }
 
-      // Redirect to thank you page
-      router.push("/thank-you");
+      // UPDATED: Redirect with user's name for personalization
+      router.push("/thank-you?name=" + encodeURIComponent(data.name || ""));
     } catch (error) {
       console.error("Submission error:", error);
       throw error;
@@ -90,7 +90,7 @@ export default function MultiStepForm() {
 
   return (
     <FormProvider {...methods}>
-      <div className="bg-white p-6 shadow-xl rounded-2xl transition-all duration-500">
+      <div className=" p-0 md:p-6  rounded-2xl transition-all duration-500">
         {step === 1 && (
           <StepOneContact
             formData={formData}

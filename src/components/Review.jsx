@@ -55,6 +55,13 @@ export default function Reviews() {
     },
     {
       quote:
+        " Their team was professional, responsive, and delivered a high-quality website that exceeded my expectations. I highly recommend them for any web development needs!",
+      name: "Vikas Choudhary",
+      designation: "Owner - JVGbedeckers",
+      src: "/images/vikasjvg.webp",
+    },
+    {
+      quote:
         "Their ability to transform ideas into reality is remarkable. Their team exceeded our expectations!",
       name: "Er. Sheetal Gondotra",
       designation: "Professor GCET Jammu",
@@ -69,10 +76,10 @@ export default function Reviews() {
     },
     {
       quote:
-        "Designed a stunning UI/UX that's both eye-catching and super functional—managing users has never been this easy! Amazing",
-      name: "Bhanu Priya",
-      designation: "Owner - The Aesthetic Trove",
-      src: "/images/nopic.png",
+        "Weaularity  provided exceptional website services! Their team was professional, responsive, and delivered a high-quality website that exceeded my expectations. I highly recommend them for any web development needs!",
+      name: "Vikas Choudhary",
+      designation: "Owner - Treato Foods",
+      src: "/images/vikastreato.webp",
     },
     {
       quote:
@@ -130,7 +137,7 @@ export default function Reviews() {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.3 }}
-        className="flex flex-col  items-center justify-center text-center py-24 px-6"
+        className="flex flex-col  items-center justify-center text-center  py-24 px-6"
       >
         {/* Big Quote Icon */}
         <motion.div
@@ -141,39 +148,40 @@ export default function Reviews() {
         >
           <QuoteIcon />
         </motion.div>
+        <div className="w-full  max-w-4xl h-[280px] md:h-[320px] flex items-center justify-center">
+          {/* Quote Carousel */}
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={testimonial.name}
+              initial={{ opacity: 0, y: 30 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -30 }}
+              transition={{ duration: 0.6 }}
+              className="max-w-4xl"
+            >
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold mb-8">
+                {testimonial.quote}
+              </h2>
 
-        {/* Quote Carousel */}
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={testimonial.name}
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -30 }}
-            transition={{ duration: 0.6 }}
-            className="max-w-4xl"
-          >
-            <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold mb-8">
-              {testimonial.quote}
-            </h2>
-
-            {/* Person Info */}
-            <div className="flex items-center justify-center gap-4">
-              <Image
-                src={testimonial.src}
-                alt={testimonial.name}
-                width={64}
-                height={64}
-                className="rounded-full w-16 h-16 object-cover"
-              />
-              <div className="text-left">
-                <p className="font-semibold text-lg">{testimonial.name}</p>
-                <p className="text-sm text-gray-400">
-                  {testimonial.designation}
-                </p>
+              {/* Person Info */}
+              <div className="flex items-center justify-center gap-4">
+                <Image
+                  src={testimonial.src}
+                  alt={testimonial.name}
+                  width={64}
+                  height={64}
+                  className="rounded-full w-16 h-16 object-cover"
+                />
+                <div className="text-left">
+                  <p className="font-semibold text-lg">{testimonial.name}</p>
+                  <p className="text-sm text-gray-400">
+                    {testimonial.designation}
+                  </p>
+                </div>
               </div>
-            </div>
-          </motion.div>
-        </AnimatePresence>
+            </motion.div>
+          </AnimatePresence>
+        </div>
       </motion.div>
     </section>
   );

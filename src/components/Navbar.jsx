@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import { motion } from "framer-motion";
 import Dropdown from "./Dropdown";
 
 const Navbar = () => {
@@ -28,11 +29,33 @@ const Navbar = () => {
     };
   }, []);
 
+  // Animated Hamburger Component
+  const AnimatedHamburger = () => (
+    <div className="w-6 h-6 flex flex-col justify-center items-center relative">
+      <motion.div
+        className="absolute w-6 h-0.5 bg-white origin-center"
+        animate={{
+          rotate: isMenuOpen ? 45 : 0,
+          y: isMenuOpen ? 0 : -3,
+        }}
+        transition={{ duration: 0.3, ease: "easeInOut" }}
+      />
+      <motion.div
+        className="absolute w-6 h-0.5 bg-white origin-center"
+        animate={{
+          rotate: isMenuOpen ? -45 : 0,
+          y: isMenuOpen ? 0 : 3,
+        }}
+        transition={{ duration: 0.3, ease: "easeInOut" }}
+      />
+    </div>
+  );
+
   return (
     <>
-      {/* NAVBAR */}
+      {/* NAVBAR - Higher z-index to stay above dropdown */}
       <nav
-        className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
+        className={`fixed top-0 left-0 w-full z-[60] transition-all duration-300 ${
           scrolled ? "backdrop-blur-sm bg-black/10" : "bg-transparent"
         }`}
       >
@@ -46,15 +69,13 @@ const Navbar = () => {
           <div className="hidden md:flex items-center gap-4">
             <button
               onClick={toggleMenu}
-              className="flex items-center w-[130px] gap-2 bg-[#151517] text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-neutral-900 transition"
+              className="flex items-center w-[130px] gap-3 bg-[#151517] text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-neutral-900 transition-all duration-300 relative z-[61]"
             >
-              <span className="text-xl mx-auto font-bold">
-                {isMenuOpen ? "×" : "="}
-              </span>
-              Menu
+              <AnimatedHamburger />
+              <span>Menu</span>
             </button>
 
-            <button className="flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-sm font-semibold hover:bg-gray-200 transition">
+            <button className="flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61]">
               <span className="text-xl">→</span> Get Started
             </button>
           </div>
@@ -63,27 +84,25 @@ const Navbar = () => {
           <div className="flex md:hidden items-center gap-3">
             <button
               onClick={toggleMenu}
-              className="flex items-center justify-center w-11 h-11 bg-[#151517] text-white rounded-full hover:bg-neutral-900 transition"
+              className="flex items-center justify-center w-11 h-11 bg-[#151517] text-white rounded-full hover:bg-neutral-900 transition-all duration-300 relative z-[61]"
             >
-              <span className="text-2xl font-bold">
-                {isMenuOpen ? "×" : "="}
-              </span>
+              <AnimatedHamburger />
             </button>
 
-            <button className="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition">
+            <button className="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61]">
               <span className="text-xl">→</span> Get Started
             </button>
           </div>
         </div>
       </nav>
 
-      {/* Dropdown Navigation */}
+      {/* Dropdown Navigation - Lower z-index */}
       <Dropdown isOpen={isMenuOpen} onClose={closeMenu} />
 
-      {/* Overlay for mobile */}
+      {/* Overlay for mobile - Even lower z-index */}
       {isMenuOpen && (
         <div
-          className="fixed inset-0 bg-black/30 z-30 md:hidden"
+          className="fixed inset-0 bg-black/30 z-[40] md:hidden"
           onClick={closeMenu}
         ></div>
       )}

@@ -268,27 +268,6 @@ export default function Dropdown({ isOpen, onClose }) {
               <ArrowLeft size={16} className="back-btn" />
               <span className="hidden sm:inline">BACK</span>
             </button>
-
-            <div className="flex items-center gap-3">
-              <button
-                onClick={onClose}
-                className="text-gray-400 hover:text-white transition-colors duration-300 p-1"
-                onMouseEnter={() =>
-                  handleButtonHover(
-                    { current: headerRef.current?.querySelector(".close-btn") },
-                    true
-                  )
-                }
-                onMouseLeave={() =>
-                  handleButtonHover(
-                    { current: headerRef.current?.querySelector(".close-btn") },
-                    false
-                  )
-                }
-              >
-                <X size={20} className="close-btn" />
-              </button>
-            </div>
           </div>
 
           <div className="flex flex-col md:flex-row gap-6">

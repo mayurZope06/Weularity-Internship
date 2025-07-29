@@ -84,10 +84,27 @@ export default function WhoWeAre() {
           }}
         />
         <link rel="canonical" href="https://weularity.com" />
+
+        {/* Add critical CSS for instant black background */}
+        <style jsx global>{`
+          html,
+          body,
+          #__next {
+            background-color: #000000 !important;
+            color: white;
+          }
+        `}</style>
       </Head>
+
+      {/* Add immediate black background styles */}
+      <div
+        className="fixed inset-0 bg-black z-[-1]"
+        style={{ backgroundColor: "#000000" }}
+      />
 
       <motion.section
         className="bg-black text-white min-h-screen relative overflow-x-hidden flex items-center"
+        style={{ backgroundColor: "#000000" }} // Inline style for immediate application
         role="main"
         aria-labelledby="who-we-are-heading"
         variants={containerVariants}
