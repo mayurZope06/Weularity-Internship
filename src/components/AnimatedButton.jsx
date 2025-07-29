@@ -77,11 +77,14 @@ export default function AnimatedButton({
   }, []);
 
   return (
-    <div ref={wrapperRef} className="flex items-center cursor-pointer">
+    <div
+      ref={wrapperRef}
+      className="flex items-center cursor-pointer  rounded-full overflow-hidden"
+    >
       {/* Icon Box */}
       <div
         ref={boxRef}
-        className="w-12 h-12 flex items-center justify-center"
+        className="w-12 h-12 flex items-center justify-center border-t border-b border-l border-white rounded-l-full"
         style={{ backgroundColor: iconBg }}
       >
         <FiArrowUpRight className="text-white text-xl" />
@@ -90,7 +93,7 @@ export default function AnimatedButton({
       {/* Text */}
       <a
         href={href}
-        className="h-12 w-[140px] flex items-center text-sm font-light overflow-hidden relative px-6"
+        className="h-12 w-[140px] flex items-center border-t border-b border-r border-white text-sm font-light overflow-hidden relative px-6 rounded-r-full"
         style={{
           backgroundColor: textBg,
           color: textColor,

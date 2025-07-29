@@ -1,14 +1,20 @@
 "use client";
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
+import { usePathname } from "next/navigation"; // Add this import
 import Dropdown from "./Dropdown";
+import Link from "next/link";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const pathname = usePathname(); // Get current pathname
 
   const toggleMenu = () => setIsMenuOpen((prev) => !prev);
   const closeMenu = () => setIsMenuOpen(false);
+
+  // Check if we're on the get-started page
+  const isGetStartedPage = pathname === "/get-started";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -61,12 +67,23 @@ const Navbar = () => {
       >
         <div className="max-w-[85rem] mx-auto px-4 sm:px-6 py-3 flex justify-between items-center">
           {/* Brand */}
-          <div className="text-white text-xl md:text-3xl font-semibold uppercase tracking-tight">
-            Weularity
-          </div>
+          <Link href="/">
+            <div className="text-white text-xl md:text-3xl font-semibold uppercase tracking-tight">
+              Weularity
+            </div>
+          </Link>
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center gap-4">
+            {/* Conditionally render Get Started button */}
+            {!isGetStartedPage && (
+              <Link href="/get-started">
+                <button className="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61]">
+                  <span className="text-xl">→</span> Get Started
+                </button>
+              </Link>
+            )}
+
             <button
               onClick={toggleMenu}
               className="flex items-center w-[130px] gap-3 bg-[#151517] text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-neutral-900 transition-all duration-300 relative z-[61]"
@@ -74,23 +91,24 @@ const Navbar = () => {
               <AnimatedHamburger />
               <span>Menu</span>
             </button>
-
-            <button className="flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61]">
-              <span className="text-xl">→</span> Get Started
-            </button>
           </div>
 
           {/* Mobile Menu */}
           <div className="flex md:hidden items-center gap-3">
+            {/* Conditionally render Get Started button */}
+            {!isGetStartedPage && (
+              <Link href="/get-started">
+                <button className="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61]">
+                  <span className="text-xl">→</span> Get Started
+                </button>
+              </Link>
+            )}
+
             <button
               onClick={toggleMenu}
               className="flex items-center justify-center w-11 h-11 bg-[#151517] text-white rounded-full hover:bg-neutral-900 transition-all duration-300 relative z-[61]"
             >
               <AnimatedHamburger />
-            </button>
-
-            <button className="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61]">
-              <span className="text-xl">→</span> Get Started
             </button>
           </div>
         </div>

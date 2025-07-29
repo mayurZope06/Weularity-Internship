@@ -106,7 +106,7 @@ export default function BlogSection() {
                   <AnimatedButton
                     label="CONTACT US"
                     href="/contact"
-                    iconBg="#222"
+                    iconBg="#000000"
                     textColor="white"
                     textBg="#000"
                   />

@@ -14,6 +14,12 @@ const nextConfig: NextConfig = {
         hostname: "drive.google.com",
         pathname: "/uc",
       },
+      {
+        protocol: "https",
+        hostname: "cdn.prod.website-files.com",
+        port: "",
+        pathname: "/**",
+      },
     ],
   },
 };

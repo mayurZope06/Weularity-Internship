@@ -3,6 +3,8 @@ import Script from "next/script";
 import { Urbanist } from "next/font/google";
 import "./globals.css";
 import { email } from "zod";
+import Footer from "@/components/Footer";
+import Navbar from "@/components/Navbar";
 
 // Urbanist font configuration
 const urbanist = Urbanist({
@@ -496,7 +498,27 @@ export default function RootLayout({
   return (
     <html lang="en-IN" className={`${urbanist.variable}`}>
       <head>
-        {/* Enhanced JSON-LD schemas for India-wide presence */}
+        {/* Your existing head content */}
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link rel="preconnect" href="https://assets.calendly.com" />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="manifest" href="/manifest.json" />
+        <meta name="theme-color" content="#000000" />
+        <meta name="msapplication-TileColor" content="#000000" />
+        <meta name="geo.region" content="IN" />
+        <meta name="geo.placename" content="India" />
+        <meta name="ICBM" content="20.5937, 78.9629" />
+      </head>
+
+      <body className="antialiased">
+        {/* JSON-LD Scripts */}
         <Script
           id="local-business-schema"
           type="application/ld+json"
@@ -521,37 +543,21 @@ export default function RootLayout({
             __html: JSON.stringify(organizationSchema),
           }}
         />
-        {/* Preconnect links */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link rel="preconnect" href="https://assets.calendly.com" />
-        {/* Favicon and app icons */}
-        <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-        <link rel="manifest" href="/manifest.json" />
-        {/* Theme color */}
-        <meta name="theme-color" content="#000000" />
-        <meta name="msapplication-TileColor" content="#000000" />
-        {/* Geographic meta tags for India */}
-        <meta name="geo.region" content="IN" />
-        <meta name="geo.placename" content="India" />
-        <meta name="ICBM" content="20.5937, 78.9629" /> {/* Center of India */}
-      </head>
-      <body className="antialiased">
-        {children}
+
+        {/* Navbar - appears on every page */}
+        <Navbar />
+
+        {/* Main content */}
+        <main>{children}</main>
+
+        {/* Footer - appears on every page */}
+        <Footer />
 
         {/* External scripts */}
         <Script
           src="https://assets.calendly.com/assets/external/widget.js"
           strategy="afterInteractive"
         />
-
-        {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"
           strategy="afterInteractive"

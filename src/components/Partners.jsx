@@ -8,11 +8,12 @@ import AnimatedNumber from "./AnimatedNumber";
 const logos = [
   "/logos/pandit.png",
   "/logos/aifblack.jpg",
+  "/logos/ypgold.png",
+  "/logos/icare.png",
   "/logos/pandit.png",
-  "/logos/cg.png",
-  "/logos/phoria.jpg",
-  "/logos/icare.jpg",
-  "/logos/gm.jpg",
+  "/logos/aifblack.jpg",
+  "/logos/ypgold.png",
+  "/logos/icare.png",
 ];
 
 export default function Partners() {
@@ -23,7 +24,7 @@ export default function Partners() {
       {/* Background + Stats Section */}
       <div
         ref={containerRef}
-        className="relative bg-black  min-h-screen text-white md:py-32 py-24  overflow-hidden"
+        className="relative bg-black min-h-screen text-white md:py-32 py-24 overflow-hidden"
       >
         {/* Header Section */}
         <div className="px-4 md:px-28 md:py-1 flex flex-col md:flex-row justify-between gap-12">
@@ -39,7 +40,7 @@ export default function Partners() {
             <h1 className="text-2xl sm:text-3xl md:text-[3vw] leading-tight font-light tracking-tight break-words">
               Weularity WORKS WITH THE
             </h1>
-            <h1 className="text-2xl sm:text-3xl md:text-[3vw] leading-tight font-light tracking-tight break-words ">
+            <h1 className="text-2xl sm:text-3xl md:text-[3vw] leading-tight font-light tracking-tight break-words">
               INDUSTRY&apos;S TOP PLATFORMS.
             </h1>
 
@@ -77,8 +78,9 @@ export default function Partners() {
             </div>
           </div>
         </div>
-        {/* Moving Logos Row */}
-        <div className="bg-black mt-18  py-10 overflow-hidden">
+
+        {/* Moving Logos Row - Increased gap */}
+        <div className="bg-black mt-32 md:mt-40 lg:mt-48 py-10 overflow-hidden">
           <motion.div
             className="flex w-max"
             initial={{ x: 0 }}
@@ -93,7 +95,7 @@ export default function Partners() {
             {[...logos, ...logos].map((src, index) => (
               <div
                 key={index}
-                className="w-[70vw] sm:w-[50vw] md:w-[300px] aspect-[16/9] bg-black border border-[#262626] overflow-hidden shrink-0"
+                className="w-[45vw] sm:w-[35vw] md:w-[250px] lg:w-[280px] aspect-[16/9] bg-black border border-[#262626] overflow-hidden shrink-0"
               >
                 <Image
                   src={src}
