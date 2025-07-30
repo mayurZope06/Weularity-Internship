@@ -94,12 +94,13 @@ const Navbar = () => {
           </div>
 
           {/* Mobile Menu */}
-          <div className="flex md:hidden items-center gap-3">
+
+          <div className="flex md:hidden items-center gap-3 h-11">
             {/* Conditionally render Get Started button */}
             {!isGetStartedPage && (
               <Link href="/get-started">
-                <button className="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61]">
-                  <span className="text-xl">→</span> Get Started
+                <button className="flex items-center gap-2 bg-white text-black px-3 py-2 rounded-full text-xs font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61] md:px-4 md:py-2 md:text-sm">
+                  <span className="text-lg md:text-xl">→</span> Get Started
                 </button>
               </Link>
             )}

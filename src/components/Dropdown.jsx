@@ -1,10 +1,7 @@
-// components/Dropdown.jsx
 "use client";
 
 import {
-  X,
   ArrowLeft,
-  Menu,
   Instagram,
   MessageCircle,
   Twitter,
@@ -12,6 +9,7 @@ import {
 } from "lucide-react";
 import { useEffect, useState, useRef } from "react";
 import { gsap } from "gsap";
+import Link from "next/link";
 
 export default function Dropdown({ isOpen, onClose }) {
   const dropdownRef = useRef(null);
@@ -20,7 +18,27 @@ export default function Dropdown({ isOpen, onClose }) {
   const headerRef = useRef(null);
   const [hoveredItem, setHoveredItem] = useState(null);
 
-  // Close on escape key
+  // Menu data with label & path
+  const menuItems = [
+    { label: "HOME -", link: "/" },
+    { label: "ABOUT US -", link: "/about" },
+    { label: "WORKS -", link: "/works" },
+    { label: "SERVICES -", link: "/services" },
+    { label: "BLOGS -", link: "/blogs" },
+    { label: "CONTACT US -", link: "/contact" },
+  ];
+
+  // Mapping label to images
+  const imageMap = {
+    "HOME -": "/images/home.avif",
+    "ABOUT US -": "/images/aboutus.avif",
+    "WORKS -": "/images/work.avif",
+    "SERVICE -": "/images/services.avif",
+    "BLOGS -": "/images/blogs.avif",
+    "CONTACT US -": "/images/contact.avif",
+  };
+
+  // Close on Escape
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === "Escape") onClose();
@@ -29,19 +47,16 @@ export default function Dropdown({ isOpen, onClose }) {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [onClose]);
 
-  // GSAP Animations
+  // GSAP animation logic
   useEffect(() => {
     if (isOpen) {
-      // Show dropdown
       gsap.set(dropdownRef.current, {
         y: -100,
         opacity: 0,
         rotationX: -90,
       });
 
-      gsap.set(overlayRef.current, {
-        opacity: 0,
-      });
+      gsap.set(overlayRef.current, { opacity: 0 });
 
       gsap.set(menuItemsRef.current, {
         y: -30,
@@ -54,7 +69,6 @@ export default function Dropdown({ isOpen, onClose }) {
         opacity: 0,
       });
 
-      // Animate in
       const tl = gsap.timeline();
 
       tl.to(overlayRef.current, {
@@ -99,7 +113,6 @@ export default function Dropdown({ isOpen, onClose }) {
       // Hide dropdown
       const tl = gsap.timeline({
         onComplete: () => {
-          // Reset positions for next open
           gsap.set(
             [
               dropdownRef.current,
@@ -155,34 +168,16 @@ export default function Dropdown({ isOpen, onClose }) {
     }
   }, [isOpen]);
 
-  const menuItems = [
-    "HOME -",
-    "ABOUT US -",
-    "WORKS -",
-    "SERVICE -",
-    "BLOGS -",
-    "CONTACT US -",
-  ];
-
-  const imageMap = {
-    "HOME -": "/images/home.avif",
-    "ABOUT US -": "/images/aboutus.avif",
-    "WORKS -": "/images/work.avif",
-    "SERVICE -": "/images/services.avif",
-    "BLOGS -": "/images/blogs.avif",
-    "CONTACT US -": "/images/contact.avif",
-  };
-
+  // Menu item hover animation
   const handleMenuItemHover = (index, isHovering) => {
     const item = menuItemsRef.current[index];
-    const itemKey = menuItems[index];
+    const itemKey = menuItems[index].label;
     if (item) {
       const originalText = item.querySelector(".original-text");
       const hoverText = item.querySelector(".hover-text");
 
       if (isHovering) {
-        setHoveredItem(itemKey); // <-- Set hovered item
-
+        setHoveredItem(itemKey);
         gsap.to(originalText, {
           y: -20,
           opacity: 0,
@@ -196,8 +191,7 @@ export default function Dropdown({ isOpen, onClose }) {
           { y: 0, opacity: 1, duration: 0.4, ease: "power2.out", delay: 0.05 }
         );
       } else {
-        setHoveredItem(null); // <-- Clear hovered item
-
+        setHoveredItem(null);
         gsap.to(hoverText, {
           y: 20,
           opacity: 0,
@@ -216,6 +210,7 @@ export default function Dropdown({ isOpen, onClose }) {
     }
   };
 
+  // Icon hover animation
   const handleButtonHover = (ref, isHovering) => {
     gsap.to(ref.current, {
       scale: isHovering ? 1.1 : 1,
@@ -240,17 +235,17 @@ export default function Dropdown({ isOpen, onClose }) {
       <div
         ref={dropdownRef}
         className="fixed top-0 left-0 w-full min-h-screen z-50 bg-[#151517] text-white 
-             flex flex-col justify-between px-6 py-8 md:px-16 "
+               flex flex-col justify-between px-6 py-8 md:px-16 "
         style={{ transformOrigin: "top center", overflowY: "auto" }}
       >
         <div className="relative p-6 md:p-8">
-          {/* Header with Back and Close Icons */}
+          {/* Header with Back Icon */}
           <div
             ref={headerRef}
             className="flex items-center justify-between mb-8"
           >
             <button
-              className="text-sm flex items-center gap-2 text-gray-400 hover:text-white transition-colors duration-300"
+              className="z-50 relative text-sm flex items-center gap-2 text-gray-400 hover:text-white transition-colors duration-300"
               onClick={onClose}
               onMouseEnter={() =>
                 handleButtonHover(
@@ -264,6 +259,7 @@ export default function Dropdown({ isOpen, onClose }) {
                   false
                 )
               }
+              style={{ zIndex: 60 }} // For even higher z-index above other items
             >
               <ArrowLeft size={16} className="back-btn" />
               <span className="hidden sm:inline">BACK</span>
@@ -276,20 +272,27 @@ export default function Dropdown({ isOpen, onClose }) {
               <ul className="space-y-2 md:space-y-4">
                 {menuItems.map((item, index) => (
                   <li
-                    key={item}
+                    key={item.label}
                     ref={(el) => (menuItemsRef.current[index] = el)}
                     className="cursor-pointer text-xl md:text-2xl font-light transition-colors duration-300 py-3 px-4 rounded-lg"
                     onMouseEnter={() => handleMenuItemHover(index, true)}
                     onMouseLeave={() => handleMenuItemHover(index, false)}
                   >
-                    <div className="relative h-[32px] overflow-hidden flex items-center">
-                      <span className="original-text absolute left-0 top-1/2 -translate-y-1/2 text-gray-300 font-medium whitespace-nowrap">
-                        {item}
-                      </span>
-                      <span className="hover-text absolute left-0 top-1/2 -translate-y-1/2 text-white font-medium whitespace-nowrap opacity-0">
-                        {item}
-                      </span>
-                    </div>
+                    <Link
+                      href={item.link}
+                      className="block w-full h-full"
+                      onClick={onClose} // Optionally close dropdown on link click
+                      scroll={false}
+                    >
+                      <div className="relative h-[32px] overflow-hidden flex items-center">
+                        <span className="original-text absolute left-0 top-1/2 -translate-y-1/2 text-gray-300 font-medium whitespace-nowrap">
+                          {item.label}
+                        </span>
+                        <span className="hover-text absolute left-0 top-1/2 -translate-y-1/2 text-white font-medium whitespace-nowrap opacity-0">
+                          {item.label}
+                        </span>
+                      </div>
+                    </Link>
                   </li>
                 ))}
               </ul>

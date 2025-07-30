@@ -227,9 +227,7 @@ export default function AboutPage() {
                     variants={headingVariants}
                   >
                     TRANSFORMING <strong>DIGITAL LANDSCAPES</strong> SINCE{" "}
-                    <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">
-                      2024
-                    </span>
+                    <strong>2024</strong>
                   </motion.h1>
                 </div>
 
@@ -295,39 +293,57 @@ export default function AboutPage() {
               className="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12"
               variants={containerVariants}
             >
-              <motion.div className="text-center" variants={itemVariants}>
+              <motion.div
+                className="text-center flex flex-col items-center"
+                variants={itemVariants}
+              >
                 <AnimatedNumber
                   value={25}
-                  className="text-4xl md:text-6xl font-bold text-white"
+                  className="text-4xl md:text-6xl font-bold text-white leading-none"
                 />
-                <p className="text-gray-400 mt-2">Projects Completed</p>
+                <p className="text-[#6f6f6f] mt-2 text-center">
+                  Projects Completed
+                </p>
               </motion.div>
 
-              <motion.div className="text-center" variants={itemVariants}>
+              <motion.div
+                className="text-center flex flex-col items-center"
+                variants={itemVariants}
+              >
                 <AnimatedNumber
                   value={5}
-                  className="text-4xl md:text-6xl font-bold text-white"
+                  className="text-4xl md:text-6xl font-bold text-white leading-none"
                 />
-                <p className="text-gray-400 mt-2">Team Members</p>
+                <p className="text-[#6f6f6f] mt-2 text-center">Team Members</p>
               </motion.div>
 
-              <motion.div className="text-center" variants={itemVariants}>
+              <motion.div
+                className="text-center flex flex-col items-center"
+                variants={itemVariants}
+              >
                 <div className="flex items-baseline justify-center">
                   <AnimatedNumber
                     value={90}
-                    className="text-4xl md:text-6xl font-bold text-white"
+                    className="text-4xl md:text-6xl font-bold text-white leading-none"
                   />
                   <span className="text-2xl md:text-4xl font-bold ml-1">%</span>
                 </div>
-                <p className="text-gray-400 mt-2">Client Satisfaction</p>
+                <p className="text-[#6f6f6f] mt-2 text-center">
+                  Client Satisfaction
+                </p>
               </motion.div>
 
-              <motion.div className="text-center" variants={itemVariants}>
+              <motion.div
+                className="text-center flex flex-col items-center"
+                variants={itemVariants}
+              >
                 <AnimatedNumber
                   value={3}
-                  className="text-4xl md:text-6xl font-bold text-white"
+                  className="text-4xl md:text-6xl font-bold text-white leading-none"
                 />
-                <p className="text-gray-400 mt-2">Countries Served</p>
+                <p className="text-[#6f6f6f] mt-2 text-center">
+                  Countries Served
+                </p>
               </motion.div>
             </motion.div>
           </div>
