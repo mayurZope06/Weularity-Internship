@@ -1,9 +1,16 @@
 "use client";
 
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { User, Mail, Phone, Building2, ArrowRight } from "lucide-react";
+
+const EMAIL_API_KEY = process.env.NEXT_PUBLIC_ABSTRACT_EMAIL_API_KEY!;
+const PHONE_API_KEY = process.env.NEXT_PUBLIC_ABSTRACT_PHONE_API_KEY!;
+
+const EMAIL_VALIDATION_URL = "https://emailvalidation.abstractapi.com/v1/";
+const PHONE_VALIDATION_URL = "https://phonevalidation.abstractapi.com/v1/";
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name is required"),
@@ -28,6 +35,8 @@ export default function StepOneContact({
   const {
     register,
     handleSubmit,
+    setError,
+    clearErrors,
     formState: { errors, isValid },
     watch,
   } = useForm<ContactSchema>({
@@ -41,23 +50,102 @@ export default function StepOneContact({
     },
   });
 
-  // Watch all form values for progress indication
+  const [isValidating, setIsValidating] = useState(false);
+
+  // Email validation function
+  async function validateEmail(email: string) {
+    const res = await fetch("/api/validate-email", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ email }),
+    });
+
+    if (!res.ok) {
+      throw new Error("Email validation API error");
+    }
+
+    return await res.json();
+  }
+
+  async function validatePhone(phone: string) {
+    const res = await fetch("/api/validate-phone", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ phone, country: "IN" }), // customize country as needed
+    });
+
+    if (!res.ok) {
+      throw new Error("Phone validation API error");
+    }
+
+    return await res.json();
+  }
+
+  const onSubmit = async (data: ContactSchema) => {
+    setIsValidating(true);
+    clearErrors(["email", "phone"]);
+
+    try {
+      // Validate email
+      const emailResult = await validateEmail(data.email);
+
+      /*
+        Key checks from Abstract API email validation response:
+        - deliverability should be "DELIVERABLE"
+        - is_valid_format.value should be true
+        - (optionally check disposable or spam traps)
+      */
+      if (
+        emailResult.deliverability !== "DELIVERABLE" ||
+        emailResult.is_valid_format?.value === false
+      ) {
+        setError("email", {
+          type: "manual",
+          message:
+            "Email is invalid, don't use fake one. Please enter your real email address.",
+        });
+        setIsValidating(false);
+        return;
+      }
+
+      // Validate phone
+      const phoneResult = await validatePhone(data.phone);
+
+      // Check if phone number is valid
+      if (phoneResult.valid !== true) {
+        setError("phone", {
+          type: "manual",
+          message:
+            "Phone number is invalid. Please enter your real phone number.",
+        });
+        setIsValidating(false);
+        return;
+      }
+
+      // Both valid: update form data & proceed to next step
+      updateFormData(data);
+      nextStep();
+    } catch (error) {
+      console.error("Validation error:", error);
+      // Optionally set a form-level or toast error message here
+    } finally {
+      setIsValidating(false);
+    }
+  };
+
+  // Optional: For progress meter or UI
   const watchedValues = watch();
   const filledFields = Object.values(watchedValues).filter(
     (value) => value && value.length > 0
   ).length;
   const progressPercentage = (filledFields / 4) * 100;
 
-  const onSubmit = (data: ContactSchema) => {
-    console.log("Step 1 submitting data:", data);
-    updateFormData(data);
-    nextStep();
-  };
-
   return (
     <div className="space-y-6 sm:space-y-8 md:px-4 sm:px-0">
-      {" "}
-      {/* Added responsive spacing and padding */}
       {/* Step Header */}
       <div className="text-center mb-6 sm:mb-8">
         <div className="inline-flex items-center gap-2 sm:gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-3 sm:px-4 py-2 mb-4">
@@ -70,7 +158,7 @@ export default function StepOneContact({
           Tell us about yourself and your company
         </p>
       </div>
-      {/* Form */}
+
       <form
         onSubmit={handleSubmit(onSubmit)}
         className="space-y-5 sm:space-y-6"
@@ -93,23 +181,11 @@ export default function StepOneContact({
               } rounded-xl pl-10 sm:pl-12 pr-4 py-3 sm:py-4 text-white placeholder-[#a7a4a4] focus:outline-none focus:ring-2 focus:ring-white/10 transition-all duration-300 text-sm sm:text-base`}
               placeholder="Enter your full name"
               type="text"
+              disabled={isValidating}
             />
           </div>
           {errors.name && (
             <p className="text-red-400 text-xs sm:text-sm flex items-center gap-2 mt-2">
-              <svg
-                className="w-3 h-3 sm:w-4 sm:h-4 flex-shrink-0"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                />
-              </svg>
               {errors.name.message}
             </p>
           )}
@@ -133,23 +209,11 @@ export default function StepOneContact({
               } rounded-xl pl-10 sm:pl-12 pr-4 py-3 sm:py-4 text-white placeholder-[#a7a4a4] focus:outline-none focus:ring-2 focus:ring-white/10 transition-all duration-300 text-sm sm:text-base`}
               placeholder="your.email@example.com"
               type="email"
+              disabled={isValidating}
             />
           </div>
           {errors.email && (
             <p className="text-red-400 text-xs sm:text-sm flex items-center gap-2 mt-2">
-              <svg
-                className="w-3 h-3 sm:w-4 sm:h-4 flex-shrink-0"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                />
-              </svg>
               {errors.email.message}
             </p>
           )}
@@ -173,23 +237,11 @@ export default function StepOneContact({
               } rounded-xl pl-10 sm:pl-12 pr-4 py-3 sm:py-4 text-white placeholder-[#a7a4a4] focus:outline-none focus:ring-2 focus:ring-white/10 transition-all duration-300 text-sm sm:text-base`}
               placeholder="+91 98765 43210"
               type="tel"
+              disabled={isValidating}
             />
           </div>
           {errors.phone && (
             <p className="text-red-400 text-xs sm:text-sm flex items-center gap-2 mt-2">
-              <svg
-                className="w-3 h-3 sm:w-4 sm:h-4 flex-shrink-0"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                />
-              </svg>
               {errors.phone.message}
             </p>
           )}
@@ -213,23 +265,11 @@ export default function StepOneContact({
               } rounded-xl pl-10 sm:pl-12 pr-4 py-3 sm:py-4 text-white placeholder-[#a7a4a4] focus:outline-none focus:ring-2 focus:ring-white/10 transition-all duration-300 text-sm sm:text-base`}
               placeholder="Your Company Name"
               type="text"
+              disabled={isValidating}
             />
           </div>
           {errors.company && (
             <p className="text-red-400 text-xs sm:text-sm flex items-center gap-2 mt-2">
-              <svg
-                className="w-3 h-3 sm:w-4 sm:h-4 flex-shrink-0"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
-                />
-              </svg>
               {errors.company.message}
             </p>
           )}
@@ -239,17 +279,19 @@ export default function StepOneContact({
         <div className="pt-4 sm:pt-6">
           <button
             type="submit"
-            disabled={!isValid}
+            disabled={!isValid || isValidating}
             className={`group relative w-full flex items-center justify-center gap-2 sm:gap-3 px-6 sm:px-8 py-3 sm:py-4 rounded-xl font-medium text-base sm:text-lg transition-all duration-300 ${
-              isValid
+              isValid && !isValidating
                 ? "bg-white text-black hover:bg-gray-100 hover:scale-[1.02] shadow-2xl"
                 : "bg-white/10 text-[#a7a4a4] cursor-not-allowed"
             }`}
           >
-            <span className="text-sm sm:text-base">Continue to Next Step</span>
+            <span className="text-sm sm:text-base">
+              {isValidating ? "Validating..." : "Continue to Next Step"}
+            </span>
             <ArrowRight
               className={`w-4 h-4 sm:w-5 sm:h-5 transition-transform duration-300 ${
-                isValid ? "group-hover:translate-x-1" : ""
+                isValid && !isValidating ? "group-hover:translate-x-1" : ""
               }`}
             />
           </button>
