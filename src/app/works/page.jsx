@@ -8,6 +8,21 @@ import { projects } from "./data/projectData";
 export default function WorkPage() {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [filteredProjects, setFilteredProjects] = useState([]);
+  const [windowWidth, setWindowWidth] = useState(0);
+
+  useEffect(() => {
+    setWindowWidth(window.innerWidth);
+
+    function handleResize() {
+      setWindowWidth(window.innerWidth);
+    }
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
+  // Decide size based on width breakpoint (e.g., 768px)
+  const cardSize = windowWidth < 768 ? "xlarge" : "large";
 
   // Get unique categories
   const categories = [
@@ -49,7 +64,6 @@ export default function WorkPage() {
           {/* Clean Hero Text */}
           <div className="text-center mb-20">
             <div className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-6 py-3 mb-8">
-              <div className="w-2 h-2 bg-green-400 rounded-full"></div>
               <span className="text-sm font-medium">Our Work</span>
             </div>
 
@@ -66,7 +80,7 @@ export default function WorkPage() {
             </p>
 
             {/* CTA Button */}
-            <button className="inline-flex items-center gap-3 bg-white text-black px-8 py-4 rounded-full font-medium hover:bg-gray-100 transition-all duration-300 shadow-2xl hover:scale-105">
+            {/* <button className="inline-flex items-center gap-3 bg-white text-black px-8 py-4 rounded-full font-medium hover:bg-gray-100 transition-all duration-300 shadow-2xl hover:scale-105">
               <span>Start Your Project</span>
               <svg
                 className="w-5 h-5"
@@ -81,7 +95,7 @@ export default function WorkPage() {
                   d="M17 8l4 4m0 0l-4 4m4-4H3"
                 />
               </svg>
-            </button>
+            </button> */}
           </div>
         </div>
       </div>
@@ -109,11 +123,11 @@ export default function WorkPage() {
           </div>
 
           {/* Masonry Grid Layout - Projects align properly */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-2">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-y-8">
             {filteredProjects.map((project, index) => (
               <div key={project.id} className="w-full">
                 {/* Your existing ImageCard component */}
-                <ImageCard p={project} size="large" />
+                <ImageCard p={project} size={cardSize} />
               </div>
             ))}
           </div>

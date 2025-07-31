@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import Head from "next/head";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -22,6 +23,7 @@ const itemVariants = {
 };
 
 export default function WhoWeAre() {
+  const pathname = usePathname();
   return (
     <>
       <Head>
@@ -338,25 +340,27 @@ export default function WhoWeAre() {
                 </p>
               </motion.div>
 
-              <motion.div variants={itemVariants}>
-                <Link href="/about">
-                  <motion.button
-                    className="group inline-flex items-center space-x-3 border border-white/30 hover:border-white/60 px-6 py-3 rounded-full transition-all duration-300 hover:bg-white/5"
-                    aria-label="Learn more about Weularity's services and team"
-                    whileHover={{ scale: 1.05 }}
-                    whileTap={{ scale: 0.95 }}
-                    type="button"
-                  >
-                    <ArrowRight
-                      className="w-5 h-5 group-hover:translate-x-1 transition-transform"
-                      aria-hidden="true"
-                    />
-                    <span className="text-base font-medium tracking-wide">
-                      Discover Our Journey
-                    </span>
-                  </motion.button>
-                </Link>
-              </motion.div>
+              {pathname !== "/about" && (
+                <motion.div variants={itemVariants}>
+                  <Link href="/about">
+                    <motion.button
+                      className="group inline-flex items-center space-x-3 border border-white/30 hover:border-white/60 px-6 py-3 rounded-full transition-all duration-300 hover:bg-white/5"
+                      aria-label="Learn more about Weularity's services and team"
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.95 }}
+                      type="button"
+                    >
+                      <ArrowRight
+                        className="w-5 h-5 group-hover:translate-x-1 transition-transform"
+                        aria-hidden="true"
+                      />
+                      <span className="text-base font-medium tracking-wide">
+                        Discover Our Journey
+                      </span>
+                    </motion.button>
+                  </Link>
+                </motion.div>
+              )}
             </motion.article>
           </div>
         </div>

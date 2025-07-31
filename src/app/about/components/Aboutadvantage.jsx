@@ -102,7 +102,7 @@ const AdvantageSection = () => {
             </div>
 
             {/* Description */}
-            <p className="text-lg text-neutral-500 mt-4 md:mt-0 md:w-[330px] pr-5 md:pr-0">
+            <p className="text-lg text-[#a7a4a4] mt-4 md:mt-0 md:w-[330px] pr-5 md:pr-0">
               {item.description}
             </p>
           </motion.div>

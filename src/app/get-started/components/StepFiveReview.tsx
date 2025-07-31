@@ -56,7 +56,7 @@ export default function StepFiveReview({
     return questions.map((question) => {
       const questionIndex = serviceSpecificQuestions.indexOf(question);
       return {
-        question,
+        question: question.question, // <- only pass the string here
         answer:
           formData[`dynamic_question_${questionIndex}`] || "No answer provided",
       };
@@ -74,7 +74,7 @@ export default function StepFiveReview({
       const questionIndex =
         serviceSpecificQuestions.length + universalQuestions.indexOf(question);
       return {
-        question,
+        question: question.question, // <- only string
         answer:
           formData[`dynamic_question_${questionIndex}`] || "No answer provided",
       };
@@ -86,23 +86,23 @@ export default function StepFiveReview({
     const serviceMap = {
       web_dev: {
         name: "Web & App Development",
-        color: "from-blue-500/20 to-blue-600/20",
-        textColor: "text-blue-400",
+        color: "from-[#31343B] to-[#23272E]",
+        textColor: "text-white",
       },
       branding: {
         name: "Branding & Identity",
-        color: "from-purple-500/20 to-purple-600/20",
-        textColor: "text-purple-400",
+        color: "from-[#23272E] to-[#181A1B]",
+        textColor: "text-white",
       },
       marketing: {
         name: "Digital Marketing & Content",
-        color: "from-green-500/20 to-green-600/20",
-        textColor: "text-green-400",
+        color: "from-[#484B52] to-[#31343B]",
+        textColor: "text-white",
       },
       uiux: {
         name: "UI/UX Design",
-        color: "from-orange-500/20 to-orange-600/20",
-        textColor: "text-orange-400",
+        color: "from-[#585C63] to-[#383B42]",
+        textColor: "text-white",
       },
     };
     return (

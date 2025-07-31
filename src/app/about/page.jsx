@@ -323,7 +323,7 @@ export default function AboutPage() {
               >
                 <div className="flex items-baseline justify-center">
                   <AnimatedNumber
-                    value={90}
+                    value={99}
                     className="text-4xl md:text-6xl font-bold text-white leading-none"
                   />
                   <span className="text-2xl md:text-4xl font-bold ml-1">%</span>

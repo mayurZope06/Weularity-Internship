@@ -16,7 +16,7 @@ export const teamMembers = [
   },
   {
     name: "Rhidya Gupta",
-    role: "Digital Marketing Manager",
+    role: "C0-Founder · Digital Marketing Manager",
     image: "/images/rdhiya1010.png",
     description:
       "I lead digital marketing — blending strategy, creativity, and data to make brands not just show up, but stand out. I love turning ideas into results. ",

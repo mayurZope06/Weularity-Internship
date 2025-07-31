@@ -33,7 +33,7 @@ export default function Dropdown({ isOpen, onClose }) {
     "HOME -": "/images/home.avif",
     "ABOUT US -": "/images/aboutus.avif",
     "WORKS -": "/images/work.avif",
-    "SERVICE -": "/images/services.avif",
+    "SERVICES -": "/images/services.avif",
     "BLOGS -": "/images/blogs.avif",
     "CONTACT US -": "/images/contact.avif",
   };

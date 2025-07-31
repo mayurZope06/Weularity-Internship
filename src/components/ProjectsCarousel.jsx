@@ -4,6 +4,7 @@ import { motion, useScroll, useTransform, useSpring } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import ImageCard from "./ImageCard";
 import * as GiIcons from "react-icons/gi";
+import Link from "next/link";
 
 export default function ProjectsCarousel() {
   const containerRef = useRef(null);
@@ -145,10 +146,12 @@ export default function ProjectsCarousel() {
                   <p className="text-[#6F6F6F] text-sm md:text-base leading-relaxed mt-48">
                     {p.description}
                   </p>
-                  <button className="flex items-center gap-2 w-1/3 text-white border border-[#6F6F6F] px-4 py-2 rounded-full hover:bg-white hover:text-black transition-colors duration-300">
-                    <ArrowRight className="w-4 h-4" />
-                    {p.title}
-                  </button>
+                  <Link href="/works">
+                    <button className="flex items-center gap-2 w-1/3 text-white border border-[#6F6F6F] px-4 py-2 rounded-full hover:bg-white hover:text-black transition-colors duration-300">
+                      <ArrowRight className="w-4 h-4" />
+                      {p.title}
+                    </button>
+                  </Link>
                 </motion.div>
               );
             })}

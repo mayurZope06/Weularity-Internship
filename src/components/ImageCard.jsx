@@ -56,7 +56,7 @@ export default function ImageCard({ p, size = "default" }) {
   const currentTextSizes = textSizes[size] || textSizes.default;
 
   return (
-    <Link href={`/work/${p.id}`} className="block">
+    <Link href={`/works/${p.id}`} className="block">
       <motion.div
         className={`relative ${currentSize} md:aspect-[1/1] aspect-[4/5] flex-shrink-0 overflow-hidden rounded-sm group cursor-pointer`}
         onMouseEnter={() => setIsCardHovered(true)}
@@ -68,7 +68,7 @@ export default function ImageCard({ p, size = "default" }) {
         }}
       >
         <motion.div
-          className="w-full h-full"
+          className={`w-full h-full relative`} // <-- ensure 'relative' is present here!
           animate={isCardHovered ? { scale: 1.08 } : { scale: 1 }}
           transition={{
             duration: 0.6,
