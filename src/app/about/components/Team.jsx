@@ -3,15 +3,9 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import {
-  FaInstagram,
-  FaXTwitter,
-  FaLinkedin,
-  FaYoutube,
-} from "react-icons/fa6";
+import { SOCIALS_CONFIG } from "../data/socialsConfig";
 import { teamMembers } from "../data/teamData";
 
-// Animation variants (with spring bounce)
 const fadeInUp = {
   hidden: { opacity: 0, y: 40 },
   visible: (i) => ({
@@ -28,7 +22,6 @@ export default function Team() {
 
   return (
     <div className="min-h-screen bg-black text-white sm:px-6 md:px-12 py-16 md:py-20 relative overflow-hidden">
-      {/* SEO semantic heading */}
       <motion.h1
         className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-center mb-16 sm:mb-20"
         initial={{ opacity: 0, y: -40 }}
@@ -73,87 +66,41 @@ export default function Team() {
               <p className="text-sm text-[#aaa]" itemProp="jobTitle">
                 {member.role}
               </p>
-
               <nav
                 aria-label={`Social links for ${member.name}`}
                 className="flex gap-4 mt-4 text-lg text-[#777]"
               >
-                {member.socials.instagram && (
-                  <motion.span
-                    whileHover={{ y: -5, color: "#fff" }}
-                    role="link"
-                    tabIndex={0}
-                    onClick={() => openLink(member.socials.instagram)}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        openLink(member.socials.instagram);
-                      }
-                    }}
-                    aria-label="Instagram"
-                    className="cursor-pointer"
-                  >
-                    <FaInstagram />
-                  </motion.span>
-                )}
-                {member.socials.twitter && (
-                  <motion.span
-                    whileHover={{ y: -5, color: "#fff" }}
-                    role="link"
-                    tabIndex={0}
-                    onClick={() => openLink(member.socials.twitter)}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        openLink(member.socials.twitter);
-                      }
-                    }}
-                    aria-label="Twitter"
-                    className="cursor-pointer"
-                  >
-                    <FaXTwitter />
-                  </motion.span>
-                )}
-                {member.socials.linkedin && (
-                  <motion.span
-                    whileHover={{ y: -5, color: "#fff" }}
-                    role="link"
-                    tabIndex={0}
-                    onClick={() => openLink(member.socials.linkedin)}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        openLink(member.socials.linkedin);
-                      }
-                    }}
-                    aria-label="LinkedIn"
-                    className="cursor-pointer"
-                  >
-                    <FaLinkedin />
-                  </motion.span>
-                )}
-                {member.socials.youtube && (
-                  <motion.span
-                    whileHover={{ y: -5, color: "#fff" }}
-                    role="link"
-                    tabIndex={0}
-                    onClick={() => openLink(member.socials.youtube)}
-                    onKeyDown={(e) => {
-                      if (e.key === "Enter" || e.key === " ") {
-                        e.preventDefault();
-                        openLink(member.socials.youtube);
-                      }
-                    }}
-                    aria-label="YouTube"
-                    className="cursor-pointer"
-                  >
-                    <FaYoutube />
-                  </motion.span>
-                )}
+                {Object.entries(member.socials).map(([key, url]) => {
+                  const config = SOCIALS_CONFIG[key];
+                  if (!config || !url || url === "#") return null;
+                  const Icon = config.icon;
+                  return (
+                    <motion.span
+                      key={key}
+                      whileHover={{ y: -5, color: "#fff" }}
+                      role="link"
+                      tabIndex={0}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        openLink(url);
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                          e.preventDefault();
+                          e.stopPropagation();
+                          openLink(url);
+                        }
+                      }}
+                      aria-label={config.label}
+                      className="cursor-pointer"
+                    >
+                      <Icon />
+                    </motion.span>
+                  );
+                })}
               </nav>
             </div>
 
-            {/* Aspect ratio wrapper to maintain image ratio */}
             <div className="relative w-full aspect-[1.1] rounded-b-md overflow-hidden border-t border-[#2a2a2a]">
               <Image
                 src={member.image}

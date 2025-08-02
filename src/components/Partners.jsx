@@ -6,11 +6,9 @@ import Image from "next/image";
 import AnimatedNumber from "./AnimatedNumber";
 
 const logos = [
-  "/logos/pandit.png",
   "/logos/aifblack.jpg",
   "/logos/ypgold.png",
   "/logos/icare.png",
-  "/logos/pandit.png",
   "/logos/aifblack.jpg",
   "/logos/ypgold.png",
   "/logos/icare.png",

@@ -1,8 +1,5 @@
-"use client";
-
 import React from "react";
 import { motion } from "framer-motion";
-import Image from "next/image";
 
 const images = [
   "https://cdn.prod.website-files.com/67c3581ddb64922e2ab65814/67dc04be0470e5703fc3fba2_Rectangle%201000001697.avif",
@@ -42,14 +39,14 @@ const curtainVariants = {
 const Aboutheader = () => {
   return (
     <section
-      className="text-white px-4 md:px-10 py-32"
+      className="text-white px-10 py-32"
       style={{ backgroundColor: "#181818" }}
     >
       {/* Header Section */}
       <div className="max-w-[1300px] mx-auto flex flex-col md:flex-row gap-8">
         <div className="md:w-1/2">
           <motion.h2
-            className="text-2xl md:text-[42px] leading-[40px] md:leading-[56px] uppercase"
+            className="text-3xl md:text-[42px] leading-[40px] md:leading-[56px] uppercase"
             custom={0}
             variants={textRiseVariant}
             initial="hidden"
@@ -71,19 +68,19 @@ const Aboutheader = () => {
             initial="hidden"
             animate="visible"
           >
-            Founded in 2024 -
+            Founded in 2017 -
           </motion.p>
           <motion.p
-            className="text-[#a7a4a4] text-md md:text-xl leading-relaxed"
+            className="text-neutral-500 text-md md:text-xl leading-relaxed "
             custom={2}
             variants={textRiseVariant}
             initial="hidden"
             animate="visible"
           >
-            We&apos;re not just here to build visuals — we&apos;re here to bring
-            visions to life, empower bold ideas, and make brands unforgettable.
-            Every pixel, word, and interaction is crafted with care, intention,
-            and soul. Because we believe when passion leads, impact follows.
+            We’re not just here to build visuals — we’re here to bring visions
+            to life, empower bold ideas, and make brands unforgettable. Every
+            pixel, word, and interaction is crafted with care, intention, and
+            soul. Because we believe when passion leads, impact follows.
           </motion.p>
         </div>
       </div>
@@ -93,20 +90,17 @@ const Aboutheader = () => {
         {images.map((imgSrc, index) => (
           <div
             key={index}
-            className={`w-full md:w-[calc(50%-8px)] overflow-hidden rounded-lg ${
+            className={`w-full md:w-[calc(50%-8px)] h-full overflow-hidden rounded-lg ${
               index === 1 ? "md:mt-17" : ""
             }`}
             style={{ position: "relative" }}
           >
-            <Image
+            <img
               src={imgSrc}
               alt={`Gallery image ${index + 1}`}
-              width={650}
-              height={400}
-              className={`w-full h-auto object-cover transition-transform duration-400 hover:scale-110 rounded-lg ${
+              className={`w-full h-fit object-cover transition-transform duration-400 hover:scale-110 rounded-lg ${
                 index === 4 ? "md:ml-auto md:w-[48%]" : ""
               }`}
-              priority={index < 2} // Prioritize loading of first 2 images
             />
             {/* Curtain Overlay */}
             <motion.div
