@@ -105,16 +105,21 @@ export default function WorkPage() {
         <div className="max-w-7xl mx-auto">
           {/* Category Filter */}
           <div className="flex justify-center mb-16">
-            <div className="inline-flex bg-white/5 backdrop-blur-sm border border-white/10 rounded-full p-2">
+            <div
+              className="inline-flex bg-white/5 backdrop-blur-sm border border-white/10 rounded-full p-2 gap-2 
+                  overflow-x-auto no-scrollbar max-w-full whitespace-nowrap"
+            >
               {categories.map((category) => (
                 <button
                   key={category}
                   onClick={() => setSelectedCategory(category)}
-                  className={`px-6 py-3 rounded-full text-sm font-medium transition-all duration-300 ${
-                    selectedCategory === category
-                      ? "bg-white text-black"
-                      : "text-gray-400 hover:text-white hover:bg-white/10"
-                  }`}
+                  className={`px-4 py-2 rounded-full text-xs sm:text-sm font-medium transition-all duration-300 whitespace-normal
+          ${
+            selectedCategory === category
+              ? "bg-white text-black"
+              : "text-[#a7a4a4] hover:text-white hover:bg-white/10"
+          }`}
+                  style={{ minWidth: "max-content" }} // Ensure button width fits content on very small screens
                 >
                   {category}
                 </button>

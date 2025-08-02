@@ -37,8 +37,8 @@ export const projects = [
         heading: "Client Feedback",
         content:
           "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
-        author: "John Smith",
-        position: "CEO, Weularity",
+        author: "Aman Arora",
+        position: "Owner - Arora Projects",
       },
 
       solution: {
@@ -66,6 +66,286 @@ export const projects = [
       ogImage: "images/blog.webp",
     },
   },
+
+  //aesthetic
+  {
+    id: "the-aesthetic-trove",
+    title: "The Aesthetic Trove ",
+    subtitle: "A Jewelry website .",
+    category: "Web Development",
+    year: "2025",
+    client: "Preeti Sharma",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design"],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/aes.avif",
+      gallery: ["images/blog.webp", "images/blog.webp", "images/blog.webp"],
+      before: "images/blog.webp",
+      after: "images/blog.webp",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "Project Genesis",
+        content:
+          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content:
+          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
+        author: "Preeti Sharma",
+        position: "Owner - The Aesthetic Trove",
+      },
+
+      solution: {
+        heading: "Our Solution",
+        content:
+          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
+      },
+    },
+
+    // Technical details
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    // Links
+    links: {
+      live: "https://weularity.com",
+      github: null, // Private project
+      behance: "https://behance.net/project-link",
+    },
+
+    // SEO
+    seo: {
+      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
+      metaDescription:
+        "Complete brand transformation resulting in 150% lead increase...",
+      ogImage: "images/blog.webp",
+    },
+  },
+
+  //icare
+
+  {
+    id: "icare-centre",
+    title: "iCare Centre Social Media Transformation",
+    subtitle: "A Digital Uplift for a Modern Eye Care Brand",
+    category: "Social Media Management",
+    year: "2024–ongoing",
+    client: "iCare Centre",
+    duration: "Since July 2024",
+    services: ["Social Media Management", "Content Creation", "Brand Strategy"],
+    featured: true,
+
+    images: {
+      hero: "images/icare.jpg",
+      gallery: [
+        "images/icare-1.webp",
+        "images/icare-2.webp",
+        "images/icare-3.webp",
+      ],
+      before: "images/icare-before.webp",
+      after: "images/icare-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "A Digital Uplift for a Modern Eye Care Brand",
+        content:
+          "Starting in July 2024, we partnered with iCare Centre to take their social media from static to strategic. With a focus on authentic, educational content and visually-driven storytelling, we successfully transformed their online presence, growing their follower count from 169 to nearly 3000. The results are a testament to thoughtful strategy, consistency, and deep collaboration with the client.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "iCare Centre needed a strategic overhaul of their social media presence to improve visibility, audience engagement, and brand trust in a medical niche. The goal was to create content that was authentic, educational, and visually appealing while reflecting the doctor’s personal branding.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content:
+          "Working with Rhidya has been an absolute pleasure. As my social media manager, she’s brought a fresh, strategic vision to my page — and the results speak for themselves. The content she curates is not only visually engaging but also deeply informative and aligned with my values as a doctor and fitness enthusiast. She listens, adapts, and always delivers with consistency and creativity. I’ve seen noticeable growth and engagement since she took over, and I couldn’t be more grateful.",
+        author: "Dr. Sanjiv Gupta",
+        position: "Founder, iCare Centre",
+      },
+
+      solution: {
+        heading: "Our Strategy",
+        content:
+          "We began by auditing iCare Centre's existing digital presence and created a content system that builds credibility, personality, and long-term engagement. Our approach included episodic formats like 'Dr. Sanjiv Reacts', 'Dr. Sanjiv Explains', and a conversational podcast series. We produced reels, carousels, stories, and informative graphics tailored for patient education and brand trust. All design and messaging aligned with the doctor's personal brand — expert yet approachable.",
+      },
+    },
+
+    tech: ["Instagram", "Canva", "ChatGPT", "CapCut", "InVideo AI"],
+
+    links: {
+      live: "https://instagram.com/icarecentre",
+      github: null,
+      behance: null,
+    },
+
+    seo: {
+      metaTitle: "iCare Centre Case Study - Social Media Growth by Rhidya",
+      metaDescription:
+        "A strategic, creative approach to social media management grew iCare Centre's Instagram from 169 to 2998 followers in less than a year. See how we did it.",
+      ogImage: "images/icare-og-image.png",
+    },
+  },
+
+  //jvg
+  {
+    id: "jvg-bedeckers",
+    title: "JVGbedeckers",
+    subtitle: "Innovative solutions for modern business growth.",
+    category: "Web Development",
+    year: "2025–ongoing",
+    client: "Vikas Choudhary",
+    duration: "Ongoing",
+    services: ["Web Development", "UI/UX Design"],
+    featured: true,
+
+    images: {
+      hero: "images/jvg.jpg",
+      gallery: [
+        "images/jvgbedeckers-1.webp",
+        "images/jvgbedeckers-2.webp",
+        "images/jvgbedeckers-3.webp",
+      ],
+      before: "images/jvgbedeckers-before.webp",
+      after: "images/jvgbedeckers-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Project Genesis",
+        content:
+          "This ongoing project focuses on creating cutting-edge web solutions that drive scalable growth and enhance user experiences. We emphasize a collaborative approach blending innovation with practical design to deliver measurable impact.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The client required a dynamic and flexible platform that could scale with their evolving business needs, while maintaining a strong brand presence that differentiates them within a competitive landscape.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content:
+          "Their team was professional, responsive, and delivered a high-quality website that exceeded my expectations. I highly recommend them for any web development needs!",
+        author: "Vikas Choudhary",
+        position: "Owner - JVGbedeckers",
+      },
+
+      solution: {
+        heading: "Our Solution",
+        content:
+          "We implemented a modular and scalable web architecture utilizing the latest technologies. Emphasizing user-centric design and performance, we continuously iterate and improve the platform to support the client's growth and evolving requirements.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "React", "Vercel"],
+
+    links: {
+      live: null,
+      github: null,
+      behance: null,
+    },
+
+    seo: {
+      metaTitle:
+        "JVGbedeckers Ongoing Project - Innovative Web Solutions by Team",
+      metaDescription:
+        "Ongoing development project focused on scalable, user-centric web solutions for JVGbedeckers, fostering business growth and modern brand presence.",
+      ogImage: "images/jvgbedeckers-og-image.png",
+    },
+  },
+
+  //gmdigital
+  {
+    id: "gm-digital-freelance-social-media-lead",
+    title: "Freelance Social Media Lead at GM Digital",
+    subtitle: "Creative Leadership Across Multiple Brands",
+    category: "Social Media Management",
+    year: "2024–ongoing",
+    client: "GM Digital",
+    duration: "2024–ongoing",
+    services: ["Creative Direction", "Content Strategy", "Pitch Deck Design"],
+    featured: true,
+
+    images: {
+      hero: "images/gmdigital-hero.jpg",
+      gallery: [
+        "images/gm-digital-1.webp",
+        "images/gm-digital-2.webp",
+        "images/gm-digital-3.webp",
+      ],
+      before: "images/gm-digital-before.webp",
+      after: "images/gm-digital-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Creative Leadership Across Multiple Brands",
+        content:
+          "As a freelance social media manager at GM Digital, I led content execution and client communication across a diverse portfolio including Pro4ia (US-based tech firm), Pandit Roopnauth Ji (spiritual leader), Atlantis (logistics), and GM Digital’s own brand page. My role blended strategy, design, and direct client management to ensure each brand received premium, tailored content that aligned with their voice and business goals.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "Managing multiple brands with distinct voices and audiences while delivering consistently high-quality content and direct client communication demanded top-tier organization, creative direction, and flexibility.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content:
+          "Rhidya has been the backbone of our content and creative operations. Her ability to manage multiple clients, deliver engaging content consistently, and lead with initiative in both design and client meetings makes her an irreplaceable part of the team. She brings not just execution but ideas, direction, and a deep sense of brand understanding.",
+        author: "Gargi Modi",
+        position: "CEO, GM Digital",
+      },
+
+      solution: {
+        heading: "Our Execution Framework",
+        content:
+          "From scheduling and posting to designing pitch decks and generating content strategies, my approach covered the full social media workflow. For each client, I ensured their digital presence was sharp, strategic, and consistent. I created high-conversion visuals — carousels, reels, stories, and static posts — while also being involved in client meetings to understand pain points and convert them into creative solutions. This hands-on, end-to-end involvement led to consistent growth and premium brand positioning across GM Digital’s clients.",
+      },
+    },
+
+    tech: [
+      "Meta Suite",
+      "Canva",
+      "InShot",
+      "Figma",
+      "Google Slides",
+      "ChatGPT",
+    ],
+
+    links: {
+      live: "https://instagram.com/gmdigital.in",
+      github: null,
+      behance: null,
+    },
+
+    seo: {
+      metaTitle: "GM Digital Freelance Social Media Work by Rhidya",
+      metaDescription:
+        "Handled social media for multiple clients under GM Digital — including scheduling, design, client meetings, and growth-focused strategy, And delivered premium digital presence across verticals.",
+      ogImage: "images/gm-digital-og-image.png",
+    },
+  },
+
+  //treato
   {
     id: "treatofood",
     title: "Treato Food ",
@@ -132,72 +412,8 @@ export const projects = [
       ogImage: "images/blog.webp",
     },
   },
-  {
-    id: "the-aesthetic-trove",
-    title: "The Aesthetic Trove ",
-    subtitle: "A Jewelry website .",
-    category: "Web Development",
-    year: "2025",
-    client: "Preeti Sharma",
-    duration: "1 month",
-    services: ["Web Development", "UI/UX Design"],
-    featured: true,
 
-    // Images
-    images: {
-      hero: "images/aes.avif",
-      gallery: ["images/blog.webp", "images/blog.webp", "images/blog.webp"],
-      before: "images/blog.webp",
-      after: "images/blog.webp",
-    },
-
-    // Case Study Content Sections
-    caseStudy: {
-      overview: {
-        heading: "Project Genesis",
-        content:
-          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
-      },
-
-      challenge: {
-        heading: "The Challenge",
-        content:
-          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
-      },
-
-      review: {
-        heading: "Client Feedback",
-        content:
-          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
-        author: "John Smith",
-        position: "CEO, Weularity",
-      },
-
-      solution: {
-        heading: "Our Solution",
-        content:
-          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
-      },
-    },
-
-    // Technical details
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
-
-    // Links
-    links: {
-      live: "https://weularity.com",
-      github: null, // Private project
-      behance: "https://behance.net/project-link",
-    },
-
-    // SEO
-    seo: {
-      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
-      metaDescription:
-        "Complete brand transformation resulting in 150% lead increase...",
-      ogImage: "images/blog.webp",
-    },
-  },
+  //ypgold
   {
     id: "ypgold-spices",
     title: "YP Gold Spices ",
@@ -235,8 +451,8 @@ export const projects = [
         heading: "Client Feedback",
         content:
           "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
-        author: "John Smith",
-        position: "CEO, Weularity",
+        author: "Nirupam Garg",
+        position: "Owner",
       },
 
       solution: {
@@ -262,6 +478,149 @@ export const projects = [
       metaDescription:
         "Complete brand transformation resulting in 150% lead increase...",
       ogImage: "images/blog.webp",
+    },
+  },
+
+  //sunshade
+  {
+    id: "sun-shade-traders-ad-campaign",
+    title: "Ad Campaign & Visual Support for Sun Shade Traders",
+    subtitle: "Boosting Local Visibility Through Targeted Ads",
+    category: "Ads Management ",
+    year: "2024",
+    client: "Sun Shade Traders",
+    duration: "1 month",
+    services: [
+      "Ads",
+      "Visual Design",
+      "Campaign Strategy",
+      "Performance Reporting",
+    ],
+    featured: true,
+
+    images: {
+      hero: "images/sun-shade-hero.jpg",
+      gallery: [
+        "images/sun-shade-1.webp",
+        "images/sun-shade-2.webp",
+        "images/sun-shade-3.webp",
+      ],
+      before: "images/sun-shade-before.webp",
+      after: "images/sun-shade-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Boosting Local Visibility Through Targeted Ads",
+        content:
+          "Sun Shade Traders, a local all-in-one interior and exterior store, approached me for a short-term engagement to enhance their online presence. Over one month, I managed paid ad campaigns and provided graphic design assistance to help them reach a wider local audience and drive footfall to their physical store.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "To rapidly increase in-store visits and brand awareness within a competitive local retail market, leveraging limited campaign time and budget.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content: null,
+        author: null,
+        position: null,
+      },
+
+      solution: {
+        heading: "Our Execution Plan",
+        content:
+          "I began by identifying the key audience demographics and local radius targeting for their Facebook and Instagram ad campaigns. I designed engaging visuals that showcased the store's wide product range — from blinds and flooring to exterior cladding. The goal was to boost visibility and in-store visits, which was successfully achieved through a mix of ad creatives and boosted posts. The project wrapped up with detailed performance insights and future recommendations.",
+      },
+    },
+
+    tech: ["Meta Ads Manager", "Canva", "Instagram Boosting", "Facebook Ads"],
+
+    links: {
+      live: null,
+      github: null,
+      behance: null,
+    },
+
+    seo: {
+      metaTitle: "Sun Shade Traders Ad Project - Local Business Ads by Rhidya",
+      metaDescription:
+        "One-month ad and creative design project for a local interiors store. Boosted footfall and visibility through well-targeted campaigns and aesthetic visuals.",
+      ogImage: "images/sun-shade-og-image.png",
+    },
+  },
+
+  //arcign
+  {
+    id: "arcign-social-media-launch",
+    title: "Social Media Launch for Arcign",
+    subtitle: "Laying the Digital Foundation for a Modern Design Studio",
+    category: "Content Design",
+    year: "2024",
+    client: "Arcign",
+    duration: "1 month",
+    services: [
+      "Social Media Strategy",
+      "Content Design",
+      "Reel Creation",
+      "Branding",
+    ],
+    featured: true,
+
+    images: {
+      hero: "images/arcign-hero.jpg",
+      gallery: [
+        "images/arcign-1.webp",
+        "images/arcign-2.webp",
+        "images/arcign-3.webp",
+      ],
+      before: "images/arcign-before.webp",
+      after: "images/arcign-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Laying the Digital Foundation for a Modern Design Studio",
+        content:
+          "Arcign, a boutique architecture and interior design firm, approached me at the early stages of their digital presence. Over the course of a month, I created a launch strategy that focused on branding, content direction, and high-engagement visuals tailored to their aesthetic. The goal was to craft a professional yet modern online identity that resonated with their target audience.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "Establishing a strong, professional digital presence for a new firm with no prior online footprint, while conveying their unique design philosophy and aesthetic through engaging visual content.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content: null,
+        author: null,
+        position: null,
+      },
+
+      solution: {
+        heading: "Our Launch Approach",
+        content:
+          "The project began with a content audit and strategy brainstorm where I developed Arcign’s content pillars, voice, and visual tone. I then designed a set of premium reels, showcasing their ongoing work, design sensibility, and aesthetic inspiration. The highlight was a series of engaging video snippets using cinematic transitions and project highlights that performed exceptionally well in reach and shares.",
+      },
+    },
+
+    tech: ["Canva", "InShot", "Instagram Strategy", "Reel Editing"],
+
+    links: {
+      live: null,
+      github: null,
+      behance: null,
+    },
+
+    seo: {
+      metaTitle:
+        "Arcign Social Media Launch - Interior Firm reel creation by Rhidya",
+      metaDescription:
+        "One-month strategy and content design project for a new-age interior design firm. Developed social media identity and created engaging reels to establish their digital presence.",
+      ogImage: "images/arcign-og-image.png",
     },
   },
 

@@ -59,7 +59,7 @@ export default function CaseStudyPage() {
       <div className="pt-24">
         {/* Project Title - Centered, Large, Uppercase */}
         <div className="text-center mb-16">
-          <h1 className="text-6xl md:text-8xl lg:text-9xl font-light tracking-wider uppercase">
+          <h1 className="text-2xl md:text-8xl lg:text-9xl font-light tracking-wider uppercase">
             {project.title}
           </h1>
         </div>
@@ -113,7 +113,7 @@ export default function CaseStudyPage() {
               </div>
 
               <div>
-                <h3 className="text-xs uppercase tracking-[0.2em] text-gray-500 mb-4 font-medium">
+                <h3 className="text-xs  uppercase tracking-[0.2em] text-gray-500 mb-4 font-medium">
                   Category
                 </h3>
                 <p className="text-lg md:text-xl font-light text-white">
@@ -413,7 +413,7 @@ export default function CaseStudyPage() {
                 {relatedProjects.map((relatedProject, index) => (
                   <Link
                     key={relatedProject.id}
-                    href={`/work/${relatedProject.id}`}
+                    href={`/works/${relatedProject.id}`}
                     className="group cursor-pointer"
                   >
                     <div className="relative aspect-[4/3] rounded-lg overflow-hidden mb-6">

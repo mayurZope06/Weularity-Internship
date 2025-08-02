@@ -67,13 +67,7 @@ export default function Reviews() {
       designation: "Professor GCET Jammu",
       src: "/images/sheetal.png",
     },
-    {
-      quote:
-        "Exceptional service and results. They understood our goals and delivered beyond what we imagined!",
-      name: "Saksham",
-      designation: "UI/UX Designer",
-      src: "/images/saksham.jpg",
-    },
+
     {
       quote:
         "Weaularity  provided exceptional website services! Their team was professional, responsive, and delivered a high-quality website that exceeded my expectations. I highly recommend them for any web development needs!",
@@ -87,6 +81,13 @@ export default function Reviews() {
       name: "Dr. Simmi Dutta",
       designation: "HOD Computer Science - GCET",
       src: "/images/simmi.jpg",
+    },
+    {
+      quote:
+        "Working with Rhidya has been a pleasure. As my social media manager, she brought a fresh, strategic vision with content that’s visually engaging and aligned with my values. Her collaborative and responsive approach makes the process smooth. Since she took over, I’ve seen noticeable growth and engagement. Highly recommend her to anyone seeking to elevate their digital presence.",
+      name: "Dr. Sanjiv Gupta",
+      designation: "Senior Ophthalmologist / Eye Surgeon",
+      src: "/images/drsanjiv.jpeg",
     },
   ];
 
