@@ -11,8 +11,7 @@ import BlogSection from "@/components/BlogSection";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title:
-    "Weularity - Premier Full-Service Digital Agency in Jammu | Web Design & Digital Marketing",
+  title: "Weularity - Premier Full-Service Digital Agency",
   description:
     "Transform your business with Weularity, the leading digital agency in Gurugram. We create stunning modern websites, powerful web applications, and drive results through strategic digital marketing.",
   keywords: [
