@@ -34,18 +34,21 @@ export default function ProjectsCarousel() {
 
   const projects = [
     {
+      id: "arora-projects",
       type: "image",
       title: "ARORA PROJECTS - 2025",
       img: "images/decor.avif",
       categories: ["Design", "Web Design"],
     },
     {
+      id: "the-aesthetic-trove",
       type: "image",
       title: "THE AESTHETIC TROVE - 2025",
       img: "images/aes.avif",
       categories: ["Design", "Web Design"],
     },
     {
+      id: "treatofood",
       type: "image",
       title: "TREATO FOOD - 2025",
       img: "images/food.avif",

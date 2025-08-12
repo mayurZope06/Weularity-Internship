@@ -327,8 +327,8 @@ export default function CaseStudyPage() {
                         className="flex items-center justify-between group bg-white/5 border border-white/10 rounded-lg p-6 hover:bg-white/10 transition-all duration-300"
                       >
                         <div className="flex items-center gap-4">
-                          <div className="w-12 h-12 bg-gradient-to-r from-blue-500/20 to-blue-600/20 rounded-lg flex items-center justify-center">
-                            <ExternalLink className="w-6 h-6 text-blue-400" />
+                          <div className="w-12 h-12 rounded-lg flex items-center justify-center">
+                            <ExternalLink className="w-6 h-6 text-white" />
                           </div>
                           <div>
                             <p className="text-white font-medium text-lg">

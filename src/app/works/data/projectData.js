@@ -121,9 +121,9 @@ export const projects = [
 
     // Links
     links: {
-      live: "https://weularity.com",
+      live: "https://www.theaesthetictrove.com/",
       github: null, // Private project
-      behance: "https://behance.net/project-link",
+      behance: null,
     },
 
     // SEO
