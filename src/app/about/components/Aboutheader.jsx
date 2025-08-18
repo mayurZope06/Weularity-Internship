@@ -90,7 +90,7 @@ const Aboutheader = () => {
         {images.map((imgSrc, index) => (
           <div
             key={index}
-            className={`w-full md:w-[calc(50%-8px)] h-full overflow-hidden rounded-lg ${
+            className={`  md:w-[calc(50%-8px)] h-fit overflow-hidden rounded-lg ${
               index === 1 ? "md:mt-17" : ""
             }`}
             style={{ position: "relative" }}
@@ -98,7 +98,7 @@ const Aboutheader = () => {
             <img
               src={imgSrc}
               alt={`Gallery image ${index + 1}`}
-              className={`w-full h-fit object-cover transition-transform duration-400 hover:scale-110 rounded-lg ${
+              className={` transition-transform duration-400 hover:scale-110 rounded-lg ${
                 index === 4 ? "md:ml-auto md:w-[48%]" : ""
               }`}
             />

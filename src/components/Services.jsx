@@ -226,7 +226,7 @@ export default function Services() {
                   itemProp="ratingValue"
                   aria-label="90 percent client satisfaction rate"
                 >
-                  90%
+                  99%
                 </div>
                 <p
                   id="satisfaction-rate"

@@ -89,6 +89,13 @@ export default function Reviews() {
       designation: "Senior Ophthalmologist / Eye Surgeon",
       src: "/images/drsanjiv.jpeg",
     },
+    {
+      quote:
+        "Working with Weularity was an absolute delight! They understood my vision for The Aesthetic Trove perfectly and transformed it into a stunning website that truly reflects my brand. The team was creative, responsive, and detail-oriented—making the entire process seamless. I couldn’t have asked for a better partner to bring my store online.",
+      name: "Preity Sharma",
+      designation: "Owner - The Aesthetic Trove",
+      src: "/images/preity.jpg",
+    },
   ];
 
   const [index, setIndex] = useState(0);

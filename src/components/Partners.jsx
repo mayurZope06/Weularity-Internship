@@ -7,11 +7,15 @@ import AnimatedNumber from "./AnimatedNumber";
 
 const logos = [
   "/logos/aifblack.jpg",
+  "/logos/avgalche.png",
   "/logos/ypgold.png",
   "/logos/icare.png",
-  "/logos/aifblack.jpg",
-  "/logos/ypgold.png",
-  "/logos/icare.png",
+  "/logos/tat.png",
+  "/logos/funky.png",
+  "/logos/lux.png",
+  // "/logos/cg.png",
+  "/logos/treato.png",
+  "/logos/gm.png",
 ];
 
 export default function Partners() {
@@ -47,7 +51,7 @@ export default function Partners() {
               {/* Stat 1 */}
               <div className="text-left">
                 <AnimatedNumber
-                  value={60}
+                  value={25}
                   className="text-5xl text-white sm:text-6xl md:text-8xl font-bold"
                 />
                 <p className="text-xs sm:text-sm md:text-base mt-2 font-light">
@@ -62,7 +66,7 @@ export default function Partners() {
               <div className="text-left">
                 <div className="flex items-baseline">
                   <AnimatedNumber
-                    value={90}
+                    value={99}
                     className="text-5xl sm:text-6xl md:text-8xl font-bold"
                   />
                   <span className="text-2xl sm:text-3xl md:text-6xl font-bold ml-1">
