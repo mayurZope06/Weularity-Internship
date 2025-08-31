@@ -203,7 +203,7 @@ export default function HeroSection() {
             loop
             playsInline
             preload="metadata"
-            poster="/bg/bgvideo-poster.jpg"
+            poster="#"
             aria-label="Weularity digital agency showcasing custom website development and digital marketing services"
             title="Weularity Digital Agency - Custom Website Development & Digital Marketing"
           >
@@ -211,14 +211,14 @@ export default function HeroSection() {
             <source src="/bg/bgvideo.webm" type="video/webm" />
             <track
               kind="captions"
-              src="/bg/bgvideo-captions.vtt"
+              src="#"
               srcLang="en"
               label="English captions"
               default
             />
             {/* Fallback for users without video support */}
             <img
-              src="/bg/bgvideo-poster.jpg"
+              src="/bg/bgvideo-poster.png"
               alt="Weularity Digital Agency - Full-Service Digital Solutions"
               className="w-full h-full object-cover"
             />

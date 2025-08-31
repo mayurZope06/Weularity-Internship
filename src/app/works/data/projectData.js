@@ -1,5 +1,79 @@
 // src/data/projectData.js
 export const projects = [
+  //avgalche
+  {
+    id: "av-galche",
+    title: "AV GaLche",
+    subtitle:
+      "A luxury fashion brand reimagined through timeless digital craftsmanship.",
+    category: "Web Development",
+    year: "2025",
+    client: "AV GaLche",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Luxury Digital Experience"],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/avgalche.avif",
+      gallery: [
+        "images/av2.avif",
+        "images/avgalche.avif",
+        "images/avgalche-3.webp",
+      ],
+      before: "images/avgalche-old.webp",
+      after: "images/avgalche-new.webp",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "AV GaLche, a house of refined craftsmanship and modern luxury, sought more than just a website — they wanted a digital flagship. Their existing platform lacked the elegance and immersive feel worthy of their brand. Weularity was entrusted to reimagine their online presence as a seamless blend of artistry, performance, and couture-level detail.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "A luxury brand demands more than visual appeal — it requires precision, emotion, and a narrative that transcends the ordinary. AV GaLche’s previous website failed to deliver this essence. The challenge was to create a complete digital revamp that embodied exclusivity, translated high fashion into a fluid online experience, and ensured uncompromising performance.",
+      },
+
+      review: {
+        heading: "Client Reflection",
+        content:
+          "I had struggled with several agencies before, ending up with websites that felt outdated, laggy, and far from what I envisioned for AV GaLche. Then I found Weularity and what a transformation! Jai Thakur, their founder, personally ensured every detail was flawless. The design is sleek, modern, and truly reflects the luxury essence of our brand, while the functionality is seamless and top-notch. I’m beyond impressed with their professionalism, creativity, and dedication. Weularity didn’t just build us a website they built us an experience.",
+        author: "Gurvansh Singh Bhatia",
+        position: "Founder - AV GaLche",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "Weularity crafted an entirely new website using Next.js, Tailwind CSS, and GSAP to deliver cinematic-grade animations and uncompromising performance. Every scroll, transition, and visual detail was engineered to feel bespoke — evoking the tactile quality of luxury fashion. The result is an online presence that doesn't just display a brand, but defines its aura.",
+      },
+    },
+
+    // Technical details
+    tech: ["Next.js", "Tailwind CSS", "GSAP", "Vercel"],
+
+    // Links
+    links: {
+      live: "https://weularity.com", // Replace with actual AV GaLche link if available
+      github: null,
+      behance: null, // Replace with real link if available
+    },
+
+    // SEO
+    seo: {
+      metaTitle:
+        "AV GaLche Website Revamp - A Luxury Digital Experience by Weularity",
+      metaDescription:
+        "Weularity redefined AV GaLche’s online presence with a bespoke website built using Next.js, Tailwind CSS, and GSAP animations — setting a new standard for luxury fashion brands.",
+      ogImage: "images/avgalche-hero.webp",
+    },
+  },
+
   {
     id: "arora-projects",
     title: "Arora Projects ",

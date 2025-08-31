@@ -34,6 +34,13 @@ export default function ProjectsCarousel() {
 
   const projects = [
     {
+      id: "av-galche",
+      type: "image",
+      title: "AV GaLche - 2025",
+      img: "images/avgalche.avif",
+      categories: ["Design", "Web Design"],
+    },
+    {
       id: "arora-projects",
       type: "image",
       title: "ARORA PROJECTS - 2025",
@@ -47,13 +54,7 @@ export default function ProjectsCarousel() {
       img: "images/aes.avif",
       categories: ["Design", "Web Design"],
     },
-    {
-      id: "treatofood",
-      type: "image",
-      title: "TREATO FOOD - 2025",
-      img: "images/food.avif",
-      categories: ["Design"],
-    },
+
     {
       type: "text",
       title: "All Works",

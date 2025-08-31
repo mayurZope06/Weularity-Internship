@@ -72,7 +72,7 @@ export default function CaseStudyPage() {
                 src={`/${project.images?.hero || project.image || `images/projects/${project.id}/hero.jpg`}`}
                 alt={project.title}
                 fill
-                className="object-cover"
+                className="object-cover" // try object-center, object-[20%]
                 priority
               />
             </div>

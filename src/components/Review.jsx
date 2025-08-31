@@ -48,6 +48,13 @@ export default function Reviews() {
   const testimonials = [
     {
       quote:
+        "I had struggled with several agencies before, ending up with websites that felt outdated, laggy, and far from what I envisioned for AV GaLche. Then I found Weularity and what a transformation! Jai Thakur, their founder, personally ensured every detail was flawless. The design is sleek, modern, and truly reflects the luxury essence of our brand. Weularity didn’t just build us a website they built us an experience.",
+      name: "Gurvansh Singh Bhatia",
+      designation: "Founder - AV GaLche",
+      src: "/images/gurvansh.jpg",
+    },
+    {
+      quote:
         "Working with this team has been an absolute pleasure. Their dedication to excellence is unmatched!",
       name: "Nirupam Garg",
       designation: "Owner - YP Gold Spices",
