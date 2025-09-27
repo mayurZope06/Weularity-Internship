@@ -1,5 +1,84 @@
 // src/data/projectData.js
 export const projects = [
+  //jhanvigupta
+  {
+    id: "jhanvi-gupta",
+    title: "Jhanvi Gupta",
+    subtitle:
+      "A versatile digital portfolio blending corporate professionalism and creative influence.",
+    category: "Web Development",
+    year: "2025",
+    client: "Jhanvi Gupta",
+    duration: "1 month",
+    services: [
+      "Web Development",
+      "UI/UX Design",
+      "Personal Branding Website",
+      "Portfolio Experience",
+    ],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/jg.avif",
+      gallery: [
+        "images/jhanvi.png",
+        "images/jhanvi-2.avif",
+        "images/jhanvi-3.webp",
+      ],
+      before: "images/jhanvi.png",
+      after: "images/jhanvi-new.webp",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Jhanvi Gupta — a marketing consultant at Accenture, MBA graduate from IIM Kozhikode, and B.Tech alumna of NIT — embodies versatility. Alongside her corporate journey, she has grown as a social influencer with 15k+ Instagram followers, sharing her love for traveling, dancing, and content creation. She envisioned a portfolio website that seamlessly unites her professional accomplishments with her creative persona. Weularity set out to design a platform that reflects both worlds with equal finesse.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "Jhanvi’s ask was clear yet ambitious — a website where every page feels unique in design and storytelling, yet the entire experience must remain cohesive, minimalistic, and clean. Balancing her professional side with her influencer journey required a highly thoughtful approach. The challenge was to craft a digital presence that was elegant, versatile, and immersive without overwhelming the user.",
+      },
+
+      review: {
+        heading: "Client Reflection",
+        content:
+          "Working with Weularity was an incredible experience! I wanted my portfolio to reflect both my professional journey and my creative side — and they absolutely nailed it. Every page feels thoughtfully designed, with animations and components that bring the website to life while keeping it minimal and elegant. From my career highlights to my content creation portfolio, everything blends seamlessly. I’m so happy with how my website turned out — it truly feels like me.",
+        author: "Jhanvi Gupta",
+        position: "Marketing Consultant, Accenture | Content Creator",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "Weularity developed a highly versatile portfolio website on Next.js and Tailwind CSS, enhanced with GSAP-powered animations for dynamic yet smooth interactions. The site features distinct sections: a career-focused page highlighting Jhanvi’s corporate journey, a blog section with her insights, an about page sharing her story, a dedicated social page for her influencer presence, and a contact page. Each page carries its own identity while maintaining a minimalistic and cohesive aesthetic, showcasing the perfect blend of professionalism and creativity.",
+      },
+    },
+
+    // Technical details
+    tech: ["Next.js", "Tailwind CSS", "GSAP", "Vercel"],
+
+    // Links
+    links: {
+      live: "https://www.jhanvigupta.in",
+      github: null,
+      behance: null,
+    },
+
+    // SEO
+    seo: {
+      metaTitle:
+        "Jhanvi Gupta Portfolio Website - A Versatile Digital Experience by Weularity",
+      metaDescription:
+        "Weularity created a bespoke portfolio website for Jhanvi Gupta, marketing consultant at Accenture and social influencer, showcasing her corporate journey, creative content, and insights with a minimal yet dynamic design powered by Next.js, Tailwind CSS, and GSAP.",
+      ogImage: "images/jhanvi-hero.webp",
+    },
+  },
+
   //avgalche
   {
     id: "av-galche",
@@ -59,7 +138,7 @@ export const projects = [
 
     // Links
     links: {
-      live: "https://weularity.com", // Replace with actual AV GaLche link if available
+      live: "https://avgalche.vercel.app/", // Replace with actual AV GaLche link if available
       github: null,
       behance: null, // Replace with real link if available
     },
@@ -127,7 +206,7 @@ export const projects = [
 
     // Links
     links: {
-      live: "https://weularity.com",
+      live: "https://fabric-umber.vercel.app/",
       github: null, // Private project
       behance: "https://behance.net/project-link",
     },
@@ -473,9 +552,8 @@ export const projects = [
 
     // Links
     links: {
-      live: "https://weularity.com",
+      live: "https://www.treatofood.com/",
       github: null, // Private project
-      behance: "https://behance.net/project-link",
     },
 
     // SEO
@@ -541,9 +619,8 @@ export const projects = [
 
     // Links
     links: {
-      live: "https://weularity.com",
+      live: "https://www.ypgoldspices.com/",
       github: null, // Private project
-      behance: "https://behance.net/project-link",
     },
 
     // SEO

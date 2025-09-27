@@ -34,19 +34,20 @@ export default function ProjectsCarousel() {
 
   const projects = [
     {
+      id: "jhanvi-gupta",
+      type: "image",
+      title: "Jhanvi Gupta - 2025",
+      img: "images/jg.avif",
+      categories: ["Design", "Web Design"],
+    },
+    {
       id: "av-galche",
       type: "image",
       title: "AV GaLche - 2025",
       img: "images/avgalche.avif",
       categories: ["Design", "Web Design"],
     },
-    {
-      id: "arora-projects",
-      type: "image",
-      title: "ARORA PROJECTS - 2025",
-      img: "images/decor.avif",
-      categories: ["Design", "Web Design"],
-    },
+
     {
       id: "the-aesthetic-trove",
       type: "image",

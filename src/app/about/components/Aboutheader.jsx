@@ -68,7 +68,7 @@ const Aboutheader = () => {
             initial="hidden"
             animate="visible"
           >
-            Founded in 2017 -
+            Founded in 2024 -
           </motion.p>
           <motion.p
             className="text-neutral-500 text-md md:text-xl leading-relaxed "
