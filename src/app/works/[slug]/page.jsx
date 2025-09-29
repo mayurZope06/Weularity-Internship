@@ -202,12 +202,15 @@ export default function CaseStudyPage() {
                   </p>
 
                   <footer className="flex items-center gap-4">
-                    <div className="w-10 h-10 bg-gradient-to-r from-white/20 to-white/10 rounded-full flex items-center justify-center">
-                      <span className="text-white font-medium text-sm">
-                        {project.caseStudy?.review?.author?.charAt(0) ||
-                          project.client?.charAt(0) ||
-                          "C"}
-                      </span>
+                    <div className="w-10 h-10 rounded-full overflow-hidden flex items-center justify-center bg-gradient-to-r from-white/20 to-white/10">
+                      <img
+                        src={
+                          project.caseStudy?.review?.img ||
+                          "/default-avatar.png"
+                        }
+                        alt={project.caseStudy?.review?.author || "Client"}
+                        className="w-full h-full object-cover"
+                      />
                     </div>
                     <div>
                       <p className="text-white font-medium">

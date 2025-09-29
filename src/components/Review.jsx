@@ -48,6 +48,13 @@ export default function Reviews() {
   const testimonials = [
     {
       quote:
+        "I couldn’t be happier with my portfolio website - Jai Thakur turned my simple ideas into a visually stunning, interactive site that exceeded all expectations. With just minimal feedback, he used his creativity and expertise to deliver a seamless, elegant, and professional result. I’d recommend him to anyone—his rare talent makes the whole process effortless.",
+      name: "Jhanvi Gupta",
+      designation: "Management Consultant and Content Creator",
+      src: "/clientimg/gg.png",
+    },
+    {
+      quote:
         "I had struggled with several agencies before, ending up with websites that felt outdated, laggy, and far from what I envisioned for AV GaLche. Then I found Weularity and what a transformation! Jai Thakur, their founder, personally ensured every detail was flawless. The design is sleek, modern, and truly reflects the luxury essence of our brand. Weularity didn’t just build us a website they built us an experience.",
       name: "Gurvansh Singh Bhatia",
       designation: "Founder - AV GaLche",

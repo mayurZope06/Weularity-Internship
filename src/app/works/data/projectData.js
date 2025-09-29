@@ -27,7 +27,7 @@ export const projects = [
         "images/jhanvi-3.webp",
       ],
       before: "images/jhanvi.png",
-      after: "images/jhanvi-new.webp",
+      after: "/clientimg/gg.png",
     },
 
     // Case Study Content Sections
@@ -47,9 +47,10 @@ export const projects = [
       review: {
         heading: "Client Reflection",
         content:
-          "Working with Weularity was an incredible experience! I wanted my portfolio to reflect both my professional journey and my creative side — and they absolutely nailed it. Every page feels thoughtfully designed, with animations and components that bring the website to life while keeping it minimal and elegant. From my career highlights to my content creation portfolio, everything blends seamlessly. I’m so happy with how my website turned out — it truly feels like me.",
+          "I couldn’t be happier with my portfolio website - it’s absolutely brilliant! Jai Thakur transformed my humble ideas effortlessly into a visually stunning, highly interactive site that exceeded all my expectations. Every design element, animation, and aesthetic choice is top-notch and perfectly aligns with what I envisioned. I barely had to guide him; just a bit of feedback on my preferences, and he took it from there with incredible creativity and expertise. The result is seamless, elegant, and truly professional. I would recommend him without hesitation to anyone looking to create a website, regardless of purpose. He has a rare, unique talent that makes the entire process feel effortless.",
         author: "Jhanvi Gupta",
         position: "Marketing Consultant, Accenture | Content Creator",
+        img: "/clientimg/gg.png",
       },
 
       solution: {
@@ -124,6 +125,7 @@ export const projects = [
           "I had struggled with several agencies before, ending up with websites that felt outdated, laggy, and far from what I envisioned for AV GaLche. Then I found Weularity and what a transformation! Jai Thakur, their founder, personally ensured every detail was flawless. The design is sleek, modern, and truly reflects the luxury essence of our brand, while the functionality is seamless and top-notch. I’m beyond impressed with their professionalism, creativity, and dedication. Weularity didn’t just build us a website they built us an experience.",
         author: "Gurvansh Singh Bhatia",
         position: "Founder - AV GaLche",
+        img: "/images/gurvansh.jpg",
       },
 
       solution: {
@@ -260,6 +262,7 @@ export const projects = [
           "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
         author: "Preeti Sharma",
         position: "Owner - The Aesthetic Trove",
+        img: "/images/preity.jpg",
       },
 
       solution: {

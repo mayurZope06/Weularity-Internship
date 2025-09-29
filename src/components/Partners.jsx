@@ -7,6 +7,7 @@ import AnimatedNumber from "./AnimatedNumber";
 
 const logos = [
   "/logos/aifblack.jpg",
+  "/logos/JG.png",
   "/logos/avgalche.png",
   "/logos/ypgold.png",
   "/logos/icare.png",
