@@ -126,9 +126,9 @@ const Footer = () => {
   const companyPages = [
     { name: "Career Opportunities", href: "/careers" },
     { name: "Client Testimonials", href: "/testimonials" },
-    { name: "Case Studies", href: "/case-studies" },
+    { name: "Case Studies", href: "/works" },
     { name: "Our Process", href: "/process" },
-    { name: "Get Quote", href: "/get-quote" },
+    { name: "Get Quote", href: "/get-started" },
     { name: "Support Center", href: "/support" },
   ];
 

@@ -4,6 +4,7 @@ import { Urbanist } from "next/font/google";
 import "./globals.css";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
+import Clarity from "@/components/Clarity";
 
 // Urbanist font configuration
 const urbanist = Urbanist({
@@ -517,6 +518,9 @@ export default function RootLayout({
       </head>
 
       <body className="antialiased">
+        {/* ✅ Load Clarity first (client-only) */}
+        <Clarity />
+
         {/* JSON-LD Scripts */}
         <Script
           id="local-business-schema"
