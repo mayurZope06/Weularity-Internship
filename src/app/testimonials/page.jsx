@@ -6,24 +6,17 @@ import { motion, useAnimation, useInView } from "framer-motion";
 const testimonials = [
   {
     id: 1,
-    video: "/videos/v1.mp4",
+    video: "/videos/v2.mp4",
     quote:
       "I couldn’t be happier with my portfolio website - it’s absolutely brilliant! Jai Thakur transformed my humble ideas effortlessly into a visually stunning, highly interactive site that exceeded all my expectations. Every design element, animation, and aesthetic choice is top-notch and perfectly aligns with what I envisioned. I barely had to guide him; just a bit of feedback on my preferences, and he took it from there with incredible creativity and expertise. The result is seamless, elegant, and truly professional. I would recommend him without hesitation to anyone looking to create a website, regardless of purpose. He has a rare, unique talent that makes the entire process feel effortless.",
     client: "Jhanvi Gupta, Marketing Consultant at Accenture",
   },
   {
     id: 2,
-    video: "/videos/v1.mp4",
+    video: "/videos/demo.mp4",
     quote:
       "I had struggled with several agencies before, ending up with websites that felt outdated, laggy, and far from what I envisioned for AV GaLche. Then I found Weularity and what a transformation! Jai Thakur, their founder, personally ensured every detail was flawless. The design is sleek, modern, and truly reflects the luxury essence of our brand, while the functionality is seamless and top-notch. I’m beyond impressed with their professionalism, creativity, and dedication. Weularity didn’t just build us a website they built us an experience.",
     client: "Gurvansh Singh, Founder - AV GaLche",
-  },
-  {
-    id: 3,
-    video: "/videos/v1.mp4",
-    quote:
-      "Working with Weularity was the best decision we made this year — truly world-class service.",
-    client: "Aisha Khan, Marketing Director at NovaWear",
   },
 ];
 

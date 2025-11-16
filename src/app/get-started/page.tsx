@@ -173,18 +173,18 @@ export default function GetStartedPage() {
         {/* Main Content */}
         <div className="relative z-10">
           {/* Header Section */}
-          <header className="container mx-auto px-6 pt-20 pb-16">
+          <header className="container mx-auto px-6 pt-20 md:pb-16">
             <div className="max-w-6xl mx-auto">
               {/* Hero Text */}
               <div className="text-center mb-16">
-                <h1 className="text-5xl md:text-7xl lg:text-8xl font-light tracking-tight mb-8 leading-tight">
+                <h1 className="text-3xl md:text-7xl lg:text-8xl font-light tracking-tight mb-8 leading-tight">
                   <span className="block">LET&apos;S BUILD</span>
                   <span className="block text-white bg-clip-text uppercase">
                     Something Great
                   </span>
                 </h1>
 
-                <p className="text-sm md:text-lg text-[#6f6f6f] max-w-3xl mx-auto leading-relaxed font-light mb-12">
+                <p className="text-xs md:text-lg text-[#6f6f6f] max-w-3xl mx-auto leading-relaxed font-light mb-12">
                   Transform your business with <strong>Weularity</strong>, the
                   leading <strong>digital agency in Jammu</strong>. Our team is
                   ready to bring your ideas to life with exceptional{" "}
@@ -192,7 +192,7 @@ export default function GetStartedPage() {
                 </p>
 
                 {/* Trust Indicators with SEO Keywords */}
-                <div className="flex flex-wrap justify-center gap-8 mb-16">
+                <div className="hidden md:flex flex-wrap justify-center gap-8 mb-16">
                   <div className="flex items-center gap-3">
                     <div className="w-8 h-8 bg-[#6f6f6f] rounded-full flex items-center justify-center">
                       <svg
