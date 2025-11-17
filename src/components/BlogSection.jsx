@@ -1,35 +1,12 @@
 "use client";
+
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight } from "lucide-react";
 import AnimatedButton from "./AnimatedButton";
 
-const blogPosts = [
-  {
-    id: 1,
-    title: "A key advantage lies in its powerful software capabilities.",
-    category: "Web Design",
-    readTime: "05 mins read",
-    date: "March 22, 2025",
-    image: "/images/blogs.avif",
-  },
-  {
-    id: 2,
-    title: "A key advantage lies in its powerful software capabilities.",
-    category: "Marketing",
-    readTime: "05 mins read",
-    date: "March 22, 2025",
-    image: "/images/blog.webp",
-  },
-  {
-    id: 3,
-    title: "A key advantage lies in its powerful software capabilities.",
-    category: "Development",
-    readTime: "05 mins read",
-    date: "March 22, 2025",
-    image: "/images/aes.avif",
-  },
-];
+// Import real blogs
+import blogs from "@/app/blogs/data/blogsData";
 
 // Framer Motion variants
 const containerVariants = {
@@ -54,6 +31,9 @@ const cardVariants = {
 };
 
 export default function BlogSection() {
+  // Show only the latest 3 blogs
+  const recentBlogs = blogs.slice(0, 3);
+
   return (
     <>
       {/* Header */}
@@ -68,41 +48,27 @@ export default function BlogSection() {
                 transition={{ duration: 0.6 }}
                 viewport={{ once: true }}
               >
-                <h1 className="text-base  md:text-2xl font-light text-white">
+                <h1 className="text-base md:text-2xl font-light text-white">
                   Insight -
                 </h1>
               </motion.div>
 
               <motion.div
-                className="text-left  md:max-w-[700px]"
+                className="text-left md:max-w-[700px]"
                 initial={{ opacity: 0, x: 30 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 transition={{ duration: 0.6 }}
                 viewport={{ once: true }}
               >
-                <h1 className="text-sm uppercase text-left md:text-[5vw] leading-none text-white font-light tracking-tight">
+                <h1 className="text-sm uppercase md:text-[5vw] leading-none text-white font-light tracking-tight">
                   Recent articles
                 </h1>
-                <p className="text-sm md:text-2xl text-left leading-snug text-[#6F6F6F] font-light tracking-tight mt-2">
-                  Transforming your digital presence with innovative web design,
-                  intuitive app design, and impactful branding to drive business
-                  success. Enable businesses to thrive online by delivering
-                  tailored web development.
+                <p className="text-sm md:text-2xl leading-snug text-[#6F6F6F] font-light mt-2">
+                  Transforming your digital presence with innovative design and
+                  impactful development.
                 </p>
 
-                {/* <motion.button
-                  className="group inline-flex mt-6 items-center space-x-3 border border-white/30 hover:border-white/60 px-6 py-3 rounded-full transition-all duration-300 hover:bg-white/5"
-                  aria-label="Learn more about our company"
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  type="button"
-                >
-                  <ArrowRight className="w-5 h-5 text-white group-hover:translate-x-1 transition-transform" />
-                  <span className="text-base text-white font-medium tracking-wide">
-                    View All
-                  </span>
-                </motion.button> */}
-                <div className=" mt-10">
+                <div className="mt-10">
                   <AnimatedButton
                     label="CONTACT US"
                     href="/contact"
@@ -127,38 +93,48 @@ export default function BlogSection() {
           viewport={{ once: true }}
         >
           <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10">
-            {blogPosts.map((post) => (
-              <motion.div
-                key={post.id}
-                className="text-white"
-                variants={cardVariants}
-              >
-                <div className="relative overflow-hidden rounded-xl group">
-                  <motion.div
-                    whileHover={{ scale: 1.05 }}
-                    transition={{ duration: 0.5 }}
-                    className="w-full h-[250px] overflow-hidden rounded-xl"
-                  >
-                    <Image
-                      src={post.image}
-                      alt={post.title}
-                      width={500}
-                      height={300}
-                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                    />
-                  </motion.div>
-                  <div className="absolute top-4 right-4 bg-white text-black text-xs px-4 py-1 rounded-full font-medium shadow-md">
-                    {post.category}
+            {recentBlogs.map((post) => (
+              <Link href={`/blogs/${post.id}`} key={post.id}>
+                <motion.div
+                  className="text-white cursor-pointer"
+                  variants={cardVariants}
+                >
+                  <div className="relative overflow-hidden rounded-xl group">
+                    <motion.div
+                      whileHover={{ scale: 1.05 }}
+                      transition={{ duration: 0.5 }}
+                      className="w-full h-[250px] overflow-hidden rounded-xl"
+                    >
+                      <Image
+                        src={post.image}
+                        alt={post.title}
+                        width={500}
+                        height={300}
+                        className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                      />
+                    </motion.div>
+
+                    <div className="absolute top-4 right-4 bg-white text-black text-xs px-4 py-1 rounded-full font-medium shadow-md">
+                      {post.category}
+                    </div>
                   </div>
-                </div>
-                <div className="flex justify-between text-xs text-white/50 mt-4">
-                  <span>{post.readTime}</span>
-                  <span>{post.date}</span>
-                </div>
-                <h3 className="mt-2 text-lg font-medium leading-snug">
-                  {post.title}
-                </h3>
-              </motion.div>
+
+                  <div className="flex justify-between text-xs text-white/50 mt-4">
+                    <span>{post.readingTime}</span>
+                    <span>
+                      {new Date(post.date).toLocaleDateString("en-US", {
+                        year: "numeric",
+                        month: "long",
+                        day: "numeric",
+                      })}
+                    </span>
+                  </div>
+
+                  <h3 className="mt-2 text-lg font-medium leading-snug">
+                    {post.title}
+                  </h3>
+                </motion.div>
+              </Link>
             ))}
           </div>
         </motion.div>

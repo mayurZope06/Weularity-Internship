@@ -3,10 +3,10 @@ import { motion } from "framer-motion";
 
 const images = [
   "https://cdn.prod.website-files.com/67c3581ddb64922e2ab65814/67dc04be0470e5703fc3fba2_Rectangle%201000001697.avif",
-  "https://cdn.prod.website-files.com/67c3581ddb64922e2ab65814/67dc04beb195025aaa652a8c_image.avif",
-  "https://cdn.prod.website-files.com/67c3581ddb64922e2ab65814/6804d5c4fdaea6f97ce0548e_sdf.avif",
-  "https://cdn.prod.website-files.com/67c3581ddb64922e2ab65814/67dc04b84cc8b58dabb11fc5_man-wearing-eyeglasses-and-headphones-beside-smiling-man-AkftcHujUmk.avif",
-  "https://cdn.prod.website-files.com/67c3581ddb64922e2ab65814/67dc04b7e5b186e043d69969_man-holding-turned-on-ipad-in-front-of-turned-off-macbook-air-qeij_dhDhGg.avif",
+  "https://images.unsplash.com/photo-1707903244219-8ed71537554d?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "/images/usworking.png",
+  "/images/sheworking.png",
+  "https://images.unsplash.com/photo-1611765234949-3fc8f4c5bbdc?q=80&w=1476&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
 ];
 
 // Text rise up + fade in

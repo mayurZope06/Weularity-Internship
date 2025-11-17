@@ -267,7 +267,7 @@ export default function AboutPage() {
               <motion.div className="relative" variants={itemVariants}>
                 <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
                   <Image
-                    src="/images/aboutus.avif" // Add your team/office image here
+                    src="/images/aboutus.jpg" // Add your team/office image here
                     alt="Weularity team working on digital solutions"
                     fill
                     className="object-cover"
