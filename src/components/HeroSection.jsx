@@ -356,7 +356,7 @@ export default function HeroSection() {
                 >
                   →
                 </span>
-                Get Started Today
+                Get Quote
               </a>
             </motion.div>
           </section>

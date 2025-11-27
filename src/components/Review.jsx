@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 const QuoteIcon = () => (
   <svg
@@ -149,6 +151,23 @@ export default function Reviews() {
             <h1 className="text-3xl sm:text-3xl md:text-[5vw] leading-tight font-light tracking-tight break-words text-white">
               sweet words
             </h1>
+            <Link href="/testimonials">
+              <motion.button
+                className="group cursor-pointer inline-flex items-center space-x-3 border border-white/30 hover:border-white/60 px-6 py-3 rounded-full transition-all duration-300 hover:bg-white/5"
+                aria-label="Learn more about Weularity's services and team"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                type="button"
+              >
+                <ArrowRight
+                  className="w-5 h-5 group-hover:translate-x-1 transition-transform"
+                  aria-hidden="true"
+                />
+                <span className="text-base font-medium tracking-wide">
+                  Client Voices
+                </span>
+              </motion.button>
+            </Link>
           </motion.div>
         </div>
       </motion.div>
@@ -208,109 +227,3 @@ export default function Reviews() {
     </section>
   );
 }
-
-// "use client";
-
-// import { useEffect, useState } from "react";
-// import { motion } from "framer-motion";
-// import Papa from "papaparse";
-// import { AnimatedTestimonials } from "./ui/animated-testimonials";
-
-// const fadeInUp = {
-//   hidden: { opacity: 0, y: 40 },
-//   visible: {
-//     opacity: 1,
-//     y: 0,
-//     transition: {
-//       duration: 0.6,
-//       ease: "easeOut",
-//     },
-//   },
-// };
-
-// const staggerContainer = {
-//   hidden: {},
-//   visible: {
-//     transition: {
-//       staggerChildren: 0.15,
-//     },
-//   },
-// };
-
-// // Util to convert Google Drive share link to direct image link
-// function convertDriveLinkToDirect(link) {
-//   const match = link.match(/(?:\/d\/|id=)([a-zA-Z0-9_-]{10,})/);
-//   if (match && match[1]) {
-//     return `https://drive.google.com/uc?export=view&id=${match[1]}`;
-//   }
-//   return "/images/img1.jpg";
-// }
-
-// export default function Reviews() {
-//   const [testimonials, setTestimonials] = useState([]);
-
-//   useEffect(() => {
-//     fetch(
-//       "https://docs.google.com/spreadsheets/d/e/2PACX-1vTl16zAu_dDzj5YuU1uJ7z5xG2eJ5M0IN9sDmrb4KVnjS10U0g-7VnrJHde1Je9vzfXRjXgyOit2Dda/pub?output=csv"
-//     )
-//       .then((response) => response.text())
-//       .then((csvText) => {
-//         const parsed = Papa.parse(csvText, {
-//           header: true,
-//           skipEmptyLines: true,
-//         });
-
-//         const cleanedTestimonials = parsed.data
-//           .filter((t) => t["Full Name"] && t["Your Testimonial"])
-//           .map((t) => ({
-//             quote: t["Your Testimonial"].trim(),
-//             name: t["Full Name"].trim(),
-//             designation: t["Designation / Company"]?.trim() || "Client",
-//             src: convertDriveLinkToDirect(t["Upload Your Photo"]?.trim() || ""),
-//           }));
-
-//         setTestimonials(cleanedTestimonials);
-//       });
-//   }, []);
-
-//   return (
-//     <section className="relative bg-black">
-//       {/* Heading */}
-//       <motion.div
-//         className="h-[60vh] px-4 md:px-16 flex items-center"
-//         variants={staggerContainer}
-//         initial="hidden"
-//         whileInView="visible"
-//         viewport={{ once: true, amount: 0.3 }}
-//       >
-//         <div className="flex w-full justify-between px-8 items-start">
-//           <motion.div className="pt-[0.2em]" variants={fadeInUp}>
-//             <h2 className="text-base md:text-2xl font-light text-white">
-//               Services We Provide -
-//             </h2>
-//           </motion.div>
-//           <motion.div className="text-right uppercase" variants={fadeInUp}>
-//             <h1 className="text-[12vw] md:text-[6vw] text-left leading-none text-white font-light tracking-tight">
-//               Expert Services
-//             </h1>
-//             <h1 className="text-[12vw] md:text-[6vw] leading-none text-white font-light tracking-tight mt-2">
-//               To Drive Success
-//             </h1>
-//           </motion.div>
-//         </div>
-//       </motion.div>
-
-//       {/* Testimonials */}
-//       {testimonials.length > 0 && (
-//         <motion.div
-//           variants={fadeInUp}
-//           initial="hidden"
-//           whileInView="visible"
-//           viewport={{ once: true, amount: 0.3 }}
-//         >
-//           <AnimatedTestimonials testimonials={testimonials} autoplay />
-//         </motion.div>
-//       )}
-//     </section>
-//   );
-// }

@@ -6,7 +6,7 @@ import { motion, useAnimation, useInView } from "framer-motion";
 const testimonials = [
   {
     id: 1,
-    video: "/videos/v2.mp4",
+    video: "/videos/jhanvi.mp4",
     quote:
       "I couldn’t be happier with my portfolio website - it’s absolutely brilliant! Jai Thakur transformed my humble ideas effortlessly into a visually stunning, highly interactive site that exceeded all my expectations. Every design element, animation, and aesthetic choice is top-notch and perfectly aligns with what I envisioned. I barely had to guide him; just a bit of feedback on my preferences, and he took it from there with incredible creativity and expertise. The result is seamless, elegant, and truly professional. I would recommend him without hesitation to anyone looking to create a website, regardless of purpose. He has a rare, unique talent that makes the entire process feel effortless.",
     client: "Jhanvi Gupta, Marketing Consultant at Accenture",

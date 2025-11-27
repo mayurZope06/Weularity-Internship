@@ -100,7 +100,7 @@ const Navbar = () => {
             {!isGetStartedPage && (
               <Link href="/get-started">
                 <button className="flex items-center gap-2 bg-white text-black px-3 py-2 rounded-full text-xs font-semibold hover:bg-gray-200 transition-all duration-300 relative z-[61] md:px-4 md:py-2 md:text-sm">
-                  <span className="text-lg md:text-xl">→</span> Get Started
+                  Get Started
                 </button>
               </Link>
             )}
