@@ -25,7 +25,7 @@ export default function Dropdown({ isOpen, onClose }) {
     { label: "WORKS -", link: "/works" },
     { label: "SERVICES -", link: "/services" },
     { label: "BLOGS -", link: "/blogs" },
-    { label: "CLIENT TESTIMONIALS -", link: "/testimonials" },
+    { label: "TESTIMONIALS -", link: "/testimonials" },
     { label: "CONTACT US -", link: "/contact" },
   ];
 
@@ -36,7 +36,7 @@ export default function Dropdown({ isOpen, onClose }) {
     "WORKS -": "/images/work.avif",
     "SERVICES -": "/images/services.avif",
     "BLOGS -": "/images/blogs.avif",
-    "CLIENT TESTIMONIALS -": "/images/testimonials.jpg",
+    "TESTIMONIALS -": "/images/testimonials.jpg",
     "CONTACT US -": "/images/contact.avif",
   };
 

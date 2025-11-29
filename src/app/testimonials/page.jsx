@@ -46,7 +46,7 @@ export default function Testimonials() {
               <span className="text-sm font-medium">Client Says</span>
             </div>
 
-            <h1 className="text-6xl md:text-8xl font-light tracking-tight mb-8">
+            <h1 className="text-4xl md:text-8xl font-light tracking-tight mb-8">
               <span className="block">What our</span>
               <span className="block bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
                 Client Says
