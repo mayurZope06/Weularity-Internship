@@ -13,7 +13,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Weularity - Premier Full-Service Digital Agency",
   description:
-    "Transform your business with Weularity, the leading digital agency in Gurugram. We create stunning modern websites, powerful web applications, and drive results through strategic digital marketing.",
+    "Transform your business with Weularity, the leading digital agency in Jammu. We create stunning modern websites, powerful web applications, and drive results through strategic digital marketing.",
   keywords: [
     "digital agency",
     "web design",
@@ -45,9 +45,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Weularity - Premier Full-Service Digital Agency in Gurugram",
+    title: "Weularity - Premier Full-Service Digital Agency in Jammu",
     description:
-      "Transform your business with stunning web design and strategic digital marketing. Leading digital agency in Gurugram specializing in modern websites and web applications.",
+      "Transform your business with stunning web design and strategic digital marketing. Leading digital agency in Jammu specializing in modern websites and web applications.",
     url: "https://weularity.com",
     siteName: "Weularity",
     images: [
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Weularity - Premier Digital Agency in Gurugram",
+    title: "Weularity - Premier Digital Agency in Jammu",
     description:
       "Modern web design meets strategic digital marketing. Transform your business with Weularity.",
     images: ["/twitter/weularity-twitter-card.jpg"],
