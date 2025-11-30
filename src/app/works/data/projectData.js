@@ -10,12 +10,7 @@ export const projects = [
     year: "2025",
     client: "Jhanvi Gupta",
     duration: "1 month",
-    services: [
-      "Web Development",
-      "UI/UX Design",
-      "Personal Branding Website",
-      "Portfolio Experience",
-    ],
+    services: ["Web Development", "UI/UX Design", "Portfolio Experience"],
     featured: true,
 
     // Images
@@ -66,8 +61,6 @@ export const projects = [
     // Links
     links: {
       live: "https://www.jhanvigupta.in",
-      github: null,
-      behance: null,
     },
 
     // SEO
@@ -410,12 +403,10 @@ export const projects = [
       },
     },
 
-    tech: ["Next.js", "Tailwind CSS", "React", "Vercel"],
+    tech: ["Next.js"],
 
     links: {
-      live: null,
-      github: null,
-      behance: null,
+      live: "https://furnit-silk.vercel.app/",
     },
 
     seo: {

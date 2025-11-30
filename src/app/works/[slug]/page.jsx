@@ -66,6 +66,27 @@ export default function CaseStudyPage() {
 
         {/* Hero Image - 90% width, reduced height */}
         <div className="mb-16">
+          {/* Quick Access Live Link */}
+          {project.links?.live && (
+            <div className="w-full flex justify-center mb-16 px-6">
+              <a
+                href={project.links.live}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-3 
+                 bg-white text-black 
+                 px-6 py-3 md:px-10 md:py-4 
+                 rounded-full font-medium 
+                 hover:bg-gray-200 
+                 transition-all duration-300 text-base md:text-lg
+                 max-w-xs w-full"
+              >
+                Visit Live Website
+                <ExternalLink className="w-5 h-5" />
+              </a>
+            </div>
+          )}
+
           <div className="w-[90%] mx-auto">
             <div className="relative aspect-[8/3] w-full rounded-lg overflow-hidden">
               <Image
@@ -87,7 +108,7 @@ export default function CaseStudyPage() {
                 <h3 className="text-xs uppercase tracking-[0.2em] text-gray-500 mb-4 font-medium">
                   Client
                 </h3>
-                <p className="text-lg md:text-xl font-light text-white">
+                <p className="text-md md:text-xl font-light text-white">
                   {project.client}
                 </p>
               </div>
@@ -96,7 +117,7 @@ export default function CaseStudyPage() {
                 <h3 className="text-xs uppercase tracking-[0.2em] text-gray-500 mb-4 font-medium">
                   Year
                 </h3>
-                <p className="text-lg md:text-xl font-light text-white">
+                <p className="text-md md:text-xl font-light text-white">
                   {project.year}
                 </p>
               </div>
@@ -105,7 +126,7 @@ export default function CaseStudyPage() {
                 <h3 className="text-xs uppercase tracking-[0.2em] text-gray-500 mb-4 font-medium">
                   Services
                 </h3>
-                <p className="text-lg md:text-xl font-light text-white">
+                <p className="text-md md:text-xl font-light text-white">
                   {(project.services || [project.category])
                     .slice(0, 2)
                     .join(", ")}
@@ -116,7 +137,7 @@ export default function CaseStudyPage() {
                 <h3 className="text-xs  uppercase tracking-[0.2em] text-gray-500 mb-4 font-medium">
                   Category
                 </h3>
-                <p className="text-lg md:text-xl font-light text-white">
+                <p className="text-md md:text-xl font-light text-white">
                   {project.category}
                 </p>
               </div>
@@ -142,7 +163,7 @@ export default function CaseStudyPage() {
               <h3 className="text-2xl md:text-3xl font-light mb-8 text-white">
                 {project.caseStudy?.overview?.heading || "Project Genesis"}
               </h3>
-              <p className="text-xl md:text-2xl text-gray-300 leading-relaxed font-light">
+              <p className="text-md md:text-2xl text-gray-300 leading-relaxed font-light">
                 {project.caseStudy?.overview?.content ||
                   "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences."}
               </p>
@@ -165,7 +186,7 @@ export default function CaseStudyPage() {
               <h3 className="text-2xl md:text-3xl font-light mb-8 text-white">
                 {project.caseStudy?.challenge?.heading || "The Challenge"}
               </h3>
-              <p className="text-xl md:text-2xl text-gray-300 leading-relaxed font-light">
+              <p className="text-md md:text-2xl text-gray-300 leading-relaxed font-light">
                 {project.caseStudy?.challenge?.content ||
                   "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity."}
               </p>
@@ -196,7 +217,7 @@ export default function CaseStudyPage() {
                 </div>
 
                 <blockquote className="relative">
-                  <p className="text-xl md:text-2xl text-white leading-relaxed font-light italic mb-8">
+                  <p className="text-md md:text-2xl text-white leading-relaxed font-light italic mb-8">
                     {project.caseStudy?.review?.content ||
                       "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations."}
                   </p>
@@ -244,7 +265,7 @@ export default function CaseStudyPage() {
               <h3 className="text-2xl md:text-3xl font-light mb-8 text-white">
                 {project.caseStudy?.solution?.heading || "Our Solution"}
               </h3>
-              <p className="text-xl md:text-2xl text-gray-300 leading-relaxed font-light mb-12">
+              <p className="text-md md:text-2xl text-gray-300 leading-relaxed font-light mb-12">
                 {project.caseStudy?.solution?.content ||
                   "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals."}
               </p>
@@ -450,7 +471,7 @@ export default function CaseStudyPage() {
               {/* View All Projects Link */}
               <div className="text-center mt-16">
                 <button
-                  onClick={() => router.push("/work")}
+                  onClick={() => router.push("/works")}
                   className="text-white hover:text-gray-300 transition-colors duration-300 text-lg font-light uppercase tracking-wider"
                 >
                   View All Projects
