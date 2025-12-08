@@ -1,10 +1,10 @@
 // app/sitemap.ts
 import { MetadataRoute } from "next";
-
+import { seoPages } from "./seo/data/seoPages"; // adjust path
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://weularity.com";
 
-  return [
+  const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
       lastModified: new Date(),
@@ -134,4 +134,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
   ];
+  const seoRoutes: MetadataRoute.Sitemap = seoPages.map((page) => ({
+    url: `${baseUrl}/seo/${page.slug}`,
+    lastModified: new Date(),
+    changeFrequency: "daily",
+    priority: 0.9,
+  }));
+  return [...staticRoutes, ...seoRoutes];
 }
