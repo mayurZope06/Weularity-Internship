@@ -8,7 +8,7 @@ import Link from "next/link";
 
 export async function generateMetadata({ params }) {
   // Wait for params first
-  const { slug } = await Promise.resolve(params);
+  const { slug } = await params; // ✅ Fixed here too
 
   // Then fetch your SEO page
   const page = getSeoPage(slug); // or await if getSeoPage is async
@@ -33,7 +33,7 @@ export async function generateMetadata({ params }) {
 }
 
 export default async function SEOPage({ params }) {
-  const { slug } = params; // Now safe
+  const { slug } = await params; // ✅ Fixed: Added await
   const page = getSeoPage(slug); // synchronous local lookup
 
   if (!page) return notFound();
