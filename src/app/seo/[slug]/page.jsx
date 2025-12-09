@@ -79,8 +79,8 @@ export default async function SEOPage({ params }) {
         dangerouslySetInnerHTML={{ __html: htmlWithIds }}
       />
 
-      <div className="mt-16 p-8 bg-blue-50 rounded-2xl border border-blue-200 text-center">
-        <h2 className="text-2xl font-semibold mb-3">
+      <div className="mt-16 p-8 bg-white rounded-2xl border border-[#A5A5A5] text-center">
+        <h2 className="text-2xl text-black font-semibold mb-3">
           Want a High-Quality Website for Your Business?
         </h2>
         <p className="text-gray-700 mb-6">
@@ -88,7 +88,7 @@ export default async function SEOPage({ params }) {
         </p>
         <Link
           href="/contact"
-          className="inline-block bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 transition"
+          className="inline-block bg-black text-white px-6 py-3 rounded-xl hover:bg-white hover:border border border-black hover:text-black transition"
         >
           Contact Us Now
         </Link>

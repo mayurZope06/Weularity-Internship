@@ -448,6 +448,146 @@ export const seoPages = [
     <p>Yes, we offer full digital marketing, including design, SEO, ads, and social media.</p>
   `,
   },
+  {
+    slug: "affordable-website-development-packages",
+    title:
+      "Affordable Website Development Packages | Budget-Friendly Web Design & Pricing – Weularity",
+    description:
+      "Looking for affordable website development packages? Weularity offers budget-friendly website design, responsive web development, eCommerce websites, SEO-ready sites, and complete digital solutions at the best price.",
+    keywords: [
+      "affordable website development packages",
+      "affordable website design",
+      "budget website development",
+      "low cost website design",
+      "website development pricing",
+      "website design packages",
+      "cheap website design services",
+      "affordable web development india",
+      "business website package",
+      "ecommerce website packages",
+      "small business website packages",
+      "best affordable website development",
+    ],
+    heading:
+      "Affordable Website Development Packages – High Quality Websites at the Best Price",
+    content: `
+    <p>
+      At <strong>Weularity</strong>, we believe every business deserves a professional online presence—without paying huge amounts. That's why we offer <strong>affordable website development packages</strong> designed for startups, small businesses, entrepreneurs, and growing brands. Our affordable website design services combine premium quality with <em>budget-friendly pricing</em> that works perfectly for Indian businesses.
+    </p>
+
+    <p>
+      If you're searching for <strong>affordable website development packages</strong> that don’t compromise on quality, you've landed at the right place. We specialize in budget-friendly website development solutions that deliver real results without breaking your budget.
+    </p>
+
+    <h2>Why Choose Affordable Website Development Packages?</h2>
+    <p>
+      In today’s digital world, having an affordable website design isn’t just a luxury—it’s a necessity. Whether you're a startup establishing your online presence or an existing business wanting to scale digitally, the cost of website development shouldn’t stop you from growing.
+    </p>
+
+    <p>
+      Our websites are modern, blazing fast, SEO-ready, and built using advanced technologies like <strong>Next.js, React, Tailwind CSS, Node.js, and Headless CMS systems</strong>. You get premium-coded performance, smooth UI/UX, and long-term scalability—all at a pocket-friendly price.
+    </p>
+
+    <h2>Our Affordable Website Development Packages</h2>
+    <p>Choose the package that suits your business needs and budget.</p>
+
+    <h3>1. Basic Website Package (Ideal for Small Businesses)</h3>
+    <ul>
+      <li>Up to 5 Pages (Home, About, Services, Gallery, Contact)</li>
+      <li>Mobile-friendly responsive design</li>
+      <li>High-speed performance</li>
+      <li>Basic on-page SEO optimization</li>
+      <li>Contact form + WhatsApp integration</li>
+      <li>Google Maps & social media links</li>
+    </ul>
+
+    <h3>2. Standard Website Package (Most Popular)</h3>
+    <ul>
+      <li>Up to 10 Pages</li>
+      <li>Custom UI/UX design</li>
+      <li>Blog integration + SEO-optimized structure</li>
+      <li>Animations & interactive elements</li>
+      <li>Advanced mobile optimization</li>
+      <li>Google Analytics & Search Console setup</li>
+    </ul>
+
+    <h3>3. Advanced Business Website Package</h3>
+    <ul>
+      <li>Unlimited pages</li>
+      <li>Premium Next.js website with lightning-fast performance</li>
+      <li>High-end UI/UX animations & transitions</li>
+      <li>Lead generation system</li>
+      <li>Chatbot & CRM integration</li>
+      <li>Complete on-page SEO optimization</li>
+    </ul>
+
+    <h3>4. E-commerce Website Development Package</h3>
+    <ul>
+      <li>Product catalog + categories</li>
+      <li>Secure online payment gateway</li>
+      <li>Order tracking & inventory management</li>
+      <li>Customer dashboard</li>
+      <li>WhatsApp cart and checkout options</li>
+      <li>SEO-optimized product pages</li>
+    </ul>
+
+    <h2>What’s Included in Every Package?</h2>
+    <ul>
+      <li>Fully responsive design (mobile + tablet + desktop)</li>
+      <li>High-speed performance optimization</li>
+      <li>Essential on-page SEO setup</li>
+      <li>Security setup & spam protection</li>
+      <li>Free technical support for 30 days</li>
+      <li>Modern, clean, and professional UI design</li>
+    </ul>
+
+    <h2>Why Choose Weularity for Affordable Web Development?</h2>
+    <p>We provide maximum value at the minimum cost. Our websites are not cheap templates—they are custom engineered for performance.</p>
+
+    <ul>
+      <li>Custom-designed layouts built from scratch</li>
+      <li>SEO-friendly websites that can rank</li>
+      <li>Ultra-fast performance using Next.js</li>
+      <li>Secure, scalable, and future-ready</li>
+      <li>Experienced team in design, development & branding</li>
+      <li>Affordable pricing with full transparency</li>
+    </ul>
+
+    <h2>Perfect for These Businesses</h2>
+    <ul>
+      <li>Startups & entrepreneurs</li>
+      <li>Small and medium-sized businesses</li>
+      <li>Local shops, salons, and restaurants</li>
+      <li>Doctors, clinics & healthcare professionals</li>
+      <li>Coaches, trainers & educators</li>
+      <li>E-commerce sellers & D2C brands</li>
+    </ul>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. How affordable are your website packages?</h3>
+    <p>Our pricing is designed to fit small business budgets while still offering premium quality. Contact us for customized pricing.</p>
+
+    <h3>2. Can I upgrade my website package later?</h3>
+    <p>Yes, you can easily upgrade as your business grows.</p>
+
+    <h3>3. Are your websites SEO-friendly?</h3>
+    <p>Absolutely. Every website includes SEO-ready architecture and on-page optimization.</p>
+
+    <h3>4. Do you also provide content, hosting, and domain?</h3>
+    <p>Yes. Hosting can be included, and we help you choose the best domain for your business.</p>
+
+    <h3>5. How long does it take to build an affordable website?</h3>
+    <p>Depending on the package, it usually takes between 7–21 days.</p>
+
+    <h2>Start Your Affordable Website Today</h2>
+    <p>
+      Ready to build a beautiful, modern, and affordable website for your business? Weularity is here to help you grow online with high-quality development at the best price.
+    </p>
+
+    <a href="/contact" class="cta-button">Get a Quote</a>
+  `,
+  },
 
   // ---- Add unlimited more here ----
 ];

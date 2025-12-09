@@ -8,6 +8,7 @@ import { useRef, useEffect } from "react";
 import { FiArrowUpRight } from "react-icons/fi";
 import { gsap } from "gsap";
 import { motion } from "framer-motion";
+import ReactMarkdown from "react-markdown";
 
 export default function BlogDetailsPage() {
   const { id } = useParams();
@@ -283,15 +284,26 @@ export default function BlogDetailsPage() {
               );
             } else {
               return (
-                <motion.p
+                <motion.div
                   key={idx}
                   variants={fadeInUp}
                   initial="hidden"
                   animate="visible"
                   transition={{ duration: 0.6, delay }}
                 >
-                  {paragraph}
-                </motion.p>
+                  <ReactMarkdown
+                    components={{
+                      p: ({ children }) => <p className="mb-4">{children}</p>,
+                      strong: ({ children }) => (
+                        <strong className="font-bold text-white">
+                          {children}
+                        </strong>
+                      ),
+                    }}
+                  >
+                    {paragraph}
+                  </ReactMarkdown>
+                </motion.div>
               );
             }
           })}
