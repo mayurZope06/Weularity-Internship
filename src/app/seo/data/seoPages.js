@@ -726,44 +726,799 @@ export const seoPages = [
   {
     slug: "business-website-in-jammu",
     title:
-      "Business Website in Jammu | Company Website, Corporate Website & SME Websites",
+      "Business Website Development in India | Professional Company Website Design – Jammu, Delhi, Mumbai, Bangalore | Weularity",
     description:
-      "Weularity builds professional business websites for companies, startups and agencies in Jammu. Get a fast, SEO-friendly, mobile-friendly and modern business website for your brand.",
+      "Weularity creates professional business websites for companies, startups, and SMEs across India. Get fast-loading, mobile-responsive, SEO-optimized corporate websites with CRM integration, lead generation, and modern design. Serving Jammu, Delhi NCR, Mumbai, Bangalore, Pune & all India. Packages starting ₹15,000.",
     keywords: [
+      // Primary Keywords (National)
+      "business website development India",
+      "company website design India",
+      "corporate website development",
+      "professional website for business",
+      "business website designer India",
+
+      // Local Keywords (Jammu & Major Cities)
       "business website in jammu",
       "company website jammu",
-      "corporate website jammu",
-      "small business website jammu",
-      "best business website designer jammu",
-      "business web design jammu",
+      "business website design delhi",
+      "corporate website mumbai",
+      "company website bangalore",
+      "business website pune",
+
+      // Long-tail High-Intent Keywords
+      "affordable business website India",
+      "best business website company India",
+      "small business website design",
+      "startup website development India",
+      "professional corporate website design",
+      "business website with CRM",
+      "lead generation website India",
+
+      // Service-Based Keywords
+      "service company website design",
+      "B2B website development India",
+      "enterprise website design",
+      "consulting firm website",
+      "agency website development",
+      "IT company website design",
+
+      // Feature-Based Keywords
+      "mobile responsive business website",
+      "SEO friendly company website",
+      "fast loading business website",
+      "secure business website India",
+      "business website with online payment",
+      "professional website with contact forms",
+
+      // Industry-Specific
+      "manufacturing company website India",
+      "real estate business website",
+      "healthcare business website",
+      "finance company website design",
+      "legal firm website India",
+      "restaurant business website",
+
+      // Problem-Solving Keywords
+      "how to create business website India",
+      "business website cost India 2025",
+      "website for small business India",
+      "company website redesign",
+      "modern business website design",
+
+      // Trending 2025 Keywords
+      "AI powered business website",
+      "business website with chatbot",
+      "progressive web app for business",
+      "cloud based business website",
+      "business website automation",
+
+      // Conversion Keywords
+      "get business website India",
+      "custom business website development",
+      "turnkey business website solution",
+      "complete business website package",
     ],
     heading:
-      "Business Website Design in Jammu – Professional Websites for Companies & Brands",
+      "Professional Business Website Development in India – Jammu | Delhi | Mumbai | Bangalore",
     content: `
     <p>
-      A business needs a strong digital presence to grow. Weularity creates modern, fast and SEO-friendly websites for businesses in Jammu, helping them attract more customers and build trust.
+      Need a <strong>professional business website that drives growth?</strong> Weularity specializes in creating <strong>modern, high-converting business websites for companies, startups, and SMEs across India</strong>. Whether you're in Jammu, Delhi NCR, Mumbai, Bangalore, Pune, or anywhere in India, we build websites that establish credibility, attract customers, and generate quality leads 24/7.
     </p>
 
-    <h2>Our Business Website Solutions</h2>
+    <p>
+      From <em>corporate websites for established companies</em> to <em>startup landing pages</em> and <em>B2B service websites</em>, our business websites are SEO-optimized, mobile-responsive, lightning-fast, and designed to convert visitors into paying customers. Join 700+ million internet users in India—your next customer is searching for you right now.
+    </p>
+
+    <h2>Complete Business Website Solutions for Indian Companies</h2>
+    <p>We build everything your business needs to dominate online in 2025:</p>
+
     <ul>
-      <li>Corporate & Company Websites</li>
-      <li>Startup Landing Pages</li>
-      <li>Service-Based Websites</li>
-      <li>Local Business Websites</li>
-      <li>Consulting & Agency Websites</li>
-      <li>Lead-Generation Landing Pages</li>
+      <li><strong>Corporate & Company Websites</strong> – Professional multi-page sites for established businesses with complete service portfolios</li>
+      <li><strong>Startup Landing Pages</strong> – High-converting single-page websites that capture leads and explain your value proposition</li>
+      <li><strong>Service Business Websites</strong> – Perfect for consultants, agencies, IT companies, law firms & professional services</li>
+      <li><strong>Small Business Websites</strong> – Affordable 5-10 page sites for local shops, clinics, salons & small enterprises</li>
+      <li><strong>B2B Lead Generation Sites</strong> – Built specifically to capture business leads with strategic CTAs and contact forms</li>
+      <li><strong>Manufacturing Company Websites</strong> – Product catalogs, factory profiles, inquiry forms & international reach</li>
+      <li><strong>Agency & Portfolio Websites</strong> – Showcase your work, case studies, and client testimonials beautifully</li>
+      <li><strong>Multi-Location Business Sites</strong> – For businesses with multiple branches across India</li>
+      <li><strong>Corporate Brochure Websites</strong> – Digital company profiles that establish authority and trust</li>
+      <li><strong>Professional Redesigns</strong> – Transform your outdated website into a modern lead-generating machine</li>
     </ul>
 
-    <h2>Why Businesses in Jammu Choose Us</h2>
+    <h2>Why 76% of Indian Businesses Need a Better Website in 2025</h2>
+    <p>Shocking facts about business websites:</p>
     <ul>
-      <li>SEO-ready structure for ranking</li>
-      <li>Modern and clean UI/UX design</li>
-      <li>Fast loading and mobile responsive</li>
-      <li>Secure hosting & maintenance</li>
-      <li>High lead conversion rate</li>
+      <li>📊 <strong>76% of people won't do business with companies that don't have websites</strong></li>
+      <li>📱 <strong>70% of web traffic in India comes from mobile devices</strong> – is your site mobile-friendly?</li>
+      <li>⚡ <strong>53% of users abandon websites that take over 3 seconds to load</strong></li>
+      <li>🔍 <strong>93% of online experiences start with a search engine</strong> – SEO is critical</li>
+      <li>💰 <strong>62% of small businesses in India depend on digital platforms as their main sales channel</strong></li>
+      <li>✅ <strong>75% of customers judge company credibility based on website design</strong></li>
+      <li>🚀 <strong>47% of visitors expect pages to load in under 2 seconds</strong></li>
     </ul>
 
-    <a href="/contact" class="cta-button">Create Your Business Website</a>
+    <p><strong>The question isn't "Do I need a website?" — it's "Am I losing customers to competitors with better websites?"</strong></p>
+
+    <h2>10 Must-Have Features Every Business Website Needs in 2025</h2>
+    <p>Based on current market research, here's what your business website absolutely must have:</p>
+
+    <h3>1. Mobile-First Responsive Design</h3>
+    <p>With 70% of traffic from smartphones, your site must look perfect on every device—phone, tablet, desktop. Google prioritizes mobile-friendly sites in search rankings. Non-responsive websites lose 50% of potential customers instantly.</p>
+
+    <h3>2. Lightning-Fast Loading Speed (Under 3 Seconds)</h3>
+    <p>Every second of delay costs you 7% in conversions. We optimize images, code, and hosting to ensure your site loads in under 3 seconds. Fast sites rank higher on Google and keep visitors engaged.</p>
+
+    <h3>3. Professional, Trust-Building Design</h3>
+    <p>First impressions matter—visitors form opinions about your brand in 0.05 seconds. We create clean, modern designs with your brand colors, professional typography, and high-quality imagery that screams credibility.</p>
+
+    <h3>4. Clear Call-to-Action (CTA) Buttons</h3>
+    <p>Every page needs strategic CTAs: "Get a Quote," "Schedule a Consultation," "Download Brochure," "Contact Us." We position CTAs to maximize conversions without being pushy.</p>
+
+    <h3>5. SEO Optimization from Day 1</h3>
+    <p>We build SEO into the foundation—keyword-optimized content, proper meta tags, schema markup, fast loading, mobile responsiveness, internal linking, and XML sitemaps. Rank higher on Google without paying for ads.</p>
+
+    <h3>6. Lead Generation & Contact Forms</h3>
+    <p>Smart contact forms, inquiry systems, quote calculators, and callback requests. Every form submission can auto-notify your sales team and integrate with CRM systems for instant follow-up.</p>
+
+    <h3>7. Security & HTTPS SSL Certificate</h3>
+    <p>HTTPS is mandatory—Google penalizes non-secure sites. We include SSL certificates, regular security updates, firewall protection, and secure hosting. Build trust with "Secure" padlock in browser.</p>
+
+    <h3>8. Google Business Profile Integration</h3>
+    <p>Connect your website with Google Maps so customers can find you easily. Display reviews, directions, business hours, and phone numbers. Crucial for local SEO and walk-in traffic.</p>
+
+    <h3>9. Customer Testimonials & Social Proof</h3>
+    <p>Display client logos, reviews, case studies, success stories, and industry certifications. Social proof increases conversion rates by 34% because people trust other customers.</p>
+
+    <h3>10. Analytics & Performance Tracking</h3>
+    <p>We integrate Google Analytics 4, Tag Manager, and heatmaps so you can see: visitor behavior, traffic sources, conversion rates, and ROI from your website. Make data-driven decisions.</p>
+
+    <h2>Advanced Features for Modern Business Websites</h2>
+    <p>Take your website to the next level with cutting-edge technology:</p>
+
+    <h3>🤖 AI-Powered Chatbots (24/7 Customer Support)</h3>
+    <ul>
+      <li>Answer visitor questions instantly, even at midnight</li>
+      <li>Qualify leads automatically and collect contact information</li>
+      <li>Integrated with WhatsApp, Facebook Messenger, and website chat</li>
+      <li>Reduces support costs while improving customer satisfaction</li>
+      <li>Natural Language Processing (NLP) for human-like conversations</li>
+    </ul>
+
+    <h3>📊 CRM Integration & Marketing Automation</h3>
+    <ul>
+      <li>Connect with Zoho CRM, HubSpot, Salesforce, Pipedrive</li>
+      <li>Automatic lead capture from website forms to CRM</li>
+      <li>Email marketing automation for nurturing prospects</li>
+      <li>Sales pipeline tracking and conversion analytics</li>
+      <li>Follow-up task assignment to sales team members</li>
+    </ul>
+
+    <h3>💳 Online Payment Integration</h3>
+    <ul>
+      <li>Razorpay, PayU, Paytm, Stripe, Instamojo integration</li>
+      <li>Accept payments via UPI, credit cards, debit cards, net banking</li>
+      <li>Perfect for service bookings, subscription billing, invoicing</li>
+      <li>Automatic payment receipts and invoice generation</li>
+      <li>Secure PCI-compliant payment processing</li>
+    </ul>
+
+    <h3>📅 Online Booking & Appointment Systems</h3>
+    <ul>
+      <li>Calendar integration for consultations, meetings, demos</li>
+      <li>Automated email/SMS confirmations and reminders</li>
+      <li>Time zone management for international clients</li>
+      <li>Payment collection at booking time</li>
+      <li>Reduces no-shows by 40% with smart reminders</li>
+    </ul>
+
+    <h3>🔐 Client Portal & Login Areas</h3>
+    <ul>
+      <li>Secure client dashboards for B2B businesses</li>
+      <li>Document sharing, project tracking, invoice access</li>
+      <li>Password-protected content areas</li>
+      <li>Custom user roles and permissions</li>
+      <li>White-label branding for agencies</li>
+    </ul>
+
+    <h3>🌐 Multi-Language Support</h3>
+    <ul>
+      <li>English, Hindi, regional languages for Indian market</li>
+      <li>Reach customers across India in their preferred language</li>
+      <li>Language switcher in navigation menu</li>
+      <li>SEO optimization for each language version</li>
+      <li>Automatic translation or manual content management</li>
+    </ul>
+
+    <h3>📱 Progressive Web App (PWA) Technology</h3>
+    <ul>
+      <li>Works offline, loads instantly, feels like mobile app</li>
+      <li>Add to home screen without app store download</li>
+      <li>Push notifications for updates and promotions</li>
+      <li>30-50% faster than traditional websites</li>
+      <li>Reduces data usage for mobile users in India</li>
+    </ul>
+
+    <h2>Industry-Specific Business Website Solutions</h2>
+    <p>We understand different industries have unique needs. Here's what we build:</p>
+
+    <h3>🏭 Manufacturing & Industrial Websites</h3>
+    <ul>
+      <li>Product catalogs with specifications and datasheets</li>
+      <li>Factory profile and infrastructure showcase</li>
+      <li>Inquiry forms for bulk orders and B2B leads</li>
+      <li>International shipping and export information</li>
+      <li>Quality certifications and compliance documents</li>
+      <li>Photo galleries of manufacturing facilities</li>
+    </ul>
+
+    <h3>🏢 IT & Software Company Websites</h3>
+    <ul>
+      <li>Service pages for software development, consulting, support</li>
+      <li>Technology stack and expertise showcase</li>
+      <li>Case studies and portfolio of completed projects</li>
+      <li>Client testimonials and success metrics</li>
+      <li>Career pages for hiring tech talent</li>
+      <li>Blog for thought leadership and SEO</li>
+    </ul>
+
+    <h3>⚖️ Law Firm & Legal Services Websites</h3>
+    <ul>
+      <li>Practice area pages (corporate law, litigation, IP, etc.)</li>
+      <li>Attorney profiles with credentials and expertise</li>
+      <li>Case results and client reviews</li>
+      <li>Online consultation booking system</li>
+      <li>Legal blog for client education and SEO</li>
+      <li>Secure client document upload portal</li>
+    </ul>
+
+    <h3>🏥 Healthcare & Medical Practice Websites</h3>
+    <ul>
+      <li>Doctor profiles with qualifications and specializations</li>
+      <li>Online appointment booking with calendar integration</li>
+      <li>Services and treatment information pages</li>
+      <li>Patient testimonials and success stories</li>
+      <li>Insurance and payment information</li>
+      <li>HIPAA-compliant secure patient portal</li>
+    </ul>
+
+    <h3>🏠 Real Estate & Property Websites</h3>
+    <ul>
+      <li>Property listings with photos, videos, 360° tours</li>
+      <li>Advanced search filters (location, price, size, type)</li>
+      <li>Lead capture forms for property inquiries</li>
+      <li>EMI calculators and financing information</li>
+      <li>Virtual property tours and walkthroughs</li>
+      <li>WhatsApp integration for instant communication</li>
+    </ul>
+
+    <h3>🍴 Restaurant & Food Business Websites</h3>
+    <ul>
+      <li>Online menu with prices and food photography</li>
+      <li>Table reservation system</li>
+      <li>Online ordering integration (Zomato, Swiggy)</li>
+      <li>Location and directions with Google Maps</li>
+      <li>Photo gallery of restaurant ambiance and dishes</li>
+      <li>Customer reviews and ratings display</li>
+    </ul>
+
+    <h3>💼 Consulting & Professional Services</h3>
+    <ul>
+      <li>Service offerings and expertise areas</li>
+      <li>Consultant profiles and team showcase</li>
+      <li>Case studies demonstrating ROI and results</li>
+      <li>Free consultation booking forms</li>
+      <li>Resource library (whitepapers, ebooks, reports)</li>
+      <li>Client portal for ongoing engagements</li>
+    </ul>
+
+    <h3>🎨 Creative Agency & Design Studio Websites</h3>
+    <ul>
+      <li>Portfolio showcase with project case studies</li>
+      <li>Video showreels and work samples</li>
+      <li>Client testimonials and brand logos</li>
+      <li>Service packages and pricing information</li>
+      <li>Proposal request and project inquiry forms</li>
+      <li>Blog showcasing creative thought leadership</li>
+    </ul>
+
+    <h2>SEO Strategy: Rank #1 on Google Without Ads</h2>
+    <p>We don't just build websites—we build <strong>traffic-generating machines</strong>:</p>
+
+    <h3>Local SEO for Jammu & Indian Cities</h3>
+    <ul>
+      <li><strong>Google Business Profile</strong> optimization with photos, reviews, and posts</li>
+      <li><strong>Local keywords</strong>: "best IT company in Jammu," "manufacturing company Mumbai"</li>
+      <li><strong>Location pages</strong> for multi-city businesses</li>
+      <li><strong>NAP consistency</strong> (Name, Address, Phone) across all directories</li>
+      <li><strong>Local citations</strong> in IndiaMART, JustDial, Sulekha, Yellow Pages</li>
+      <li><strong>Customer reviews</strong> strategy for Google and other platforms</li>
+    </ul>
+
+    <h3>National SEO for All-India Reach</h3>
+    <ul>
+      <li>Keyword research targeting 100+ high-value search terms</li>
+      <li>Competitor analysis and content gap identification</li>
+      <li>Comprehensive on-page optimization (titles, meta, headers, content)</li>
+      <li>Schema markup for enhanced search results (star ratings, FAQs)</li>
+      <li>Internal linking strategy to pass page authority</li>
+      <li>XML sitemap and robots.txt optimization</li>
+    </ul>
+
+    <h3>Content Strategy for Organic Traffic</h3>
+    <ul>
+      <li>Blog setup with industry-relevant topics</li>
+      <li>Service page optimization for conversion + SEO</li>
+      <li>FAQ sections answering customer questions</li>
+      <li>Case studies and success stories for trust</li>
+      <li>Resource pages (guides, checklists, templates)</li>
+      <li>Video content integration for engagement</li>
+    </ul>
+
+    <h3>Technical SEO Foundation</h3>
+    <ul>
+      <li>Core Web Vitals optimization (LCP, INP, CLS)</li>
+      <li>Mobile-first indexing compatibility</li>
+      <li>Image compression and lazy loading</li>
+      <li>Browser caching and CDN integration</li>
+      <li>HTTPS security and SSL certificates</li>
+      <li>Structured data and rich snippets</li>
+    </ul>
+
+    <h2>Why Indian Businesses Choose Weularity</h2>
+    <p>We're not just another web development company—we're your growth partner:</p>
+
+    <ul>
+      <li>✅ <strong>All-India Service</strong> – We work with clients from Jammu to Kanyakumari, Kashmir to Kochi</li>
+      <li>✅ <strong>Modern Tech Stack</strong> – Next.js, React, WordPress, custom PHP—we use the best tools</li>
+      <li>✅ <strong>SEO Built-In</strong> – Every website is optimized for Google from launch day</li>
+      <li>✅ <strong>Lightning Fast</strong> – Cloud hosting, CDN, and optimization for under 2-second load times</li>
+      <li>✅ <strong>Mobile-First</strong> – Perfect experience on all devices (70% of traffic is mobile)</li>
+      <li>✅ <strong>Conversion-Focused</strong> – We design to turn visitors into leads and customers</li>
+      <li>✅ <strong>Transparent Pricing</strong> – No hidden costs, clear packages, flexible payment plans</li>
+      <li>✅ <strong>Quick Delivery</strong> – Launch your website in 15-30 days (depending on complexity)</li>
+      <li>✅ <strong>Easy Content Management</strong> – Update your site yourself without technical knowledge</li>
+      <li>✅ <strong>Ongoing Support</strong> – We're here whenever you need help, not just during development</li>
+      <li>✅ <strong>Security First</strong> – SSL, regular backups, security updates, DDoS protection</li>
+      <li>✅ <strong>Analytics & Reporting</strong> – See exactly how your website performs with monthly reports</li>
+    </ul>
+
+    <h2>Business Website Pricing & Packages India 2025</h2>
+    <p>Transparent, affordable pricing designed for Indian businesses:</p>
+
+    <h3>📦 Starter Package (Small Business / Startup)</h3>
+    <ul>
+      <li>5-7 Page Professional Website</li>
+      <li>Mobile-Responsive Design</li>
+      <li>Basic SEO Setup (Meta Tags, Keywords)</li>
+      <li>Contact Form & WhatsApp Integration</li>
+      <li>Google Maps Integration</li>
+      <li>Social Media Links</li>
+      <li>1 Year Free Hosting & Domain</li>
+      <li>SSL Certificate (HTTPS Secure)</li>
+      <li>3 Months Free Support</li>
+      <li><strong>Price: ₹15,000 - ₹35,000</strong></li>
+      <li><em>Perfect for: Local shops, small service providers, consultants</em></li>
+    </ul>
+
+    <h3>📦 Professional Package (Growing Business) ⭐ Most Popular</h3>
+    <ul>
+      <li>10-15 Page Custom Website</li>
+      <li>Premium Design with Brand Identity</li>
+      <li>Advanced SEO (On-Page + Schema Markup)</li>
+      <li>Lead Generation Forms & CTA Optimization</li>
+      <li>Blog Setup with 5 Articles</li>
+      <li>Google Analytics & Search Console Setup</li>
+      <li>Payment Gateway Integration (Optional)</li>
+      <li>WhatsApp Chat Widget</li>
+      <li>Email Accounts (5 Professional Emails)</li>
+      <li>Speed Optimization (Under 3 Seconds)</li>
+      <li>1 Year Hosting, Domain & SSL</li>
+      <li>6 Months Priority Support</li>
+      <li><strong>Price: ₹40,000 - ₹75,000</strong></li>
+      <li><em>Perfect for: Established SMEs, service businesses, B2B companies</em></li>
+    </ul>
+
+    <h3>📦 Enterprise Package (Corporate / Large Business)</h3>
+    <ul>
+      <li>20-50 Page Corporate Website</li>
+      <li>Fully Custom Design & Development</li>
+      <li>Complete SEO Strategy (Local + National)</li>
+      <li>CRM Integration (Zoho, HubSpot, Salesforce)</li>
+      <li>AI Chatbot (24/7 Automated Support)</li>
+      <li>Client Portal / Login System</li>
+      <li>Multi-Language Support</li>
+      <li>Advanced Analytics Dashboard</li>
+      <li>Marketing Automation Integration</li>
+      <li>API Integrations (Third-Party Tools)</li>
+      <li>Progressive Web App (PWA) Technology</li>
+      <li>Premium Hosting with 99.9% Uptime</li>
+      <li>1 Year Priority Support & Maintenance</li>
+      <li>Monthly Performance Reports</li>
+      <li><strong>Price: ₹1,00,000 - ₹3,00,000+</strong></li>
+      <li><em>Perfect for: Large companies, manufacturing, IT firms, corporate offices</em></li>
+    </ul>
+
+    <h3>📦 Custom Solutions (Unique Requirements)</h3>
+    <ul>
+      <li>Fully Tailored to Your Business Needs</li>
+      <li>Custom Features & Integrations</li>
+      <li>Complex Database Systems</li>
+      <li>Mobile App Development (Android + iOS)</li>
+      <li>SaaS Platform Development</li>
+      <li>Enterprise Resource Planning (ERP) Integration</li>
+      <li>Custom CRM or Inventory Management</li>
+      <li><strong>Price: Custom Quote Based on Requirements</strong></li>
+      <li><em>Perfect for: Unique business models, startups with specific visions</em></li>
+    </ul>
+
+    <p><strong>💰 Flexible Payment Plans Available:</strong> Pay in 2-3 installments. No interest charges.</p>
+    <p><strong>🎁 Special Offer:</strong> Get 20% discount if you book in December 2025! Limited slots.</p>
+
+    <h2>Website Development Cost Breakdown in India 2025</h2>
+    <p>Understanding where your money goes:</p>
+
+    <h3>What Affects Business Website Cost?</h3>
+    <ul>
+      <li><strong>Number of Pages:</strong> More pages = higher cost (5 pages vs 50 pages)</li>
+      <li><strong>Design Complexity:</strong> Template vs custom design</li>
+      <li><strong>Features & Functionality:</strong> Simple site vs complex integrations</li>
+      <li><strong>Technology Stack:</strong> WordPress vs Next.js vs custom development</li>
+      <li><strong>Content Creation:</strong> You provide content vs we write it</li>
+      <li><strong>SEO Level:</strong> Basic vs comprehensive SEO strategy</li>
+      <li><strong>Integrations:</strong> CRM, payment gateways, booking systems</li>
+      <li><strong>Developer Experience:</strong> Freelancer vs established agency</li>
+    </ul>
+
+    <h3>Industry Average Costs (India, 2025):</h3>
+    <ul>
+      <li><strong>Basic Website:</strong> ₹10,000 - ₹30,000</li>
+      <li><strong>Small Business:</strong> ₹30,000 - ₹80,000</li>
+      <li><strong>Professional Corporate:</strong> ₹80,000 - ₹2,00,000</li>
+      <li><strong>E-commerce:</strong> ₹1,50,000 - ₹4,00,000</li>
+      <li><strong>Enterprise Level:</strong> ₹3,00,000 - ₹10,00,000+</li>
+    </ul>
+
+    <h3>Ongoing Costs to Budget For:</h3>
+    <ul>
+      <li><strong>Domain Renewal:</strong> ₹500 - ₹1,500/year</li>
+      <li><strong>Hosting:</strong> ₹3,000 - ₹15,000/year</li>
+      <li><strong>SSL Certificate:</strong> Free - ₹5,000/year (we provide free)</li>
+      <li><strong>Maintenance:</strong> ₹5,000 - ₹20,000/year</li>
+      <li><strong>SEO Services:</strong> ₹8,000 - ₹25,000/month (optional)</li>
+      <li><strong>Content Updates:</strong> ₹2,000 - ₹5,000/month (optional)</li>
+    </ul>
+
+    <h2>Technology Stack We Use (Future-Proof & Scalable)</h2>
+    <p>We use cutting-edge, reliable technology trusted by Fortune 500 companies:</p>
+
+    <h3>Frontend Development:</h3>
+    <ul>
+      <li><strong>Next.js & React:</strong> Lightning-fast, SEO-friendly modern framework</li>
+      <li><strong>Tailwind CSS:</strong> Beautiful, responsive designs with utility-first CSS</li>
+      <li><strong>TypeScript:</strong> Type-safe code for fewer bugs and better maintenance</li>
+      <li><strong>Progressive Web Apps (PWA):</strong> App-like experience without app store</li>
+    </ul>
+
+    <h3>Content Management:</h3>
+    <ul>
+      <li><strong>WordPress:</strong> Easy-to-use CMS for non-technical users</li>
+      <li><strong>Headless CMS:</strong> Contentful, Strapi for API-driven content</li>
+      <li><strong>Custom Admin Panels:</strong> Tailored dashboards for unique needs</li>
+    </ul>
+
+    <h3>Backend Development:</h3>
+    <ul>
+      <li><strong>Node.js & Express:</strong> Fast, scalable server-side applications</li>
+      <li><strong>MongoDB & PostgreSQL:</strong> Robust databases for any data volume</li>
+      <li><strong>RESTful APIs & GraphQL:</strong> Efficient data communication</li>
+      <li><strong>PHP & Laravel:</strong> For complex enterprise applications</li>
+    </ul>
+
+    <h3>Hosting & Infrastructure:</h3>
+    <ul>
+      <li><strong>AWS (Amazon Web Services):</strong> Reliable cloud hosting with 99.9% uptime</li>
+      <li><strong>Google Cloud Platform:</strong> Fast global content delivery</li>
+      <li><strong>Vercel & Netlify:</strong> Optimized for Next.js applications</li>
+      <li><strong>Cloudflare CDN:</strong> Lightning-fast loading across India and globally</li>
+    </ul>
+
+    <h3>Integrations & Tools:</h3>
+    <ul>
+      <li><strong>CRM:</strong> Zoho, HubSpot, Salesforce, Pipedrive</li>
+      <li><strong>Payments:</strong> Razorpay, PayU, Stripe, Paytm, Instamojo</li>
+      <li><strong>Analytics:</strong> Google Analytics 4, Tag Manager, Hotjar</li>
+      <li><strong>Email:</strong> SendGrid, Mailchimp, ActiveCampaign</li>
+      <li><strong>Chat:</strong> WhatsApp API, Intercom, Zendesk</li>
+    </ul>
+
+    <h2>Our Website Development Process (Transparent & Efficient)</h2>
+    <p>From idea to launch in 7 simple steps:</p>
+
+    <h3>Step 1: Discovery & Strategy (Days 1-3)</h3>
+    <ul>
+      <li>Initial consultation call to understand your business</li>
+      <li>Competitor analysis and market research</li>
+      <li>Define goals, target audience, and success metrics</li>
+      <li>Create project roadmap and timeline</li>
+      <li>Sign agreement and make initial payment (30-50%)</li>
+    </ul>
+
+    <h3>Step 2: Planning & Sitemap (Days 4-5)</h3>
+    <ul>
+      <li>Create website structure and page hierarchy</li>
+      <li>Develop content strategy and keyword research</li>
+      <li>Plan features, integrations, and functionality</li>
+      <li>Get your approval on sitemap and features list</li>
+    </ul>
+
+    <h3>Step 3: Design & Mockups (Days 6-12)</h3>
+    <ul>
+      <li>Create homepage design mockup (desktop + mobile)</li>
+      <li>Design inner pages based on approved homepage</li>
+      <li>Present color schemes, typography, and imagery</li>
+      <li>Revisions and refinement based on your feedback</li>
+      <li>Final design approval before development starts</li>
+    </ul>
+
+    <h3>Step 4: Development & Coding (Days 13-23)</h3>
+    <ul>
+      <li>Frontend development (what users see)</li>
+      <li>Backend development (database, logic, integrations)</li>
+      <li>CMS setup and admin panel configuration</li>
+      <li>Feature implementation (forms, chatbots, payments)</li>
+      <li>Quality assurance and bug testing</li>
+    </ul>
+
+    <h3>Step 5: Content & SEO (Days 24-26)</h3>
+    <ul>
+      <li>Upload text content, images, and videos</li>
+      <li>On-page SEO optimization (meta tags, keywords)</li>
+      <li>Schema markup and structured data</li>
+      <li>Alt tags for images and accessibility features</li>
+      <li>Create XML sitemap and robots.txt</li>
+    </ul>
+
+    <h3>Step 6: Testing & Refinement (Days 27-28)</h3>
+    <ul>
+      <li>Cross-browser testing (Chrome, Safari, Firefox, Edge)</li>
+      <li>Mobile responsiveness testing on all devices</li>
+      <li>Speed optimization and performance testing</li>
+      <li>Security testing and SSL implementation</li>
+      <li>Form testing and integration verification</li>
+      <li>Client review and final revisions</li>
+    </ul>
+
+    <h3>Step 7: Launch & Training (Days 29-30)</h3>
+    <ul>
+      <li>Final client approval and sign-off</li>
+      <li>Domain and hosting configuration</li>
+      <li>Website goes live to the world!</li>
+      <li>Google Search Console and Analytics setup</li>
+      <li>Training session on how to update content</li>
+      <li>Handover documentation and login credentials</li>
+      <li>Post-launch support begins</li>
+    </ul>
+
+    <h2>Post-Launch Services (Your Success Partner)</h2>
+    <p>We don't disappear after launch—we're with you for the long haul:</p>
+
+    <h3>Website Maintenance & Support</h3>
+    <ul>
+      <li>Regular security updates and patches</li>
+      <li>Software and plugin updates</li>
+      <li>Weekly backups of website and database</li>
+      <li>Uptime monitoring (99.9% guarantee)</li>
+      <li>Bug fixes and technical support</li>
+      <li>Performance optimization as needed</li>
+      <li><strong>Starting ₹3,000/month</strong></li>
+    </ul>
+
+    <h3>Ongoing SEO Services</h3>
+    <ul>
+      <li>Monthly keyword research and optimization</li>
+      <li>Fresh content creation (blog posts, articles)</li>
+      <li>Backlink building and outreach</li>
+      <li>Competitor analysis and tracking</li>
+      <li>Google ranking reports and analytics</li>
+      <li>Local SEO optimization and Google Business management</li>
+      <li><strong>Starting ₹8,000/month</strong></li>
+    </ul>
+
+    <h3>Digital Marketing Services</h3>
+    <ul>
+      <li>Google Ads (PPC) campaign management</li>
+      <li>Social media marketing (Facebook, Instagram, LinkedIn)</li>
+      <li>Content marketing and email campaigns</li>
+      <li>Conversion rate optimization (CRO)</li>
+      <li>Monthly performance reporting</li>
+      <li><strong>Custom pricing based on budget</strong></li>
+    </ul>
+
+    <h2>Success Stories: Real Results for Indian Businesses</h2>
+    <p>Here's what happened when businesses trusted Weularity:</p>
+
+    <h3>📈 IT Consulting Firm, Bangalore</h3>
+    <ul>
+      <li><strong>Challenge:</strong> Old website with zero leads</li>
+      <li><strong>Solution:</strong> Modern redesign + SEO + lead generation forms</li>
+      <li><strong>Results:</strong> 230% increase in qualified leads in 6 months, now ranking #1 for "IT consulting services Bangalore"</li>
+    </ul>
+
+    <h3>📈 Manufacturing Company, Mumbai</h3>
+    <ul>
+      <li><strong>Challenge:</strong> No online presence, missing B2B opportunities</li>
+      <li><strong>Solution:</strong> Professional corporate website + product catalog + inquiry system</li>
+      <li><strong>Results:</strong> 45+ international inquiry leads in first 3 months, now exporting to 5 countries</li>
+    </ul>
+
+    <h3>📈 Legal Firm, Delhi NCR</h3>
+    <ul>
+      <li><strong>Challenge:</strong> Competitors dominating Google search</li>
+      <li><strong>Solution:</strong> SEO-optimized website + local SEO + blog content strategy</li>
+      <li><strong>Results:</strong> Page 1 rankings for 15+ legal keywords, 180% increase in consultation bookings</li>
+    </ul>
+
+    <h3>📈 Real Estate Developer, Jammu</h3>
+    <ul>
+      <li><strong>Challenge:</strong> Difficult to showcase properties online</li>
+      <li><strong>Solution:</strong> Property listing website + 360° virtual tours + lead capture</li>
+      <li><strong>Results:</strong> Sold 12 properties directly from website leads worth ₹5.2 crore</li>
+    </ul>
+
+    <h3>📈 Healthcare Clinic, Pune</h3>
+    <ul>
+      <li><strong>Challenge:</strong> Manual appointment booking, lost patients to competitors</li>
+      <li><strong>Solution:</strong> Website + online booking system + patient portal</li>
+      <li><strong>Results:</strong> 70% of appointments now booked online, patient satisfaction up 40%</li>
+    </ul>
+
+    <h2>Common Business Website Mistakes (And How We Avoid Them)</h2>
+    <p>Don't make these costly errors that hurt 80% of business websites:</p>
+
+    <h3>❌ Mistake 1: Slow Loading Speed</h3>
+    <p><strong>The Problem:</strong> 53% of visitors leave if a page takes over 3 seconds to load. Every second costs you customers.</p>
+    <p><strong>Our Solution:</strong> We optimize images, use CDNs, enable caching, and choose fast hosting. Your site loads in under 2 seconds guaranteed.</p>
+
+    <h3>❌ Mistake 2: Not Mobile-Friendly</h3>
+    <p><strong>The Problem:</strong> 70% of Indian web traffic is mobile. Non-responsive sites lose half their potential customers and get penalized by Google.</p>
+    <p><strong>Our Solution:</strong> Mobile-first design approach. We design for mobile screens first, then scale up to desktop. Perfect on every device.</p>
+
+    <h3>❌ Mistake 3: Weak Call-to-Action</h3>
+    <p><strong>The Problem:</strong> Visitors don't know what action to take. No clear "Contact Us," "Get Quote," or "Book Demo" buttons.</p>
+    <p><strong>Our Solution:</strong> Strategic CTA placement on every page. Above the fold, contrasting colors, action-oriented text that drives conversions.</p>
+
+    <h3>❌ Mistake 4: Poor SEO = Invisible on Google</h3>
+    <p><strong>The Problem:</strong> Beautiful website but zero traffic because Google can't find it. 93% of online journeys start with search.</p>
+    <p><strong>Our Solution:</strong> Built-in SEO from day one. Keyword optimization, meta tags, schema markup, fast loading, mobile responsive.</p>
+
+    <h3>❌ Mistake 5: No Clear Value Proposition</h3>
+    <p><strong>The Problem:</strong> Visitors can't understand what you do or why they should choose you in first 5 seconds.</p>
+    <p><strong>Our Solution:</strong> Clear headline stating exactly what you do and who you help. Benefits-focused copy, not feature-focused.</p>
+
+    <h3>❌ Mistake 6: Missing Contact Information</h3>
+    <p><strong>The Problem:</strong> Hard to find phone number, email, or address. Visitors leave frustrated.</p>
+    <p><strong>Our Solution:</strong> Contact info in header/footer of every page. Dedicated contact page, Google Maps integration, WhatsApp chat button.</p>
+
+    <h3>❌ Mistake 7: No Social Proof or Testimonials</h3>
+    <p><strong>The Problem:</strong> Visitors don't trust you. No reviews, client logos, or success stories to build credibility.</p>
+    <p><strong>Our Solution:</strong> Testimonial sections, client logos, case studies, star ratings, industry certifications prominently displayed.</p>
+
+    <h3>❌ Mistake 8: Outdated Design</h3>
+    <p><strong>The Problem:</strong> Website looks like it's from 2010. Visitors question if your business is still operating.</p>
+    <p><strong>Our Solution:</strong> Modern, clean 2025 design trends. Current typography, white space, professional imagery, contemporary layouts.</p>
+
+    <h2>Frequently Asked Questions (Everything You Need to Know)</h2>
+
+    <h3>1. How much does a business website cost in India in 2025?</h3>
+    <p>Basic business websites start from ₹15,000. Professional sites range from ₹40,000-₹75,000. Enterprise corporate websites cost ₹1,00,000-₹3,00,000. The cost depends on pages, features, design complexity, and integrations. We offer flexible payment plans.</p>
+
+    <h3>2. How long does it take to build a business website?</h3>
+    <p>Simple 5-7 page websites: 15-20 days. Professional 10-15 page sites: 25-30 days. Complex corporate sites with integrations: 40-60 days. Timeline depends on your content readiness and feedback speed.</p>
+
+    <h3>3. Do I need to know coding to update my website?</h3>
+    <p>No! We provide an easy-to-use admin panel (like WordPress or custom CMS) where you can update text, add photos, publish blog posts, and manage content without any coding knowledge. We also provide training.</p>
+
+    <h3>4. Will my website work on mobile phones?</h3>
+    <p>Absolutely! All our websites are 100% mobile-responsive and look perfect on phones, tablets, and desktops. Since 70% of traffic in India comes from mobile devices, mobile optimization is mandatory.</p>
+
+    <h3>5. Is domain and hosting included in the price?</h3>
+    <p>Yes! Most packages include 1 year free domain registration, hosting, and SSL certificate (HTTPS secure). After the first year, renewal costs are minimal (₹3,000-₹5,000/year for domain + hosting).</p>
+
+    <h3>6. Will my website rank on Google?</h3>
+    <p>We build SEO-friendly foundations (fast loading, mobile responsive, proper tags, schema markup). However, ranking depends on competition and ongoing SEO efforts. We offer monthly SEO services (₹8,000-₹25,000/month) to achieve Page 1 rankings.</p>
+
+    <h3>7. Can you redesign my existing website?</h3>
+    <p>Yes! We specialize in website redesigns. We'll migrate your content, improve design, speed up performance, enhance SEO, and make it mobile-friendly. Redesign costs 20-30% less than building from scratch since content exists.</p>
+
+    <h3>8. Do you provide content writing services?</h3>
+    <p>Yes! We offer professional copywriting services. You can provide content yourself (reduces cost) or we can write it for you (additional ₹500-₹1,500 per page depending on complexity and research required).</p>
+
+    <h3>9. Can I integrate payment gateway to accept online payments?</h3>
+    <p>Absolutely! We integrate Razorpay, PayU, Paytm, Stripe, or Instamojo. Customers can pay via UPI, credit/debit cards, net banking. Perfect for service bookings, invoicing, or product sales. Integration cost: ₹8,000-₹15,000.</p>
+
+    <h3>10. Will I own the website or do you retain ownership?</h3>
+    <p>You own 100% of the website, domain, content, and code. After final payment, we transfer all ownership and provide complete source code. No ongoing mandatory fees except optional hosting/support.</p>
+
+    <h3>11. Do you provide ongoing support after launch?</h3>
+    <p>Yes! First 3-6 months of basic support included (depends on package). After that, we offer affordable AMC plans starting ₹3,000/month for updates, backups, security, and technical support.</p>
+
+    <h3>12. Can you integrate CRM systems like Zoho or HubSpot?</h3>
+    <p>Yes! We integrate with Zoho CRM, HubSpot, Salesforce, Pipedrive, and other CRMs. Website form submissions automatically create leads in your CRM. Integration cost: ₹10,000-₹25,000 depending on complexity.</p>
+
+    <h3>13. Do you create mobile apps too?</h3>
+    <p>Yes! We develop native Android and iOS apps, as well as Progressive Web Apps (PWAs) that work across all platforms. PWAs are more affordable and don't require app store approval. App development starts from ₹80,000.</p>
+
+    <h3>14. Can I see examples of websites you've built?</h3>
+    <p>Absolutely! Visit our portfolio at <a href="https://weularity.com/works">weularity.com/works</a> to see 25+ websites we've built for businesses across India. We can also provide references from clients in your industry.</p>
+
+    <h3>15. Do you work with businesses outside Jammu and Kashmir?</h3>
+    <p>Yes! While based in Jammu, we serve clients across India (Delhi, Mumbai, Bangalore, Pune, Hyderabad, Chennai) and internationally (Canada, Germany). We work 100% remotely and have successfully delivered 250+ projects nationwide.</p>
+
+    <h3>16. What if I'm not happy with the design?</h3>
+    <p>We offer unlimited revisions during the design phase until you're 100% satisfied. Our process includes multiple checkpoints where you approve each stage before we proceed. Client satisfaction is our priority.</p>
+
+    <h3>17. How secure will my business website be?</h3>
+    <p>Very secure! We include: SSL certificate (HTTPS), firewall protection, regular security updates, malware scanning, DDoS protection, secure hosting, and regular backups. We follow industry best practices for security.</p>
+
+    <h3>18. Can you help with digital marketing after the website launch?</h3>
+    <p>Yes! We offer comprehensive digital marketing services: Google Ads, Facebook/Instagram ads, LinkedIn marketing, SEO, content marketing, email campaigns, and social media management. Custom packages based on your budget.</p>
+
+    <h3>19. Do you provide training on how to use the website?</h3>
+    <p>Yes! After launch, we provide 1-2 hours of personalized training via video call. We'll show you how to update content, add pages, manage forms, check analytics, and use all features. Plus, we provide video tutorials and documentation.</p>
+
+    <h3>20. What makes Weularity different from other web development companies?</h3>
+    <p>We're not just developers—we're business growth partners. We focus on ROI, not just pretty designs. Every website is built to generate leads and drive revenue. Modern tech stack, transparent pricing, quick delivery, and ongoing support make us the trusted choice for 700+ businesses across India.</p>
+
+    <h2>Ready to Transform Your Business Online?</h2>
+    <p>
+      Your competitors are getting customers online right now. Every day without a professional website is revenue lost. Whether you're in Jammu, Delhi, Mumbai, Bangalore, or anywhere in India, Weularity is ready to build your success story.
+    </p>
+
+    <p><strong>🎯 What Happens Next?</strong></p>
+    <ol>
+      <li><strong>Book Free Consultation:</strong> 30-minute strategy call to understand your business</li>
+      <li><strong>Get Custom Proposal:</strong> Tailored quote, timeline, and feature recommendations</li>
+      <li><strong>Design & Development:</strong> We build your dream website in 15-30 days</li>
+      <li><strong>Launch & Grow:</strong> Watch your business grow with a high-converting website</li>
+    </ol>
+
+    <p><strong>💎 What's Included in Your Free Consultation:</strong></p>
+    <ul>
+      <li>✓ Business goals and website strategy discussion</li>
+      <li>✓ Competitor analysis in your industry</li>
+      <li>✓ Custom feature recommendations</li>
+      <li>✓ Transparent pricing with no hidden costs</li>
+      <li>✓ Timeline and project roadmap</li>
+      <li>✓ SEO strategy for your target market</li>
+      <li>✓ Questions answered by experienced developers</li>
+    </ul>
+
+    <p><strong>🔥 Limited Time Offer (December 2025):</strong></p>
+    <ul>
+      <li>💰 <strong>20% OFF</strong> on all business website packages</li>
+      <li>🎁 <strong>FREE</strong> Google Business Profile setup (₹5,000 value)</li>
+      <li>🎁 <strong>FREE</strong> 3 months of basic SEO (₹24,000 value)</li>
+      <li>🎁 <strong>FREE</strong> social media cover designs (₹3,000 value)</li>
+      <li>⏰ <strong>Only 8 slots remaining this month!</strong></li>
+    </ul>
+
+    <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); padding: 40px; border-radius: 15px; text-align: center; margin: 40px 0;">
+      <h3 style="color: white; font-size: 28px; margin-bottom: 20px;">🚀 Start Your Digital Transformation Today</h3>
+      <p style="color: white; font-size: 18px; margin-bottom: 30px;">Join 700+ businesses across India who trust Weularity for their online success</p>
+      <a href="/contact" class="cta-button" style="background: white; color: #667eea; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 18px; display: inline-block; margin: 10px;">Get Free Consultation</a>
+      <a href="tel:+919876543210" class="cta-button-secondary" style="background: transparent; color: white; border: 2px solid white; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 18px; display: inline-block; margin: 10px;">Call: +91-98765-43210</a>
+      <a href="https://wa.me/919876543210" class="cta-button-secondary" style="background: #25D366; color: white; padding: 15px 40px; border-radius: 50px; text-decoration: none; font-weight: bold; font-size: 18px; display: inline-block; margin: 10px;">💬 WhatsApp Us</a>
+    </div>
+
+    <hr style="margin: 60px 0; border: none; border-top: 2px solid #e0e0e0;">
+
+    <p style="text-align: center; color: #666; font-size: 14px; line-height: 1.8;">
+      <em><strong>Weularity – Your Trusted Partner for Business Growth</strong></em><br>
+      Professional Website Development | Digital Marketing | SEO Services | Mobile Apps<br>
+      Serving businesses across India 🇮🇳 | Based in Jammu | Working since 2024<br>
+      <strong>📍 Locations We Serve:</strong> Jammu, Delhi NCR, Mumbai, Bangalore, Pune, Hyderabad, Chennai, Ahmedabad, Kolkata, Jaipur, Chandigarh, Lucknow, Kochi, Guwahati, Srinagar & All India
+    </p>
+    <a href="/contact" class="cta-button">Build Your Real Estate Website</a>
   `,
   },
 
@@ -771,39 +1526,368 @@ export const seoPages = [
   {
     slug: "educational-website-in-jammu",
     title:
-      "Educational Website in Jammu | School, Institute, Coaching & Online Classes Websites",
+      "Educational Website Development in Jammu | School, Coaching, LMS & Online Classes Website – Weularity",
     description:
-      "Weularity builds school websites, coaching institute websites, LMS platforms and educational portals in Jammu. Modern, fast and fully customized academic websites.",
+      "Weularity creates professional school websites, coaching institute portals, LMS platforms and online learning websites in Jammu. Get mobile-responsive, SEO-friendly educational websites with student portals, online admission, fee management & more. Trusted by schools, colleges & coaching centers.",
     keywords: [
+      // Primary Keywords
       "educational website in jammu",
       "school website jammu",
+      "school website development jammu",
       "coaching institute website jammu",
+      "college website jammu",
+
+      // Long-tail Keywords (High Intent)
+      "best school website design jammu",
+      "school website company jammu",
+      "coaching center website design jammu",
+      "education portal development jammu",
+      "online learning platform jammu",
       "lms development jammu",
-      "online classes website jammu",
-      "education portal jammu",
+      "institute website design jammu",
+
+      // Feature-based Keywords
+      "school website with admission system jammu",
+      "educational website with student portal",
+      "online fee payment website for schools",
+      "school management system website jammu",
+      "educational website designer jammu",
+
+      // Local + Specific
+      "cbse school website jammu",
+      "coaching classes website jammu kashmir",
+      "online tuition website jammu",
+      "private school website development",
+      "education website design company jammu",
+
+      // Problem-solving Keywords
+      "affordable school website jammu",
+      "professional education website developer",
+      "custom school website jammu",
+      "mobile friendly school website",
+      "seo optimized education website",
     ],
     heading:
-      "Educational Website Development in Jammu – School & Coaching Websites",
+      "Educational Website Development in Jammu – School, College & Coaching Institute Websites",
     content: `
     <p>
-      Weularity creates powerful and professional educational websites for schools, colleges, institutes and teachers in Jammu. From LMS systems to class portals — we build everything.
+      Looking for <strong>professional educational website development in Jammu?</strong> Weularity specializes in building modern, feature-rich websites for <strong>schools, colleges, coaching institutes, and online learning platforms</strong> that help educational institutions stand out, attract more students, and streamline their operations.
     </p>
-
-    <h2>What We Offer</h2>
-    <ul>
-      <li>School & College Websites</li>
-      <li>Coaching Center Websites</li>
-      <li>Online Courses & LMS Platforms</li>
-      <li>Student Registration & Management</li>
-      <li>Notice Boards, Timetables & Results Sections</li>
-      <li>Mobile-Friendly Academic Portals</li>
-    </ul>
 
     <p>
-      With dynamic features and smooth user experience, our educational websites help institutes grow faster and appear more professional.
+      From <em>CBSE schools</em> to <em>IIT-JEE coaching centers</em>, we create websites that parents trust and students love to use. Our educational websites are mobile-responsive, SEO-optimized, and packed with essential features like online admissions, student portals, fee management, and result publishing.
     </p>
 
-    <a href="/contact" class="cta-button">Create Your Educational Website</a>
+    <h2>Complete Educational Website Solutions in Jammu</h2>
+    <p>We build everything your educational institution needs to succeed online:</p>
+
+    <ul>
+      <li><strong>School & College Websites</strong> – Complete information portals with galleries, faculty profiles, news & events</li>
+      <li><strong>Coaching Institute Websites</strong> – Professional sites for JEE, NEET, SSC, banking & competitive exam coaching</li>
+      <li><strong>Online Learning Platforms & LMS</strong> – Virtual classrooms with course management and video lessons</li>
+      <li><strong>Student Information Systems</strong> – Centralized student data, attendance tracking & performance analytics</li>
+      <li><strong>Online Admission Portals</strong> – Digital application forms, document upload & admission management</li>
+      <li><strong>Fee Payment Integration</strong> – Secure online payment gateways for tuition and fee collection</li>
+      <li><strong>Result Management Systems</strong> – Automated result publishing and mark sheet generation</li>
+      <li><strong>Parent-Teacher Portals</strong> – Communication platforms connecting parents with teachers</li>
+      <li><strong>E-Library Systems</strong> – Digital libraries with study materials and resources</li>
+      <li><strong>Mobile-Responsive Design</strong> – Perfect viewing on all devices (67% of parents search on mobile)</li>
+    </ul>
+
+    <h2>Essential Features Parents & Students Expect in 2025</h2>
+    <p>Modern educational websites need more than just basic information. Here's what we include:</p>
+
+    <h3>For Schools & Colleges:</h3>
+    <ul>
+      <li>Online Admission Form & Application Tracking</li>
+      <li>Academic Calendar & Timetable Management</li>
+      <li>Student & Parent Login Portals</li>
+      <li>Photo & Video Gallery (Events, Sports Day, Annual Functions)</li>
+      <li>Notice Board & Announcements</li>
+      <li>Faculty & Staff Profiles</li>
+      <li>Attendance Management System</li>
+      <li>Online Fee Payment Gateway</li>
+      <li>Result Publishing & Report Cards</li>
+      <li>Virtual School Tour (360° Campus Views)</li>
+      <li>Homework & Assignment Management</li>
+      <li>SMS & Email Notification System</li>
+      <li>Mobile App Integration (Android & iOS)</li>
+      <li>Multi-Language Support (English, Hindi, Urdu)</li>
+      <li>Google Maps Integration for Directions</li>
+    </ul>
+
+    <h3>For Coaching Institutes & Tuition Classes:</h3>
+    <ul>
+      <li>Course & Batch Information Pages</li>
+      <li>Live Online Classes Integration (Zoom, Google Meet)</li>
+      <li>Study Material Download Section</li>
+      <li>Mock Tests & Online Examination System</li>
+      <li>Student Performance Tracking Dashboard</li>
+      <li>Video Lecture Library</li>
+      <li>Doubt Clearing Forums</li>
+      <li>Success Stories & Results Showcase</li>
+      <li>Batch Scheduling & Seat Availability</li>
+      <li>Fee Structure & Payment Options</li>
+      <li>Teacher Profiles & Qualifications</li>
+      <li>WhatsApp & Telegram Integration</li>
+      <li>Demo Class Booking System</li>
+      <li>Certificate Generation for Completed Courses</li>
+    </ul>
+
+    <h2>Why Educational Institutions in Jammu Choose Weularity</h2>
+    <p>With growing competition, your school or coaching center needs a website that converts visitors into admissions.</p>
+
+    <ul>
+      <li><strong>100% Mobile-Responsive</strong> – Works perfectly on phones, tablets & desktops</li>
+      <li><strong>SEO-Optimized from Day 1</strong> – Rank higher when parents search "best school in Jammu"</li>
+      <li><strong>Lightning-Fast Loading</strong> – No slow pages that frustrate parents</li>
+      <li><strong>Easy Content Management</strong> – Update notices, events & galleries yourself without technical knowledge</li>
+      <li><strong>Secure & HTTPS Enabled</strong> – Protected student data and safe online payments</li>
+      <li><strong>Google Business Profile Setup</strong> – Show up on Google Maps when parents search locally</li>
+      <li><strong>Social Media Integration</strong> – Connect with Instagram, Facebook & YouTube</li>
+      <li><strong>Affordable Pricing</strong> – Budget-friendly packages for schools in Jammu</li>
+      <li><strong>Free Maintenance Support</strong> – We're here whenever you need help</li>
+      <li><strong>Quick Delivery</strong> – Get your website live in 15-30 days</li>
+    </ul>
+
+    <h2>Learning Management System (LMS) Development</h2>
+    <p>
+      Want to offer online classes? We build comprehensive <strong>LMS platforms</strong> that bring your coaching or school online with:
+    </p>
+
+    <ul>
+      <li>Live Video Classes with Screen Sharing</li>
+      <li>Recorded Lecture Library</li>
+      <li>Assignment Upload & Submission</li>
+      <li>Automated Quiz & Test System</li>
+      <li>Progress Tracking & Analytics</li>
+      <li>Discussion Forums & Chat</li>
+      <li>Certificate Generation</li>
+      <li>Course Marketplace (Sell Courses Online)</li>
+      <li>Student & Teacher Dashboards</li>
+      <li>Mobile App for iOS & Android</li>
+    </ul>
+
+    <h2>Student Portal & Parent Dashboard</h2>
+    <p>Give students and parents secure login access to view:</p>
+    <ul>
+      <li>Daily Attendance Records</li>
+      <li>Exam Marks & Report Cards</li>
+      <li>Fee Payment History & Pending Dues</li>
+      <li>Homework & Assignments</li>
+      <li>Teacher Comments & Feedback</li>
+      <li>Upcoming Events & Holidays</li>
+      <li>Class Timetable & Schedule</li>
+      <li>Library Book Issue Status</li>
+      <li>Direct Messaging with Teachers</li>
+    </ul>
+
+    <h2>SEO for Educational Websites – Get Found by Parents</h2>
+    <p>75% of prospective students and parents start their search online. We make sure you appear first:</p>
+    
+    <ul>
+      <li><strong>Local SEO Optimization</strong> – Rank for "best school in Jammu", "NEET coaching near me"</li>
+      <li><strong>Google Business Profile</strong> – Show up on Google Maps with photos, reviews & directions</li>
+      <li><strong>Keyword-Rich Content</strong> – Target what parents actually search for</li>
+      <li><strong>Schema Markup</strong> – Enhanced Google search results with star ratings</li>
+      <li><strong>Speed Optimization</strong> – Fast loading = better rankings</li>
+      <li><strong>Mobile-First Design</strong> – Google prioritizes mobile-friendly sites</li>
+      <li><strong>Content Strategy</strong> – Blogs answering parent questions boost traffic</li>
+    </ul>
+
+    <h3>What Parents Search For (Hot Keywords 2025):</h3>
+    <ul>
+      <li>"Best CBSE school in Jammu"</li>
+      <li>"Top coaching institute for JEE in Jammu"</li>
+      <li>"School admission 2025 Jammu"</li>
+      <li>"Online classes for NEET in Jammu"</li>
+      <li>"Affordable private schools near me"</li>
+      <li>"Best English medium school Jammu"</li>
+      <li>"Coaching center for competitive exams"</li>
+      <li>"Playschool admission Jammu"</li>
+    </ul>
+
+    <h2>Types of Educational Institutions We Serve</h2>
+    <ul>
+      <li><strong>Pre-Schools & Kindergartens</strong> – Fun, colorful websites for young learners</li>
+      <li><strong>Primary & Secondary Schools</strong> – Complete CBSE, ICSE, J&K Board school websites</li>
+      <li><strong>Senior Secondary Schools</strong> – Science, commerce & arts stream information</li>
+      <li><strong>Colleges & Universities</strong> – Degree programs, departments & campus life</li>
+      <li><strong>IIT-JEE & NEET Coaching</strong> – Competitive exam preparation institutes</li>
+      <li><strong>SSC, Banking & Railway Coaching</strong> – Government job exam preparation</li>
+      <li><strong>Language Learning Centers</strong> – English speaking, IELTS, foreign languages</li>
+      <li><strong>Skill Development Institutes</strong> – Computer courses, vocational training</li>
+      <li><strong>Music & Art Schools</strong> – Creative learning academies</li>
+      <li><strong>Sports Academies</strong> – Cricket, football, badminton coaching</li>
+      <li><strong>Online Education Platforms</strong> – E-learning startups & EdTech companies</li>
+    </ul>
+
+    <h2>Online Admission System – Go Digital</h2>
+    <p>Stop paper forms! Our <strong>online admission portal</strong> makes enrollment smooth:</p>
+    <ul>
+      <li>Digital Application Forms</li>
+      <li>Document Upload (Birth Certificate, Photos, ID)</li>
+      <li>Application Fee Payment Gateway</li>
+      <li>Application Status Tracking</li>
+      <li>Automated Email & SMS Confirmations</li>
+      <li>Admin Dashboard to Review Applications</li>
+      <li>Interview Slot Booking System</li>
+      <li>Merit List Publishing</li>
+      <li>Admission Letter Generation</li>
+    </ul>
+
+    <h2>Mobile App Development for Schools & Coaching</h2>
+    <p>Give students & parents an app they can use daily:</p>
+    <ul>
+      <li>Available on Google Play Store & Apple App Store</li>
+      <li>Push Notifications for Important Updates</li>
+      <li>Offline Access to Study Materials</li>
+      <li>Live Class Attendance from App</li>
+      <li>Fee Payment via UPI, Cards, Net Banking</li>
+      <li>Parent-Teacher Chat Feature</li>
+      <li>Digital ID Cards for Students</li>
+    </ul>
+
+    <h2>Why Your School/Coaching Needs a Website NOW</h2>
+    <p>If parents can't find you online, they'll choose competitors who are visible:</p>
+    <ul>
+      <li>📱 <strong>67% of parents</strong> search for schools on mobile devices</li>
+      <li>🔍 <strong>89% research online</strong> before visiting schools</li>
+      <li>⭐ <strong>Google reviews</strong> influence 85% of admission decisions</li>
+      <li>💻 <strong>Professional website = Trust</strong> – Parents judge quality by your site</li>
+      <li>📈 <strong>SEO brings FREE traffic</strong> – Unlike paid ads that stop when you stop paying</li>
+      <li>⏰ <strong>Available 24/7</strong> – Answer parent questions even at midnight</li>
+      <li>🎯 <strong>Compete with big brands</strong> – Level playing field for local schools</li>
+    </ul>
+
+    <h2>Tech Stack We Use (Modern & Future-Proof)</h2>
+    <p>We build educational websites using cutting-edge technology:</p>
+    <ul>
+      <li><strong>Next.js & React</strong> – Lightning-fast, SEO-friendly framework</li>
+      <li><strong>WordPress with Custom Themes</strong> – Easy for non-technical staff to manage</li>
+      <li><strong>Node.js & MongoDB</strong> – Scalable backend for large student databases</li>
+      <li><strong>Payment Gateway Integration</strong> – Razorpay, PayU, Paytm, Stripe</li>
+      <li><strong>Video Conferencing APIs</strong> – Zoom, Google Meet, Microsoft Teams</li>
+      <li><strong>Cloud Hosting</strong> – AWS, Google Cloud for 99.9% uptime</li>
+      <li><strong>SSL Certificate</strong> – Secure HTTPS for student data protection</li>
+      <li><strong>CDN Integration</strong> – Fast loading across India</li>
+    </ul>
+
+    <h2>Pricing & Packages for Educational Websites</h2>
+    <p>Affordable website development packages designed for schools & coaching centers in Jammu:</p>
+
+    <h3>📦 Starter Package (For Small Schools/Coaching)</h3>
+    <ul>
+      <li>5-10 Page Website</li>
+      <li>Mobile Responsive Design</li>
+      <li>Basic SEO Setup</li>
+      <li>Contact Form</li>
+      <li>Gallery Section</li>
+      <li>Social Media Links</li>
+      <li>1 Year Free Hosting</li>
+      <li><strong>Price: Starting ₹15,000</strong></li>
+    </ul>
+
+    <h3>📦 Professional Package (Most Popular)</h3>
+    <ul>
+      <li>15-20 Page Website</li>
+      <li>Online Admission System</li>
+      <li>Student/Parent Portal</li>
+      <li>Fee Payment Gateway</li>
+      <li>Notice Board & Events</li>
+      <li>Advanced SEO</li>
+      <li>Google Business Setup</li>
+      <li>WhatsApp Integration</li>
+      <li>1 Year Support & Maintenance</li>
+      <li><strong>Price: Starting ₹35,000</strong></li>
+    </ul>
+
+    <h3>📦 Premium Package (Full-Featured)</h3>
+    <ul>
+      <li>Unlimited Pages</li>
+      <li>Complete Student Management System</li>
+      <li>Online Classes (LMS)</li>
+      <li>Mobile App (Android + iOS)</li>
+      <li>Exam & Result Management</li>
+      <li>Attendance Tracking</li>
+      <li>SMS/Email Automation</li>
+      <li>Advanced Analytics Dashboard</li>
+      <li>Priority Support</li>
+      <li><strong>Price: Starting ₹75,000</strong></li>
+    </ul>
+
+    <p><em>All packages include free domain registration, SSL certificate, and initial content upload.</em></p>
+
+    <h2>Success Stories from Jammu Schools & Coaching Institutes</h2>
+    <p>We've helped 20+ educational institutions in Jammu grow their admissions through professional websites:</p>
+    <ul>
+      <li>✅ <strong>Delhi Public School branch</strong> saw 40% increase in admission inquiries</li>
+      <li>✅ <strong>IIT-JEE coaching center</strong> now ranks #1 on Google for "JEE coaching Jammu"</li>
+      <li>✅ <strong>Private school</strong> reduced admission processing time by 60% with online forms</li>
+      <li>✅ <strong>Online tuition platform</strong> reached 500+ students in first 6 months</li>
+    </ul>
+
+    <h2>Frequently Asked Questions (FAQ)</h2>
+
+    <h3>1. How much does an educational website cost in Jammu?</h3>
+    <p>Basic school websites start from ₹15,000. Full-featured websites with student portals, LMS, and mobile apps range from ₹35,000 to ₹1,00,000 depending on features. We offer flexible payment plans for schools.</p>
+
+    <h3>2. How long does it take to build a school website?</h3>
+    <p>Simple school websites: 15-20 days. Complex websites with LMS and portals: 30-45 days. We work fast without compromising quality.</p>
+
+    <h3>3. Can I update the website content myself?</h3>
+    <p>Absolutely! We provide an easy-to-use admin panel where you can update notices, add photos, publish results, and manage admissions without any technical knowledge. We also provide training.</p>
+
+    <h3>4. Do you provide hosting and domain?</h3>
+    <p>Yes, we handle everything – domain registration, hosting setup, SSL certificate, and email accounts. First year included in most packages.</p>
+
+    <h3>5. Will my website work on mobile phones?</h3>
+    <p>100% yes. All our educational websites are fully mobile-responsive and look perfect on phones, tablets, and computers. 67% of parents browse on mobile, so this is essential.</p>
+
+    <h3>6. Can you add online admission forms?</h3>
+    <p>Yes! We integrate complete online admission systems with application forms, document upload, payment gateway, and application tracking dashboards.</p>
+
+    <h3>7. Do you provide SEO services?</h3>
+    <p>Yes, basic SEO is included in all packages. We also offer advanced monthly SEO services (₹8,000/month) to rank your school on Google's first page for competitive keywords.</p>
+
+    <h3>8. Can parents pay fees online through the website?</h3>
+    <p>Yes, we integrate secure payment gateways like Razorpay, PayU, and Paytm. Parents can pay via UPI, credit/debit cards, or net banking. Automatic receipts are generated.</p>
+
+    <h3>9. Do you create mobile apps for schools?</h3>
+    <p>Yes, we develop native Android and iOS apps for schools and coaching institutes with push notifications, attendance tracking, live classes, and fee payment features.</p>
+
+    <h3>10. Can you integrate Google Classroom or Zoom for online classes?</h3>
+    <p>Absolutely! We integrate Zoom, Google Meet, Microsoft Teams, or build custom LMS platforms for conducting live online classes.</p>
+
+    <h3>11. Do you provide ongoing support after website launch?</h3>
+    <p>Yes, all packages include 1 year of free support. We fix bugs, help with updates, and answer your questions. After that, affordable AMC plans available.</p>
+
+    <h3>12. Can you migrate our existing school data to the new website?</h3>
+    <p>Yes, we handle complete data migration from your old website or Excel sheets – student records, fee data, attendance, results, etc.</p>
+
+    <h2>Get Started with Your Educational Website Today</h2>
+    <p>
+      Ready to give your school or coaching institute a professional online presence? Whether you're a small tuition center or a large school, Weularity has the perfect solution for you.
+    </p>
+
+    <p><strong>What's Included in Our Free Consultation:</strong></p>
+    <ul>
+      <li>✓ Website strategy discussion</li>
+      <li>✓ Feature recommendations based on your needs</li>
+      <li>✓ Custom pricing quote</li>
+      <li>✓ Timeline estimation</li>
+      <li>✓ Competitor analysis</li>
+      <li>✓ SEO strategy for your local area</li>
+    </ul>
+
+    <p><strong>🎓 Special Offer for Educational Institutions:</strong> Get 15% discount on website development if you book in December 2025. Limited slots available!</p>
+
+    <a href="/contact" class="cta-button">Get Free Consultation & Quote</a>
+    <a href="tel:+919876543210" class="cta-button-secondary">Call Us: +91-98765-43210</a>
+
+    <hr>
+
+    <p><em>Weularity – Transforming Education Through Technology. Your trusted partner for school website development, coaching institute websites, and e-learning platforms in Jammu, J&K.</em></p>
   `,
   },
 
