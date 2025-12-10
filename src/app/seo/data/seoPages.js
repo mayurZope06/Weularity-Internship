@@ -1281,5 +1281,186 @@ export const seoPages = [
   `,
   },
 
+  //spa
+  {
+    slug: "spa-website-in-jammu",
+    title:
+      "Spa & Beauty Website in Jammu | Salon Website, Booking & Service Pages",
+    description:
+      "Weularity designs modern spa and beauty websites in Jammu with service pages, appointment booking, gallery, pricing and SEO for local discovery.",
+    keywords: [
+      "spa website in jammu",
+      "salon website jammu",
+      "beauty parlor website jammu",
+      "massage spa website jammu",
+      "beauty website jammu",
+      "salon web design jammu",
+    ],
+    heading:
+      "Spa & Salon Website Development in Jammu – Beauty & Wellness Websites",
+    content: `
+    <p>
+      We design stylish, premium and elegant spa, salon and beauty websites in Jammu. Our designs highlight luxury, cleanliness, relaxation and professionalism — helping your brand attract more customers.
+    </p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Service Listing Pages</li>
+      <li>Pricing Menus</li>
+      <li>Appointment Booking</li>
+      <li>Gallery & Testimonials</li>
+      <li>WhatsApp Booking Integration</li>
+      <li>SEO for Local Searches</li>
+    </ul>
+
+    <a href="/contact" class="cta-button">Create Your Spa or Salon Website</a>
+  `,
+  },
+
+  //interior design
+  {
+    slug: "interior-designer-website-in-jammu",
+    title:
+      "Interior Designer Website in Jammu | Architecture & Interior Portfolio Websites",
+    description:
+      "Weularity creates premium interior design and architecture websites in Jammu with stunning galleries, service detail pages and client project showcases.",
+    keywords: [
+      "interior designer website in jammu",
+      "architect website jammu",
+      "interior design website jammu",
+      "house design website jammu",
+      "architecture portfolio jammu",
+      "best interior website designer jammu",
+    ],
+    heading: "Interior Designer & Architect Website Development in Jammu",
+    content: `
+    <p>
+      Interior designers need visually appealing and portfolio-heavy websites. We build premium websites with clean layouts, modern design and a focus on client projects.
+    </p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Project Case Studies</li>
+      <li>Before & After Gallery</li>
+      <li>3D Renders & Video Showcase</li>
+      <li>Services & Consultation Booking</li>
+      <li>Client Testimonials</li>
+      <li>Architectural Portfolio Pages</li>
+    </ul>
+
+    <p>
+      Stand out in the competitive interior market with a professionally built website.
+    </p>
+
+    <a href="/contact" class="cta-button">Build Your Interior Designing Website</a>
+  `,
+  },
+  //construction
+  {
+    slug: "construction-website-in-jammu",
+    title:
+      "Construction Website in Jammu | Builder, Contractor & Real Estate Company Websites",
+    description:
+      "Weularity builds powerful construction and contractor websites in Jammu with service details, project portfolios, team pages and lead generation forms.",
+    keywords: [
+      "construction website in jammu",
+      "builder website jammu",
+      "contractor website jammu",
+      "civil engineering website jammu",
+      "construction company jammu",
+      "real estate developer jammu",
+    ],
+    heading: "Construction & Contractor Website Development in Jammu",
+    content: `
+    <p>
+      We design powerful and professional websites for construction companies, builders, architects and contractors in Jammu. A modern construction website improves trust and helps attract high-value clients.
+    </p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Ongoing & Completed Project Pages</li>
+      <li>Service Listing (Civil, Interior, Renovation, etc.)</li>
+      <li>Team & Contractor Profiles</li>
+      <li>Request a Quote Forms</li>
+      <li>Gallery & Certifications</li>
+      <li>SEO for Local Construction Leads</li>
+    </ul>
+
+    <a href="/contact" class="cta-button">Create Your Construction Website</a>
+  `,
+  },
+  //lawyer
+  {
+    slug: "lawyer-website-in-jammu",
+    title:
+      "Lawyer Website in Jammu | Advocate, Legal Services & Law Firm Websites",
+    description:
+      "Weularity creates professional lawyer and law firm websites in Jammu with service pages, case history, consultation forms and lawyer profiles.",
+    keywords: [
+      "lawyer website in jammu",
+      "advocate website jammu",
+      "legal services website jammu",
+      "law firm website jammu",
+      "attorney website jammu",
+      "legal consultant website jammu",
+    ],
+    heading: "Lawyer & Advocate Website Development in Jammu",
+    content: `
+    <p>
+      A lawyer needs credibility, trust and professionalism — and your website should reflect that. We design premium legal service websites for advocates and law firms in Jammu.
+    </p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Lawyer Profiles & Experience</li>
+      <li>Practice Areas</li>
+      <li>Case Studies & Success Stories</li>
+      <li>Consultation Booking Forms</li>
+      <li>Client Testimonials</li>
+      <li>Professional Legal Blog</li>
+    </ul>
+
+    <a href="/contact" class="cta-button">Build Your Legal Website</a>
+  `,
+  },
+  //ca
+  {
+    slug: "ca-website-in-jammu",
+    title:
+      "CA Website in Jammu | Chartered Accountant, Tax Filing & Finance Websites",
+    description:
+      "Weularity builds CA and accountant websites in Jammu with service breakdowns, online appointment booking, tax service pages and business consulting details.",
+    keywords: [
+      "ca website in jammu",
+      "chartered accountant website jammu",
+      "accountant website jammu",
+      "tax consultant website jammu",
+      "gst filing website jammu",
+      "finance consultant website jammu",
+    ],
+    heading: "CA, Accountant & Tax Consultant Website Development in Jammu",
+    content: `
+    <p>
+      Chartered accountants and financial consultants need websites that communicate professionalism, expertise and trust. We build CA websites in Jammu that clearly present your services and encourage business inquiries.
+    </p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Tax Filing & GST Services Pages</li>
+      <li>Corporate Compliance Details</li>
+      <li>Appointment Booking Forms</li>
+      <li>Client Onboarding Workflow</li>
+      <li>Resource Blog for SEO</li>
+      <li>Document Upload System</li>
+    </ul>
+
+    <p>
+      A strong online presence brings more business clients and increases trust.
+    </p>
+
+    <a href="/contact" class="cta-button">Create Your CA or Accountant Website</a>
+  `,
+  },
+
   // ---- Add unlimited more here ----
 ];
