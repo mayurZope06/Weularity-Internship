@@ -1,16 +1,19 @@
 // data/seoPages.js
 
 export const seoPages = [
+  //website designer in jammu
   {
     slug: "website-designer-in-jammu",
     title:
-      "Website Designer in Jammu | Website Development, SEO & Digital Marketing – Weularity",
+      "Website Designer in Jammu | Ecommerce Websites, SEO, Digital Marketing & Next.js Development – Weularity",
     description:
-      "Looking for the best website designer in Jammu? Weularity provides modern website design, Next.js web development, SEO services, social media management, branding, UI/UX design, and complete digital marketing solutions in Jammu.",
+      "Searching for the best website designer in Jammu? Weularity builds high-performance ecommerce websites, Next.js web development, SEO services, social media marketing, UI/UX, branding and complete digital solutions in Jammu & Kashmir.",
     keywords: [
       "website designer in jammu",
       "website design jammu",
       "website development jammu",
+      "ecommerce website designer in jammu",
+      "ecommerce development jammu",
       "best website designer jammu",
       "web design company jammu",
       "seo services jammu",
@@ -20,132 +23,147 @@ export const seoPages = [
       "ui ux designer jammu",
       "top web developer jammu",
       "professional website designer jammu",
+      "website developer near me",
+      "website design company jammu kashmir",
+      "web development for small business jammu",
     ],
     heading:
-      "Best Website Designer in Jammu – Modern Web Development & Digital Solutions",
+      "Best Website Designer in Jammu – Ecommerce, Next.js Development & Digital Marketing Solutions",
     content: `
     <p>
-      At <strong>Weularity</strong>, we are dedicated to helping businesses in Jammu build a strong online presence through clean, modern, and highly optimized websites. Whether you need a simple business website, a custom-built platform, or a powerful eCommerce solution, our team delivers industry-leading quality with fast loading speed, SEO-friendly structure, and beautiful UI/UX design.
+      <strong>Weularity</strong> is one of the leading website design and ecommerce development companies in Jammu, offering modern, fast, and SEO-optimized digital solutions for businesses, startups, and brands. We create websites that not only look stunning but also rank higher, load faster, and convert better.
     </p>
 
     <p>
-      As a <em>top-rated website designer in Jammu</em>, we combine creativity, strategy, and technology to build digital experiences that convert visitors into customers.
+      Whether you need a <em>professional business website, fully functional ecommerce store, custom web application, or complete digital marketing services in Jammu</em>, our expert team ensures top-tier quality and performance.
     </p>
 
-    <h2>Complete Website Design & Development Services in Jammu</h2>
+    <h2>High-Performance Website Design & Development in Jammu</h2>
     <p>
-      We specialize in creating fully responsive, mobile-friendly, and high-performance websites using modern technologies like <strong>Next.js, React, Node.js, Tailwind CSS, and Headless CMS systems</strong>.
+      Our websites are built using the latest technologies such as <strong>Next.js, React, Node.js, Tailwind CSS, MongoDB, and Headless CMS solutions</strong>. We focus on clean UI, strong functionality, and Google-optimized structure.
     </p>
 
     <ul>
-      <li>Custom Website Design (Corporate, Business, Personal, Portfolio)</li>
-      <li>Next.js & React Website Development</li>
-      <li>SEO-optimized Landing Pages</li>
-      <li>E-commerce Website Development</li>
-      <li>Fast & Secure Hosting Solutions</li>
-      <li>Website Redesign & Modernization</li>
+      <li>Corporate & Business Website Design</li>
+      <li>Ecommerce Website Development (Shopify, WooCommerce, Custom)</li>
+      <li>Next.js & React Web Application Development</li>
+      <li>Mobile-Friendly & Fully Responsive Websites</li>
+      <li>SEO-optimized Landing Pages for Lead Generation</li>
+      <li>Website Redesign, Speed Optimization & Security Hardening</li>
     </ul>
 
-    <h2>Digital Marketing & SEO Services in Jammu</h2>
+    <h2>Ecommerce Website Development in Jammu</h2>
     <p>
-      Ranking on Google is essential for any business. Our SEO specialists help you increase organic visibility and attract customers through targeted optimization strategies. We focus on:
+      We specialize in creating powerful, scalable, and user-friendly ecommerce stores built to generate sales. From product pages to checkout experience — everything is designed for maximum conversions.
+    </p>
+    <ul>
+      <li>Custom Ecommerce Website Design</li>
+      <li>Shopify, WooCommerce & Custom Ecommerce Solutions</li>
+      <li>Fast Loading Product Pages</li>
+      <li>Secure Payment Gateway Integration</li>
+      <li>Inventory, Orders & Shipping Automation</li>
+      <li>SEO Optimization for Ecommerce Products</li>
+    </ul>
+
+    <h2>SEO Services in Jammu – Rank #1 on Google</h2>
+    <p>
+      Our SEO team helps local businesses rank on Google for competitive keywords. We use result-driven strategies designed to boost visibility and drive high-intent traffic.
     </p>
 
     <ul>
-      <li>Local SEO (Rank in Jammu)</li>
-      <li>On-page SEO & technical optimization</li>
-      <li>Content strategy & keyword research</li>
-      <li>High-quality link building</li>
-      <li>Google Business Profile optimization</li>
+      <li>Local SEO (Rank in Jammu & Nearby Areas)</li>
+      <li>Technical SEO, Schema & Performance Optimization</li>
+      <li>Content Writing & Keyword Strategy</li>
+      <li>Link Building & Authority Growth</li>
+      <li>Google Business Profile Optimization</li>
+      <li>Ecommerce SEO (Product Ranking)</li>
     </ul>
 
     <p>
-      Our SEO strategies are safe, long-term, and aligned with Google's latest algorithm guidelines.
+      Every SEO strategy we use is safe, effective, and aligned with Google’s 2025 algorithm updates.
     </p>
 
-    <h2>Social Media Management Services in Jammu</h2>
+    <h2>Social Media Management in Jammu</h2>
     <p>
-      Grow your brand on platforms like Instagram, Facebook, and LinkedIn with consistent, high-quality content. Our social media team creates engaging posts, reels, and ad campaigns tailored for your audience.
+      Grow your brand on Instagram, Facebook, YouTube, and LinkedIn with engaging and creative content tailored to your audience.
     </p>
 
     <ul>
-      <li>Professional Social Media Content Creation</li>
-      <li>Reels, Motion Graphics & Short Videos</li>
-      <li>Ad Campaign Management</li>
-      <li>Brand Strategy for Social Growth</li>
+      <li>Daily/Weekly Social Media Content Creation</li>
+      <li>Reels, Short Videos & Motion Graphics</li>
+      <li>Paid Ad Campaigns & Lead Generation</li>
+      <li>Brand Strategy & Profile Optimization</li>
     </ul>
 
-    <h2>Branding, UI/UX Design & Creative Services</h2>
+    <h2>Branding, Graphics & UI/UX Design</h2>
     <p>
-      Your brand identity matters. We create visually appealing and functional designs that help your business stand out.
+      Strong branding builds trust — we create designs that leave a lasting impact and help your business stand out in Jammu’s competitive market.
     </p>
 
     <ul>
-      <li>Logo Design & Brand Identity</li>
-      <li>Complete UI/UX Design for Websites & Apps</li>
-      <li>Graphic Design & Promotional Material</li>
-      <li>Motion Graphics & Animation</li>
+      <li>Logo Design & Complete Brand Kits</li>
+      <li>UI/UX Design for Websites & Mobile Apps</li>
+      <li>Graphic Design for Social Media & Print</li>
+      <li>Explainer Videos & Motion Graphics</li>
     </ul>
 
-    <h2>Why Choose Weularity?</h2>
-    <p>
-      We are not just designers—we are a full digital agency trusted by businesses across Jammu. Our goal is to provide solutions that help you grow faster and stand out from competitors.
-    </p>
-
+    <h2>Why Weularity is the Best Website Designer in Jammu</h2>
     <ul>
-      <li>Modern, SEO-friendly website development</li>
-      <li>Fast delivery with premium quality</li>
-      <li>Affordable pricing for small & large businesses</li>
-      <li>Expert team in design, development & marketing</li>
+      <li>Modern & SEO-friendly websites built for conversions</li>
+      <li>High-speed Next.js development</li>
+      <li>Affordable packages for startups & businesses</li>
       <li>Dedicated support & long-term maintenance</li>
+      <li>Trusted by brands across Jammu & Kashmir</li>
     </ul>
 
-    <h2>Industries We Serve in Jammu</h2>
+    <h2>Industries We Serve</h2>
     <ul>
       <li>Local Businesses & Startups</li>
-      <li>Doctors, Clinics & Healthcare</li>
+      <li>Doctors, Hospitals & Healthcare</li>
       <li>Real Estate & Property Dealers</li>
-      <li>Hotels, Travel Agencies & Tourism</li>
+      <li>Hotels, Travel & Tourism Agencies</li>
       <li>Schools, Institutes & Coaching Centers</li>
-      <li>E-commerce & Retail Stores</li>
+      <li>Ecommerce Brands & Online Stores</li>
+      <li>Restaurants, Cloud Kitchens & Cafes</li>
     </ul>
 
     <h2>Frequently Asked Questions</h2>
 
-    <h3>1. How much does website design cost in Jammu?</h3>
+    <h3>1. What is the cost of website design in Jammu?</h3>
     <p>
-      Pricing depends on the type of website. Basic websites are affordable, while advanced or eCommerce platforms have different pricing based on features.
+      Basic websites are budget-friendly, while ecommerce and advanced websites have custom pricing depending on features, pages, and integrations.
     </p>
 
-    <h3>2. Do you provide SEO along with website development?</h3>
+    <h3>2. Do you provide SEO with web development?</h3>
     <p>
-      Yes. All websites we build are SEO-friendly, and we offer full SEO plans for higher Google rankings.
+      Yes. All websites include SEO basics, and we offer full advanced SEO packages for higher Google ranking.
     </p>
 
-    <h3>3. How long does it take to design a website?</h3>
+    <h3>3. How long does it take to build a website?</h3>
     <p>
-      Most websites take 7–21 days depending on design complexity and features.
+      Most websites are completed within 7–21 days based on complexity.
     </p>
 
-    <h3>4. Can you manage my social media pages?</h3>
+    <h3>4. Do you build ecommerce websites?</h3>
     <p>
-      Absolutely. We handle content creation, design, reels, posting, and ads.
+      Absolutely. We create custom ecommerce stores with payment gateways, admin panels, product management, and conversion-focused layouts.
     </p>
 
     <h3>5. Do you work only in Jammu?</h3>
     <p>
-      No — while we are based in Jammu, we work with businesses across India and internationally.
+      No. We serve clients across India and internationally, while providing dedicated support to Jammu-based businesses.
     </p>
 
-    <h2>Start Your Project Today</h2>
+    <h2>Start Your Website Project Today</h2>
     <p>
-      If you're looking for the best website designer or digital agency in Jammu, Weularity is here to help you build a strong and professional online presence.
+      Looking for a professional and reliable website designer or ecommerce developer in Jammu? <strong>Weularity</strong> is here to help you build a powerful online presence that grows your business.
     </p>
 
     <a href="/contact" class="cta-button">Contact Weularity</a>
   `,
   },
 
+  //website development in jammu
   {
     slug: "website-development-in-jammu",
     title:
@@ -294,7 +312,7 @@ export const seoPages = [
     <a href="/contact" class="cta-button">Get a Free Consultation</a>
   `,
   },
-
+  //seo services in jammu
   {
     slug: "seo-services-in-jammu",
     title: "SEO Services in Jammu | Best SEO Company in Jammu | Weularity",
@@ -346,7 +364,7 @@ export const seoPages = [
     <p>Yes, we specialize in ranking local Jammu businesses on Google Maps and local searches.</p>
   `,
   },
-
+  //social media management in jammu
   {
     slug: "social-media-management-jammu",
     title: "Social Media Management in Jammu | Instagram Marketing | Weularity",
@@ -398,6 +416,7 @@ export const seoPages = [
     <p>Growth depends on content quality and niche. Our clients typically see strong growth within 30–60 days.</p>
   `,
   },
+  //digital marketing agency in jammu
   {
     slug: "digital-marketing-agency-jammu",
     title:
@@ -448,6 +467,7 @@ export const seoPages = [
     <p>Yes, we offer full digital marketing, including design, SEO, ads, and social media.</p>
   `,
   },
+  //affordable website development packages
   {
     slug: "affordable-website-development-packages",
     title:
@@ -586,6 +606,678 @@ export const seoPages = [
     </p>
 
     <a href="/contact" class="cta-button">Get a Quote</a>
+  `,
+  },
+  //e-commerce website in jammu
+  {
+    slug: "ecommerce-website-in-jammu",
+    title:
+      "Ecommerce Website in Jammu | Online Store Development, Shopify & Custom Ecommerce — Weularity",
+    description:
+      "Looking for the best ecommerce website designer in Jammu? Weularity creates fast, secure, and fully customized online stores using Shopify, WooCommerce, Next.js, and custom ecommerce solutions.",
+    keywords: [
+      "ecommerce website in jammu",
+      "ecommerce development jammu",
+      "online store designer jammu",
+      "shopify developer jammu",
+      "woocommerce website jammu",
+      "ecommerce website designer in jammu",
+      "ecommerce development company jammu",
+      "custom ecommerce website jammu",
+      "best ecommerce developer jammu",
+    ],
+    heading:
+      "Ecommerce Website Development in Jammu – Online Stores Built for Sales",
+    content: `
+    <p>
+      At <strong>Weularity</strong>, we build powerful, high-converting ecommerce websites for businesses in Jammu and across India. Whether you want to sell clothing, electronics, handmade products, services, or digital downloads — we create an online store that drives sales.
+    </p>
+
+    <h2>Our Ecommerce Development Services</h2>
+    <ul>
+      <li>Custom Ecommerce Website Development</li>
+      <li>Shopify & WooCommerce Store Design</li>
+      <li>Next.js Ecommerce Websites with blazing speed</li>
+      <li>Payment Gateway Integration (Razorpay, Stripe, etc.)</li>
+      <li>Order Management & Inventory Dashboard</li>
+      <li>Product SEO, Conversion Optimization & Speed Boosting</li>
+    </ul>
+
+    <h2>Why Choose Weularity for Ecommerce in Jammu?</h2>
+    <ul>
+      <li>High-speed responsive designs</li>
+      <li>SEO-optimized product pages</li>
+      <li>Mobile-first checkout experience</li>
+      <li>Advanced security & fraud protection</li>
+      <li>Easy-to-manage admin dashboards</li>
+    </ul>
+
+    <h2>Industries We Work With</h2>
+    <ul>
+      <li>Fashion & Clothing</li>
+      <li>Electronics & Accessories</li>
+      <li>Beauty Products</li>
+      <li>Grocery & Food Delivery</li>
+      <li>Fitness & Supplements</li>
+      <li>Local Shops & Retail Stores</li>
+    </ul>
+
+    <p>
+      Ready to launch your online store with the best ecommerce developers in Jammu? Contact <strong>Weularity</strong> today.
+    </p>
+
+    <a href="/contact" class="cta-button">Start Your Ecommerce Project</a>
+  `,
+  },
+
+  //portfolio website in jammu
+  {
+    slug: "portfolio-website-in-jammu",
+    title:
+      "Portfolio Website in Jammu | Personal Portfolio, Artist, Model & Freelancer Websites",
+    description:
+      "Need a portfolio website in Jammu? Weularity designs stunning, modern and professional portfolio websites for freelancers, artists, models, influencers, photographers & businesses.",
+    keywords: [
+      "portfolio website in jammu",
+      "personal website designer jammu",
+      "freelancer website jammu",
+      "artist portfolio website jammu",
+      "model portfolio website jammu",
+      "photographer website jammu",
+      "portfolio web design jammu",
+      "best portfolio designer jammu",
+    ],
+    heading:
+      "Portfolio Website in Jammu – Personal Branding & Creative Websites",
+    content: `
+    <p>
+      Your portfolio represents your identity. At <strong>Weularity</strong>, we create beautiful, modern and high-impact portfolio websites for individuals and professionals across Jammu.
+    </p>
+
+    <h2>We Create Portfolio Websites For</h2>
+    <ul>
+      <li>Freelancers & Entrepreneurs</li>
+      <li>Models & Influencers</li>
+      <li>Artists, Designers & Creatives</li>
+      <li>Photographers & Videographers</li>
+      <li>Architects & Interior Designers</li>
+      <li>Writers, Speakers & Coaches</li>
+    </ul>
+
+    <h2>Features of Our Portfolio Websites</h2>
+    <ul>
+      <li>Stunning UI/UX design</li>
+      <li>Personal branding integration</li>
+      <li>Gallery, showcase & case studies</li>
+      <li>Client testimonials section</li>
+      <li>SEO-optimized professional profile</li>
+      <li>Fast, mobile-friendly design</li>
+    </ul>
+
+    <p>
+      If you're looking to build a strong online presence with a professional portfolio website in Jammu, Weularity is your best choice.
+    </p>
+
+    <a href="/contact" class="cta-button">Build Your Portfolio Website</a>
+  `,
+  },
+
+  //business website
+  {
+    slug: "business-website-in-jammu",
+    title:
+      "Business Website in Jammu | Company Website, Corporate Website & SME Websites",
+    description:
+      "Weularity builds professional business websites for companies, startups and agencies in Jammu. Get a fast, SEO-friendly, mobile-friendly and modern business website for your brand.",
+    keywords: [
+      "business website in jammu",
+      "company website jammu",
+      "corporate website jammu",
+      "small business website jammu",
+      "best business website designer jammu",
+      "business web design jammu",
+    ],
+    heading:
+      "Business Website Design in Jammu – Professional Websites for Companies & Brands",
+    content: `
+    <p>
+      A business needs a strong digital presence to grow. Weularity creates modern, fast and SEO-friendly websites for businesses in Jammu, helping them attract more customers and build trust.
+    </p>
+
+    <h2>Our Business Website Solutions</h2>
+    <ul>
+      <li>Corporate & Company Websites</li>
+      <li>Startup Landing Pages</li>
+      <li>Service-Based Websites</li>
+      <li>Local Business Websites</li>
+      <li>Consulting & Agency Websites</li>
+      <li>Lead-Generation Landing Pages</li>
+    </ul>
+
+    <h2>Why Businesses in Jammu Choose Us</h2>
+    <ul>
+      <li>SEO-ready structure for ranking</li>
+      <li>Modern and clean UI/UX design</li>
+      <li>Fast loading and mobile responsive</li>
+      <li>Secure hosting & maintenance</li>
+      <li>High lead conversion rate</li>
+    </ul>
+
+    <a href="/contact" class="cta-button">Create Your Business Website</a>
+  `,
+  },
+
+  //educational
+  {
+    slug: "educational-website-in-jammu",
+    title:
+      "Educational Website in Jammu | School, Institute, Coaching & Online Classes Websites",
+    description:
+      "Weularity builds school websites, coaching institute websites, LMS platforms and educational portals in Jammu. Modern, fast and fully customized academic websites.",
+    keywords: [
+      "educational website in jammu",
+      "school website jammu",
+      "coaching institute website jammu",
+      "lms development jammu",
+      "online classes website jammu",
+      "education portal jammu",
+    ],
+    heading:
+      "Educational Website Development in Jammu – School & Coaching Websites",
+    content: `
+    <p>
+      Weularity creates powerful and professional educational websites for schools, colleges, institutes and teachers in Jammu. From LMS systems to class portals — we build everything.
+    </p>
+
+    <h2>What We Offer</h2>
+    <ul>
+      <li>School & College Websites</li>
+      <li>Coaching Center Websites</li>
+      <li>Online Courses & LMS Platforms</li>
+      <li>Student Registration & Management</li>
+      <li>Notice Boards, Timetables & Results Sections</li>
+      <li>Mobile-Friendly Academic Portals</li>
+    </ul>
+
+    <p>
+      With dynamic features and smooth user experience, our educational websites help institutes grow faster and appear more professional.
+    </p>
+
+    <a href="/contact" class="cta-button">Create Your Educational Website</a>
+  `,
+  },
+
+  //real estate website
+  {
+    slug: "real-estate-website-in-jammu",
+    title:
+      "Real Estate Website in Jammu | Property Listing, Dealers & Builders Websites",
+    description:
+      "Weularity designs high-converting real estate websites in Jammu for brokers, dealers, builders and property consultants. Property listings, search filters, leads & CRM integration.",
+    keywords: [
+      "real estate website in jammu",
+      "property dealer website jammu",
+      "builder website jammu",
+      "property listing website jammu",
+      "real estate web design jammu",
+      "real estate developer jammu",
+    ],
+    heading:
+      "Real Estate Website Development in Jammu – Property Dealer & Builder Websites",
+    content: `
+    <p>
+      Weularity builds modern and high-conversion real estate websites tailored for property dealers, builders and consultants in Jammu. Get a website that showcases your properties and generates leads 24/7.
+    </p>
+
+    <h2>Features We Provide</h2>
+    <ul>
+      <li>Property Listing & Search Filters</li>
+      <li>Location Map Integrations</li>
+      <li>Property Inquiry & Lead Forms</li>
+      <li>High-quality Image & Video Galleries</li>
+      <li>CMS to Add/Update Property Listings</li>
+      <li>Modern UI/UX optimized for conversions</li>
+    </ul>
+
+    <p>
+      Whether you’re a property dealer or a real estate company in Jammu, our websites help you attract more buyers and investors.
+    </p>
+
+    <a href="/contact" class="cta-button">Build Your Real Estate Website</a>
+  `,
+  },
+
+  //hotel
+  {
+    slug: "hotel-website-in-jammu",
+    title:
+      "Hotel Website in Jammu | Hotel Booking Website, Rooms Page & Hospitality Web Design",
+    description:
+      "Weularity builds modern, mobile-friendly hotel websites in Jammu with online booking systems, room listings, gallery, pricing tables and customer review sections.",
+    keywords: [
+      "hotel website in jammu",
+      "hotel web design jammu",
+      "hospitality website jammu",
+      "hotel booking website jammu",
+      "resort website jammu",
+      "best hotel website designer jammu",
+    ],
+    heading:
+      "Hotel Website Development in Jammu – Booking & Hospitality Websites",
+    content: `
+    <p>
+      Weularity designs beautiful, conversion-focused hotel websites in Jammu that help hotels, homestays, guest houses, and resorts attract more bookings.
+    </p>
+
+    <h2>Features Included</h2>
+    <ul>
+      <li>Online Room Booking System</li>
+      <li>Room Listing with Prices & Facilities</li>
+      <li>Gallery & Virtual Tour Options</li>
+      <li>Location Map & Reviews Integration</li>
+      <li>Fast, SEO-optimized & Mobile-friendly Design</li>
+      <li>WhatsApp & Call-to-Action Booking Buttons</li>
+    </ul>
+
+    <p>
+      Whether you're a small guesthouse or a luxury hotel in Jammu, we create websites that boost your occupancy rate.
+    </p>
+
+    <a href="/contact" class="cta-button">Create Your Hotel Website</a>
+  `,
+  },
+
+  //travel
+  {
+    slug: "travel-agency-website-in-jammu",
+    title:
+      "Travel Agency Website in Jammu | Tourism, Packages & Booking Websites",
+    description:
+      "Weularity creates travel and tourism websites in Jammu with package listings, inquiry forms, destination pages, galleries, and SEO optimization for more bookings.",
+    keywords: [
+      "travel agency website in jammu",
+      "tourism website jammu",
+      "travel booking website jammu",
+      "tour package website jammu",
+      "best travel website designer jammu",
+      "travel portal jammu",
+    ],
+    heading:
+      "Travel Agency Website Development in Jammu – Tourism & Package Websites",
+    content: `
+    <p>
+      We build modern travel agency websites in Jammu designed to attract tourists and help agencies book more customers online.
+    </p>
+
+    <h2>Travel Website Features</h2>
+    <ul>
+      <li>Tour & Package Listing Pages</li>
+      <li>Booking Inquiry Forms</li>
+      <li>Destination Showcases with Images & Videos</li>
+      <li>Travel Blog for SEO & Organic Traffic</li>
+      <li>WhatsApp & Direct Call Buttons</li>
+      <li>User-friendly navigation for travelers</li>
+    </ul>
+
+    <p>
+      Perfect for travel companies, local tour guides, and Jammu tourism agencies.
+    </p>
+
+    <a href="/contact" class="cta-button">Build Your Travel Website</a>
+  `,
+  },
+
+  //resturant
+  {
+    slug: "restaurant-website-in-jammu",
+    title:
+      "Restaurant Website in Jammu | Food Ordering, Menu Display & Table Booking",
+    description:
+      "Weularity designs restaurant websites in Jammu with digital menus, food ordering systems, table reservations, galleries and fully responsive design.",
+    keywords: [
+      "restaurant website in jammu",
+      "food ordering website jammu",
+      "cafe website jammu",
+      "restaurant web design jammu",
+      "cloud kitchen website jammu",
+      "menu website jammu",
+    ],
+    heading:
+      "Restaurant Website Development in Jammu – Online Menu & Ordering Websites",
+    content: `
+    <p>
+      Weularity creates attractive, high-conversion restaurant websites for hotels, cafes, cloud kitchens, and food brands in Jammu.
+    </p>
+
+    <h2>Restaurant Website Features</h2>
+    <ul>
+      <li>Online Food Ordering System</li>
+      <li>Digital Menu with Prices & Photos</li>
+      <li>Table Reservation System</li>
+      <li>Gallery for Food & Ambience</li>
+      <li>Google Maps & Review Integration</li>
+      <li>WhatsApp Order Buttons</li>
+    </ul>
+
+    <p>
+      From premium restaurants to local food outlets — our websites help increase online orders and customer visits.
+    </p>
+
+    <a href="/contact" class="cta-button">Create Your Restaurant Website</a>
+  `,
+  },
+
+  //hospital
+  {
+    slug: "hospital-website-in-jammu",
+    title:
+      "Hospital Website in Jammu | Clinic Website, Doctor Profile & Appointment Booking",
+    description:
+      "Weularity builds modern hospital and clinic websites in Jammu with doctor profiles, appointment booking systems, service pages, and patient information.",
+    keywords: [
+      "hospital website in jammu",
+      "clinic website jammu",
+      "doctor website jammu",
+      "healthcare website jammu",
+      "medical website jammu",
+      "appointment booking website jammu",
+    ],
+    heading:
+      "Hospital & Clinic Website Development in Jammu – Medical Websites",
+    content: `
+    <p>
+      We create professional, trustworthy, and user-friendly medical websites for hospitals, clinics and doctors across Jammu.
+    </p>
+
+    <h2>Medical Website Features</h2>
+    <ul>
+      <li>Doctor Profiles with Experience & Specialization</li>
+      <li>Online Appointment Booking</li>
+      <li>Services & Departments Pages</li>
+      <li>Patient Information Sections</li>
+      <li>Emergency Contact Integration</li>
+      <li>SEO for Healthcare & Local Search</li>
+    </ul>
+
+    <p>
+      Ideal for clinics, dentists, dermatologists, surgeons, laboratories, and multi-specialty hospitals in Jammu.
+    </p>
+
+    <a href="/contact" class="cta-button">Create Your Hospital Website</a>
+  `,
+  },
+
+  //ngo
+  {
+    slug: "ngo-website-in-jammu",
+    title:
+      "NGO Website in Jammu | Charity, Donation & Social Organization Websites",
+    description:
+      "Weularity builds impactful NGO and charity websites in Jammu with donation integration, volunteer forms, project pages and awareness blogs.",
+    keywords: [
+      "ngo website in jammu",
+      "charity website jammu",
+      "donation website jammu",
+      "nonprofit website jammu",
+      "foundation website jammu",
+      "ngo web design jammu",
+    ],
+    heading:
+      "NGO Website Development in Jammu – Donation & Social Cause Websites",
+    content: `
+    <p>
+      We create modern, inspiring and easy-to-manage NGO websites for organizations working in Jammu and surrounding areas.
+    </p>
+
+    <h2>Key Features</h2>
+    <ul>
+      <li>Online Donation Integration</li>
+      <li>Volunteer Registration Forms</li>
+      <li>Cause/Project Detail Pages</li>
+      <li>Events & Activities Section</li>
+      <li>Blog for Awareness & Updates</li>
+      <li>Easy Admin Panel for Content Updates</li>
+    </ul>
+
+    <p>
+      Perfect for social organizations, trust foundations and charity groups in Jammu.
+    </p>
+
+    <a href="/contact" class="cta-button">Build Your NGO Website</a>
+  `,
+  },
+
+  //service website
+  {
+    slug: "service-website-in-jammu",
+    title:
+      "Service Website in Jammu | Local Service Provider Website & Lead Generation",
+    description:
+      "Weularity creates service websites in Jammu for electricians, plumbers, salons, tutors, cleaning services and all local businesses to increase leads.",
+    keywords: [
+      "service website in jammu",
+      "local service provider website jammu",
+      "lead generation website jammu",
+      "service business website jammu",
+      "best service website designer jammu",
+    ],
+    heading:
+      "Service Website Development in Jammu – Lead-Generating Websites for Local Businesses",
+    content: `
+    <p>
+      We build websites for all types of service providers in Jammu to help them attract more customers and generate leads.
+    </p>
+
+    <h2>Service Businesses We Work With</h2>
+    <ul>
+      <li>Salons & Beauty Parlours</li>
+      <li>Electricians & Plumbers</li>
+      <li>Cleaning Services</li>
+      <li>Fitness Trainers & Yoga Instructors</li>
+      <li>Tutors, Coaches & Mentors</li>
+      <li>Event Planners & Photographers</li>
+    </ul>
+
+    <h2>Website Features</h2>
+    <ul>
+      <li>Services Listing Pages</li>
+      <li>WhatsApp & Call Enquiry Buttons</li>
+      <li>SEO-optimized for Local Leads</li>
+      <li>Client Testimonials</li>
+      <li>Appointment / Booking Forms</li>
+    </ul>
+
+    <a href="/contact" class="cta-button">Create Your Service Business Website</a>
+  `,
+  },
+
+  //wedding
+  {
+    slug: "wedding-planner-website-in-jammu",
+    title:
+      "Wedding Planner Website in Jammu | Event Management Website, Booking & Portfolio",
+    description:
+      "Weularity builds beautiful wedding planner and event management websites in Jammu. Showcase your portfolio, services, pricing, event galleries, customer reviews and accept bookings online.",
+    keywords: [
+      "wedding planner website in jammu",
+      "event management website jammu",
+      "event planner website jammu",
+      "wedding website designer jammu",
+      "event portfolio website jammu",
+      "best event website jammu",
+    ],
+    heading:
+      "Wedding & Event Planner Website Development in Jammu – Professional Event Management Websites",
+    content: `
+    <p>
+      Weddings and events require trust, visuals, and professional presentation — and your website is the first impression. At <strong>Weularity</strong>, we design eye-catching, premium and high-converting wedding planner websites in Jammu that reflect creativity, elegance, and professionalism.
+    </p>
+
+    <p>
+      Whether you are a <em>wedding planner, event manager, decorator, photographer, or venue owner</em> — we build custom websites that help you showcase your skills, attract new clients, and manage bookings easily.
+    </p>
+
+    <h2>Features of Our Wedding Planner Websites</h2>
+    <ul>
+      <li>Wedding & Event Galleries</li>
+      <li>Services & Packages Display</li>
+      <li>High-quality Portfolio Layout</li>
+      <li>Online Booking & Availability Checker</li>
+      <li>Client Reviews & Testimonials</li>
+      <li>Vendor & Partner Showcase</li>
+      <li>WhatsApp & Call-Now Buttons for Quick Leads</li>
+    </ul>
+
+    <h2>Why Event Companies in Jammu Choose Us</h2>
+    <p>
+      Our event management websites are built with modern UI/UX, smooth animations, and SEO-friendly structure. This ensures your brand stands out and ranks high when people search for wedding planners in Jammu.
+    </p>
+
+    <ul>
+      <li>Beautiful visual-first layouts</li>
+      <li>Fast-loading pages for high engagement</li>
+      <li>SEO optimized for “wedding planner in Jammu” keywords</li>
+      <li>Easy gallery management system</li>
+      <li>Integrated lead generation tools</li>
+    </ul>
+
+    <p>
+      Get a world-class wedding planner website to showcase your work and generate more bookings.
+    </p>
+
+    <a href="/contact" class="cta-button">Start Your Wedding Planner Website</a>
+  `,
+  },
+
+  //gym & fitness
+  {
+    slug: "gym-website-in-jammu",
+    title:
+      "Gym Website in Jammu | Fitness Trainer Website, Membership Plans & Online Booking",
+    description:
+      "Weularity creates modern gym and fitness websites in Jammu with membership plans, trainer profiles, workout galleries, online booking and SEO optimization.",
+    keywords: [
+      "gym website in jammu",
+      "fitness website jammu",
+      "trainer website jammu",
+      "gym membership website jammu",
+      "fitness trainer website jammu",
+      "gym web design jammu",
+    ],
+    heading:
+      "Gym & Fitness Website Development in Jammu – Modern Fitness Websites",
+    content: `
+    <p>
+      A great gym needs a great online presence. At <strong>Weularity</strong>, we design professional gym websites in Jammu that attract new members, showcase your facilities, and provide all the information your customers need before joining.
+    </p>
+
+    <h2>Gym Website Features</h2>
+    <ul>
+      <li>Membership Plans & Pricing Tables</li>
+      <li>Trainer Profiles with Certifications</li>
+      <li>Workout Gallery & Video Section</li>
+      <li>Class Schedules & Timetables</li>
+      <li>Online Trial Class Booking</li>
+      <li>Fitness Blog for SEO</li>
+    </ul>
+
+    <h2>Why Gyms in Jammu Prefer Our Websites</h2>
+    <p>
+      Our websites are built for conversions — from inquiries to membership sign-ups. They are clean, modern, fast, and mobile-responsive.  
+    </p>
+
+    <ul>
+      <li>Professional branding</li>
+      <li>Modern fitness UI/UX</li>
+      <li>SEO-first approach</li>
+      <li>WhatsApp integration for quick membership queries</li>
+    </ul>
+
+    <a href="/contact" class="cta-button">Build Your Gym Website</a>
+  `,
+  },
+
+  //photography
+  {
+    slug: "photography-website-in-jammu",
+    title:
+      "Photography Website in Jammu | Photographer Portfolio, Gallery & Booking Website",
+    description:
+      "Weularity designs stunning photography portfolio websites in Jammu with HD galleries, client albums, booking forms and SEO-focused structure.",
+    keywords: [
+      "photography website in jammu",
+      "photographer website jammu",
+      "portfolio website photographer jammu",
+      "wedding photographer website jammu",
+      "photo gallery website jammu",
+      "best photographer website designer jammu",
+    ],
+    heading:
+      "Photography Portfolio Websites in Jammu – Modern Photographer Websites",
+    content: `
+    <p>
+      Photographers need visually striking and professionally built websites that highlight their work. At <strong>Weularity</strong>, we create premium photography portfolio websites in Jammu with stunning galleries, smooth animations, and fast loading HD images.
+    </p>
+
+    <h2>Photography Website Features</h2>
+    <ul>
+      <li>Unlimited Photo Galleries</li>
+      <li>Client Albums (Password Protected)</li>
+      <li>Photography Services & Packages</li>
+      <li>Booking Forms & Inquiry Sections</li>
+      <li>High quality image compression</li>
+      <li>Blog for SEO & Client Education</li>
+    </ul>
+
+    <h2>Suitable For</h2>
+    <ul>
+      <li>Wedding Photographers</li>
+      <li>Fashion Photographers</li>
+      <li>Nature & Wildlife Photographers</li>
+      <li>Product Photographers</li>
+      <li>Commercial Studios</li>
+    </ul>
+
+    <a href="/contact" class="cta-button">Create Your Photographer Website</a>
+  `,
+  },
+  //car rental
+  {
+    slug: "car-rental-website-in-jammu",
+    title:
+      "Car Rental Website in Jammu | Taxi Service, Vehicle Booking & Travel Booking System",
+    description:
+      "Weularity builds professional car rental and taxi service websites in Jammu with vehicle listings, booking forms, fare details, driver info and online reservations.",
+    keywords: [
+      "car rental website in jammu",
+      "taxi service website jammu",
+      "cab booking website jammu",
+      "vehicle booking website jammu",
+      "car hire website jammu",
+      "travel taxi website jammu",
+    ],
+    heading:
+      "Car Rental & Taxi Website Development in Jammu – Fast Booking Websites",
+    content: `
+    <p>
+      We create modern, user-friendly and SEO-optimized websites for taxi services and car rental companies in Jammu. Whether you offer local rides, outstation services, or tour packages — we design websites that drive bookings.
+    </p>
+
+    <h2>Features</h2>
+    <ul>
+      <li>Car & SUV Listings with Photos</li>
+      <li>Online Booking Forms</li>
+      <li>Fare & Package Details</li>
+      <li>Driver Information & Reviews</li>
+      <li>WhatsApp Instant Booking</li>
+      <li>Live Inquiry Management</li>
+    </ul>
+
+    <p>
+      Ideal for taxi companies, travel agencies and private vehicle operators in Jammu.
+    </p>
+
+    <a href="/contact" class="cta-button">Build Your Car Rental Website</a>
   `,
   },
 
