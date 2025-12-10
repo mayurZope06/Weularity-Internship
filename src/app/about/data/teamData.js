@@ -16,7 +16,7 @@ export const teamMembers = [
   },
   {
     name: "Rhidya Gupta",
-    role: "C0-Founder · Digital Marketing Manager",
+    role: "Digital Marketing Manager",
     image: "/images/rdhiya1010.png",
     description:
       "I lead digital marketing — blending strategy, creativity, and data to make brands not just show up, but stand out. I love turning ideas into results. ",
@@ -30,7 +30,7 @@ export const teamMembers = [
   },
   {
     name: "Dineshwar Singh",
-    role: "Developer",
+    role: "C0-Founder · Developer",
     image: "/images/dino202.png",
     description:
       "I’m a developer who loves building fast, scalable web applications. I specialize in Next.js and React, creating seamless user experiences with clean, efficient code.",
