@@ -2546,5 +2546,393 @@ export const seoPages = [
   `,
   },
 
+  //logsitics
+  {
+    slug: "logistics-transport-website-design",
+    title:
+      "Logistics Website Design | Transport, Freight & Shipping Website Development – Real-Time Tracking & SEO Optimized – Weularity",
+    description:
+      "Professional logistics website design company specializing in transport, freight forwarding, and shipping websites. Custom solutions with real-time tracking, online quote systems, GPS integration, warehouse management, and mobile-responsive design. Trusted by 3PL, trucking, and supply chain companies.",
+    keywords: [
+      "logistics website design",
+      "transport website development",
+      "freight forwarding website design",
+      "shipping company website design",
+      "logistics web design company",
+      "trucking company website design",
+      "3pl website design",
+      "warehouse management website",
+      "supply chain website development",
+      "logistics website designer",
+      "freight broker website design",
+      "cargo tracking website",
+      "transportation website designer",
+      "logistics website design services",
+      "custom logistics website",
+      "responsive logistics website",
+      "best logistics website designer",
+      "professional transport website",
+      "logistics website with tracking system",
+      "freight transport website design",
+      "logistics company web design",
+      "cold chain logistics website",
+      "last mile delivery website design",
+      "fleet management website design",
+      "logistics booking system website",
+      "ecommerce logistics website",
+      "international shipping website",
+      "trucking dispatch website",
+      "warehousing website design",
+      "logistics website redesign",
+      "SEO optimized logistics website",
+      "mobile friendly transport website",
+      "logistics website near me",
+      "affordable logistics website design",
+      "modern logistics website development",
+      "logistics website design jammu",
+      "transport website development jammu",
+      "freight website design jammu kashmir",
+      "logistics web design company jammu",
+      "logistics website with quote calculator",
+      "real-time shipment tracking website",
+      "logistics website with customer portal",
+      "transport website with online booking",
+      "logistics website with GPS integration",
+      "shipping website with payment gateway",
+    ],
+    heading:
+      "Professional Logistics & Transport Website Design – Real-Time Tracking, Online Quotes & Custom Solutions",
+    content: `
+    <p>
+      <strong>Weularity</strong> is a leading logistics and transport website design company specializing in creating powerful, feature-rich websites for freight forwarders, shipping companies, trucking businesses, 3PL providers, and supply chain management firms. We build modern, SEO-optimized websites with real-time tracking systems, online quote calculators, customer portals, and mobile-responsive designs that help logistics businesses attract more clients and streamline operations.
+    </p>
+
+    <p>
+      Whether you need a <em>freight forwarding website with shipment tracking, trucking company website with fleet management, warehouse management system, or complete logistics platform with GPS integration and payment gateways</em>, our expert team delivers high-performance solutions built for the transportation industry.
+    </p>
+
+    <h2>Why Logistics Companies Need a Professional Website in 2025</h2>
+    <p>
+      In the competitive logistics and transportation industry, your website is more than just an online brochure—it's your <strong>24/7 sales team, customer service portal, and operational dashboard</strong>. Modern customers expect instant quotes, real-time shipment tracking, and seamless online booking experiences. A professionally designed logistics website builds trust, streamlines operations, and positions your company as an industry leader.
+    </p>
+
+    <p>
+      According to industry research, over 95% of logistics businesses' websites are outdated, creating a massive opportunity for companies that invest in modern, feature-rich web solutions. Your website must reflect the efficiency and reliability of your logistics operations.
+    </p>
+
+    <h2>Custom Logistics Website Design & Development Services</h2>
+    <p>
+      We specialize in building custom logistics websites using cutting-edge technologies like <strong>Next.js, React, Node.js, MongoDB, Tailwind CSS, and modern cloud infrastructure</strong>. Every website is designed with logistics-specific features that improve customer experience and operational efficiency.
+    </p>
+
+    <ul>
+      <li>Freight Forwarding & Shipping Company Websites</li>
+      <li>Trucking & Transportation Business Websites</li>
+      <li>3PL (Third-Party Logistics) Platforms</li>
+      <li>Warehouse & Distribution Center Websites</li>
+      <li>Cold Chain & Temperature-Controlled Logistics Sites</li>
+      <li>Last-Mile Delivery Service Websites</li>
+      <li>International Cargo & Customs Clearance Portals</li>
+      <li>Fleet Management System Integration</li>
+      <li>Supply Chain Management Platforms</li>
+      <li>Freight Broker & Agent Websites</li>
+    </ul>
+
+    <h2>Essential Features for Logistics Websites</h2>
+    <p>
+      Modern logistics websites require specialized features that traditional business websites don't need. Based on industry best practices, logistics websites must include instant quote generation, real-time tracking, and user-friendly interfaces to meet customer expectations in 2025.
+    </p>
+
+    <h3>Real-Time Shipment Tracking System</h3>
+    <p>
+      Customers expect to track their shipments in real-time, just like tracking a pizza delivery. Our websites integrate with your logistics management system to provide <strong>live GPS tracking, automated status updates, and delivery notifications</strong>. We implement tracking portals that customers can access anytime, anywhere, building trust and reducing support inquiries.
+    </p>
+
+    <h3>Instant Online Quote Calculator</h3>
+    <p>
+      Nobody wants to wait days for a shipping quote. We build intelligent quote calculators that provide instant pricing based on origin, destination, weight, dimensions, and service type. Instant quote generation is considered essential for modern logistics websites, allowing customers to make quick decisions without waiting for sales teams.
+    </p>
+
+    <ul>
+      <li>Multi-Factor Quote Calculations (Distance, Weight, Volume, Service Type)</li>
+      <li>Instant Price Estimates Without Login</li>
+      <li>Freight Class & Commodity Code Integration</li>
+      <li>Special Handling & Insurance Options</li>
+      <li>Export/Import Duty & Tax Calculations</li>
+      <li>Comparison of Service Levels (Standard, Express, Overnight)</li>
+    </ul>
+
+    <h3>Customer Portal & Account Management</h3>
+    <p>
+      Give your clients a dedicated portal where they can manage shipments, view invoices, track orders, download shipping documents, and request new services. Self-service portals reduce administrative workload and improve customer satisfaction by providing 24/7 access to critical information.
+    </p>
+
+    <h3>Online Booking & Scheduling System</h3>
+    <p>
+      Enable customers to book pickups, schedule deliveries, and reserve warehouse space directly through your website. Our booking systems integrate with your existing logistics software, automatically updating availability and sending confirmations to customers and drivers.
+    </p>
+
+    <h3>Mobile-First Responsive Design</h3>
+    <p>
+      Logistics professionals are constantly on the move. Drivers, warehouse staff, and customers need to access your website from smartphones and tablets. Mobile responsiveness is critical for logistics websites as users are often on the go, whether tracking a shipment or checking delivery schedules. We build fully responsive websites that work flawlessly on all devices.
+    </p>
+
+    <h3>GPS & Fleet Tracking Integration</h3>
+    <p>
+      Integrate your fleet management system directly into your website. Display real-time vehicle locations, driver status, delivery routes, and estimated arrival times. This transparency builds trust with customers and helps you optimize fleet operations.
+    </p>
+
+    <h3>Warehouse Management System Integration</h3>
+    <p>
+      For companies offering warehousing and fulfillment services, we integrate inventory management systems that display real-time stock levels, storage capacity, and order fulfillment status. Customers can view their inventory, request pick-ups, and manage orders online.
+    </p>
+
+    <h3>Payment Gateway & Invoice Management</h3>
+    <p>
+      Accept online payments for freight charges, storage fees, and additional services. Our secure payment integrations support credit cards, ACH transfers, and digital wallets. Automated invoice generation and email delivery reduce billing delays and improve cash flow.
+    </p>
+
+    <h3>Multi-Language & Currency Support</h3>
+    <p>
+      For international logistics companies, we build websites with multi-language support and automatic currency conversion. Serve global customers in their preferred language with localized content and regional pricing.
+    </p>
+
+    <h2>SEO for Logistics Websites – Rank #1 on Google</h2>
+    <p>
+      Logistics companies face intense competition in search results. Our SEO strategies help you rank for high-value keywords like "freight forwarding services," "trucking companies near me," and "international shipping rates." We implement technical SEO, local SEO, and content optimization specifically designed for the logistics industry.
+    </p>
+
+    <ul>
+      <li>Local SEO for Regional Logistics Companies</li>
+      <li>Service-Specific Landing Pages (Air Freight, Ocean Freight, Ground Transport)</li>
+      <li>Route & Destination-Based SEO (Shipping from X to Y)</li>
+      <li>Technical SEO for Fast Loading & Mobile Performance</li>
+      <li>Schema Markup for Service Areas & Pricing</li>
+      <li>Content Strategy for Shipping Guides & Industry News</li>
+      <li>Google Business Profile Optimization</li>
+      <li>Link Building from Transportation Directories</li>
+    </ul>
+
+    <p>
+      We optimize every page for search engines while maintaining fast load times and excellent user experience. Our websites are built with clean code, optimized images, and modern performance techniques that Google rewards with higher rankings.
+    </p>
+
+    <h2>Industries We Serve in Logistics & Transportation</h2>
+    <p>
+      Our logistics website design services cater to all sectors of the transportation and supply chain industry:
+    </p>
+
+    <ul>
+      <li>Freight Forwarding & International Shipping Companies</li>
+      <li>Trucking & Long-Haul Transportation Businesses</li>
+      <li>Third-Party Logistics (3PL) Providers</li>
+      <li>Warehouse & Distribution Centers</li>
+      <li>Cold Chain & Refrigerated Transport</li>
+      <li>Last-Mile Delivery & Courier Services</li>
+      <li>Air Cargo & Aviation Logistics</li>
+      <li>Ocean Freight & Maritime Shipping</li>
+      <li>Rail Transport & Intermodal Services</li>
+      <li>Heavy Equipment & Specialized Freight</li>
+      <li>Auto Transport & Vehicle Shipping</li>
+      <li>Moving & Relocation Companies</li>
+      <li>Customs Brokerage & Trade Compliance</li>
+      <li>Supply Chain Management Firms</li>
+      <li>Fleet Management & Logistics Technology</li>
+    </ul>
+
+    <h2>Modern Design Trends for Logistics Websites in 2025</h2>
+    <p>
+      The best logistics websites in 2025 prioritize interactive tools, real-time data integration, and enhanced security features. We stay ahead of industry trends to ensure your website not only looks modern but also incorporates the latest functionality that customers expect.
+    </p>
+
+    <ul>
+      <li>Clean, Professional Layouts with Bold Typography</li>
+      <li>High-Quality Photography of Trucks, Warehouses & Operations</li>
+      <li>Interactive Service Maps & Coverage Areas</li>
+      <li>Video Backgrounds Showcasing Fleet & Facilities</li>
+      <li>Dynamic Call-to-Action Buttons (Get Quote, Track Shipment)</li>
+      <li>Client Testimonials & Case Studies</li>
+      <li>Industry Certifications & Safety Records</li>
+      <li>Sustainability & Green Logistics Initiatives</li>
+      <li>Real-Time Load Board Integration (for Freight Brokers)</li>
+      <li>AI Chatbots for Instant Customer Support</li>
+    </ul>
+
+    <h2>Website Features Comparison: Basic vs Advanced Logistics Sites</h2>
+    
+    <h3>Basic Logistics Website Package</h3>
+    <ul>
+      <li>Responsive Design (Mobile, Tablet, Desktop)</li>
+      <li>Service Pages & Company Information</li>
+      <li>Contact Forms & Quote Request Forms</li>
+      <li>Google Maps Integration</li>
+      <li>Basic SEO Setup</li>
+      <li>SSL Security Certificate</li>
+      <li>Email Setup & Integration</li>
+    </ul>
+
+    <h3>Advanced Logistics Platform Package</h3>
+    <ul>
+      <li>Real-Time Shipment Tracking System</li>
+      <li>Online Quote Calculator with Dynamic Pricing</li>
+      <li>Customer Portal & Account Management</li>
+      <li>Online Booking & Scheduling System</li>
+      <li>Payment Gateway Integration</li>
+      <li>Fleet/GPS Tracking Integration</li>
+      <li>Warehouse Management Dashboard</li>
+      <li>Multi-Language & Currency Support</li>
+      <li>Advanced SEO & Marketing Automation</li>
+      <li>API Integrations (ERP, CRM, TMS, WMS)</li>
+      <li>Custom Reporting & Analytics</li>
+      <li>24/7 Technical Support & Maintenance</li>
+    </ul>
+
+    <h2>Technology Stack for Logistics Websites</h2>
+    <p>
+      We build logistics websites using enterprise-grade technologies that ensure scalability, security, and performance:
+    </p>
+
+    <ul>
+      <li><strong>Frontend:</strong> Next.js, React, Tailwind CSS, TypeScript</li>
+      <li><strong>Backend:</strong> Node.js, Express.js, Python, GraphQL</li>
+      <li><strong>Database:</strong> MongoDB, PostgreSQL, Redis for Caching</li>
+      <li><strong>Real-Time Features:</strong> WebSockets, Socket.io for Live Tracking</li>
+      <li><strong>Payment Processing:</strong> Stripe, PayPal, Authorize.net</li>
+      <li><strong>API Integrations:</strong> Google Maps, GPS Tracking, Shipping APIs</li>
+      <li><strong>Hosting:</strong> AWS, Google Cloud, Vercel for Maximum Uptime</li>
+      <li><strong>Security:</strong> SSL, Two-Factor Authentication, Data Encryption</li>
+      <li><strong>Analytics:</strong> Google Analytics, Custom Dashboard Reporting</li>
+    </ul>
+
+    <h2>Why Choose Weularity for Logistics Website Design?</h2>
+    <ul>
+      <li>Specialized expertise in logistics and transportation websites</li>
+      <li>Custom features built specifically for freight and shipping businesses</li>
+      <li>Real-time tracking and GPS integration experience</li>
+      <li>Mobile-first responsive design for on-the-go access</li>
+      <li>SEO-optimized to rank for logistics keywords</li>
+      <li>Fast loading times for better user experience</li>
+      <li>Secure payment gateway integration</li>
+      <li>API integration with existing logistics software (TMS, WMS, ERP)</li>
+      <li>Ongoing support and maintenance included</li>
+      <li>Transparent pricing with no hidden costs</li>
+      <li>Proven track record with logistics companies</li>
+      <li>Compliance with industry regulations and data security standards</li>
+    </ul>
+
+    <h2>Logistics Website Security & Compliance</h2>
+    <p>
+      Security is critical for logistics websites that handle sensitive customer data, shipment information, and payment transactions. We implement industry-standard security measures:
+    </p>
+
+    <ul>
+      <li>SSL/TLS Encryption for All Data Transmission</li>
+      <li>PCI DSS Compliance for Payment Processing</li>
+      <li>GDPR Compliance for European Customer Data</li>
+      <li>Regular Security Audits & Vulnerability Testing</li>
+      <li>Backup & Disaster Recovery Systems</li>
+      <li>User Authentication & Role-Based Access Control</li>
+      <li>DDoS Protection & Firewall Configuration</li>
+      <li>Secure API Connections to Third-Party Systems</li>
+    </ul>
+
+    <h2>Integration with Logistics Software & Systems</h2>
+    <p>
+      Your website should seamlessly connect with your existing logistics management software. We specialize in API integration with popular systems:
+    </p>
+
+    <ul>
+      <li><strong>Transportation Management Systems (TMS):</strong> Oracle, SAP, MercuryGate, Kuebix</li>
+      <li><strong>Warehouse Management Systems (WMS):</strong> NetSuite, Manhattan Associates, Fishbowl</li>
+      <li><strong>Fleet Management:</strong> Samsara, Verizon Connect, Geotab</li>
+      <li><strong>Shipping APIs:</strong> FedEx, UPS, DHL, USPS</li>
+      <li><strong>Freight Marketplaces:</strong> DAT, Truckstop.com, 123Loadboard</li>
+      <li><strong>CRM Systems:</strong> Salesforce, HubSpot, Zoho</li>
+      <li><strong>Accounting Software:</strong> QuickBooks, Xero, NetSuite</li>
+      <li><strong>Customs & Compliance:</strong> CustomsInfo, Trade Management Systems</li>
+    </ul>
+
+    <h2>Website Maintenance & Support for Logistics Companies</h2>
+    <p>
+      Logistics websites require ongoing maintenance to ensure maximum uptime, security updates, and feature enhancements. Our maintenance packages include:
+    </p>
+
+    <ul>
+      <li>24/7 Website Monitoring & Uptime Tracking</li>
+      <li>Regular Software Updates & Security Patches</li>
+      <li>Database Optimization & Performance Tuning</li>
+      <li>Content Updates & Feature Additions</li>
+      <li>Bug Fixes & Technical Support</li>
+      <li>Monthly Performance Reports</li>
+      <li>Backup Management & Data Recovery</li>
+      <li>SEO Monitoring & Ranking Reports</li>
+      <li>Priority Support via Phone, Email & Chat</li>
+    </ul>
+
+    <h2>Frequently Asked Questions (FAQ)</h2>
+
+    <h3>1. How much does a logistics website cost?</h3>
+    <p>
+      Basic logistics websites start at affordable rates, while advanced platforms with real-time tracking, customer portals, and payment integration have custom pricing based on features and complexity. We provide transparent quotes after understanding your specific requirements.
+    </p>
+
+    <h3>2. How long does it take to build a logistics website?</h3>
+    <p>
+      Simple websites take 2-3 weeks, while complex logistics platforms with custom features typically require 6-12 weeks depending on integrations and functionality requirements.
+    </p>
+
+    <h3>3. Can you integrate our existing logistics software?</h3>
+    <p>
+      Yes! We specialize in API integrations with TMS, WMS, fleet management systems, and other logistics software. We'll work with your IT team to ensure seamless data flow between systems.
+    </p>
+
+    <h3>4. Do you provide real-time tracking features?</h3>
+    <p>
+      Absolutely. We build custom tracking systems that integrate with your GPS fleet management or connect to carrier APIs for real-time shipment visibility. Customers can track their shipments 24/7 from any device.
+    </p>
+
+    <h3>5. Is the website mobile-friendly for drivers and warehouse staff?</h3>
+    <p>
+      Yes, all our logistics websites are fully responsive and optimized for mobile devices. Drivers can update delivery status, warehouse staff can manage inventory, and customers can track shipments from smartphones.
+    </p>
+
+    <h3>6. Can customers get instant quotes on the website?</h3>
+    <p>
+      Yes! We build intelligent quote calculators that provide instant pricing based on multiple factors like distance, weight, service level, and special requirements. No waiting for sales teams.
+    </p>
+
+    <h3>7. Do you provide SEO services for logistics companies?</h3>
+    <p>
+      Yes. We offer comprehensive SEO services including local SEO, technical optimization, content strategy, and keyword targeting specific to the logistics industry. Our goal is to help you rank #1 for your target markets.
+    </p>
+
+    <h3>8. Can you redesign our existing logistics website?</h3>
+    <p>
+      Definitely. We provide complete website redesign services, modernizing outdated sites with new features, better performance, mobile optimization, and improved user experience while maintaining your existing SEO rankings.
+    </p>
+
+    <h3>9. What about website security and data protection?</h3>
+    <p>
+      Security is our priority. We implement SSL encryption, regular security updates, backup systems, and comply with industry standards like PCI DSS for payments and GDPR for data protection.
+    </p>
+
+    <h3>10. Do you offer ongoing support after launch?</h3>
+    <p>
+      Yes! We provide comprehensive maintenance packages including 24/7 monitoring, security updates, performance optimization, content updates, and technical support to ensure your website runs smoothly.
+    </p>
+
+    <h2>Ready to Transform Your Logistics Business Online?</h2>
+    <p>
+      Whether you're a small trucking company or a large international freight forwarder, we have the expertise to build a logistics website that drives real business results. Our team understands the unique challenges of the transportation industry and creates solutions that streamline operations, improve customer experience, and increase revenue.
+    </p>
+
+    <p>
+      Don't let an outdated website hold your logistics business back. Get a modern, high-performance website with real-time tracking, online quotes, and all the features your customers expect in 2025.
+    </p>
+
+    <a href="/contact" class="cta-button">Get Your Free Logistics Website Quote</a>
+  `,
+  },
+
   // ---- Add unlimited more here ----
 ];
