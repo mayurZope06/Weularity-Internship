@@ -148,73 +148,6 @@ export const projects = [
     },
   },
 
-  {
-    id: "arora-projects",
-    title: "Arora Projects ",
-    subtitle: "A modern website and room visualizer tool.",
-    category: "Web Development",
-    year: "2025",
-    client: "Aman Arora",
-    duration: "3 months",
-    services: ["Web Development", "UI/UX Design"],
-    featured: true,
-
-    // Images
-    images: {
-      hero: "images/decor.avif",
-      gallery: ["images/blog.webp", "images/blog.webp", "images/blog.webp"],
-      before: "images/blog.webp",
-      after: "images/blog.webp",
-    },
-
-    // Case Study Content Sections
-    caseStudy: {
-      overview: {
-        heading: "Project Genesis",
-        content:
-          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
-      },
-
-      challenge: {
-        heading: "The Challenge",
-        content:
-          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
-      },
-
-      review: {
-        heading: "Client Feedback",
-        content:
-          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
-        author: "Aman Arora",
-        position: "Owner - Arora Projects",
-      },
-
-      solution: {
-        heading: "Our Solution",
-        content:
-          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
-      },
-    },
-
-    // Technical details
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
-
-    // Links
-    links: {
-      live: "https://fabric-umber.vercel.app/",
-      github: null, // Private project
-      behance: "https://behance.net/project-link",
-    },
-
-    // SEO
-    seo: {
-      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
-      metaDescription:
-        "Complete brand transformation resulting in 150% lead increase...",
-      ogImage: "images/blog.webp",
-    },
-  },
-
   //aesthetic
   {
     id: "the-aesthetic-trove",
@@ -284,8 +217,75 @@ export const projects = [
     },
   },
 
-  //icare
+  //law template
+  {
+    id: "clause",
+    title: "Cluase LF ",
+    subtitle: "Law Firm .",
+    category: "Web Development",
+    year: "2025",
+    client: "Clause LF",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design"],
+    featured: true,
 
+    // Images
+    images: {
+      hero: "images/law.jpg",
+      gallery: ["images/law1.avif", "images/law2.png", "images/blog.webp"],
+      before: "images/blog.webp",
+      after: "images/blog.webp",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "Project Genesis",
+        content:
+          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content:
+          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
+        author: "Clause LF",
+        position: "Owner",
+        img: "/images/law2.png",
+      },
+
+      solution: {
+        heading: "Our Solution",
+        content:
+          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
+      },
+    },
+
+    // Technical details
+    tech: ["Tailwind CSS", "Framer Motion"],
+
+    // Links
+    links: {
+      live: "https://clauself.framer.website/",
+      github: null, // Private project
+    },
+
+    // SEO
+    seo: {
+      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
+      metaDescription:
+        "Complete brand transformation resulting in 150% lead increase...",
+      ogImage: "images/blog.webp",
+    },
+  },
+
+  //icare
   {
     id: "icare-centre",
     title: "iCare Centre Social Media Transformation",
@@ -349,6 +349,208 @@ export const projects = [
       metaDescription:
         "A strategic, creative approach to social media management grew iCare Centre's Instagram from 169 to 2998 followers in less than a year. See how we did it.",
       ogImage: "images/icare-og-image.png",
+    },
+  },
+
+  //ypgold
+  {
+    id: "ypgold-spices",
+    title: "YP Gold Spices ",
+    subtitle: "A spices website .",
+    category: "Web Development",
+    year: "2024",
+    client: "Nirupum Garg",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design"],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/spices.avif",
+      gallery: ["images/blog.webp", "images/blog.webp", "images/blog.webp"],
+      before: "images/blog.webp",
+      after: "images/blog.webp",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "Project Genesis",
+        content:
+          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content:
+          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
+        author: "Nirupam Garg",
+        position: "Owner",
+      },
+
+      solution: {
+        heading: "Our Solution",
+        content:
+          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
+      },
+    },
+
+    // Technical details
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    // Links
+    links: {
+      live: "https://www.ypgoldspices.com/",
+      github: null, // Private project
+    },
+
+    // SEO
+    seo: {
+      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
+      metaDescription:
+        "Complete brand transformation resulting in 150% lead increase...",
+      ogImage: "images/blog.webp",
+    },
+  },
+
+  //treato
+  {
+    id: "treatofood",
+    title: "Treato Food ",
+    subtitle: "A sleek website for a cloud kitchen.",
+    category: "Web Development",
+    year: "2025",
+    client: "Vikas Choudhary",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design"],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/food.avif",
+      gallery: ["images/blog.webp", "images/blog.webp", "images/blog.webp"],
+      before: "images/blog.webp",
+      after: "images/blog.webp",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "Project Genesis",
+        content:
+          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content:
+          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
+        author: "John Smith",
+        position: "CEO, Weularity",
+      },
+
+      solution: {
+        heading: "Our Solution",
+        content:
+          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
+      },
+    },
+
+    // Technical details
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    // Links
+    links: {
+      live: "https://www.treatofood.com/",
+      github: null, // Private project
+    },
+
+    // SEO
+    seo: {
+      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
+      metaDescription:
+        "Complete brand transformation resulting in 150% lead increase...",
+      ogImage: "images/blog.webp",
+    },
+  },
+
+  //arora
+  {
+    id: "arora-projects",
+    title: "Arora Projects ",
+    subtitle: "A modern website and room visualizer tool.",
+    category: "Web Development",
+    year: "2025",
+    client: "Aman Arora",
+    duration: "3 months",
+    services: ["Web Development", "UI/UX Design"],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/decor.avif",
+      gallery: ["images/blog.webp", "images/blog.webp", "images/blog.webp"],
+      before: "images/blog.webp",
+      after: "images/blog.webp",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "Project Genesis",
+        content:
+          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
+      },
+
+      review: {
+        heading: "Client Feedback",
+        content:
+          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
+        author: "Aman Arora",
+        position: "Owner - Arora Projects",
+      },
+
+      solution: {
+        heading: "Our Solution",
+        content:
+          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
+      },
+    },
+
+    // Technical details
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    // Links
+    links: {
+      live: "https://fabric-umber.vercel.app/",
+      github: null, // Private project
+      behance: "https://behance.net/project-link",
+    },
+
+    // SEO
+    seo: {
+      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
+      metaDescription:
+        "Complete brand transformation resulting in 150% lead increase...",
+      ogImage: "images/blog.webp",
     },
   },
 
@@ -489,140 +691,6 @@ export const projects = [
       metaDescription:
         "Handled social media for multiple clients under GM Digital — including scheduling, design, client meetings, and growth-focused strategy, And delivered premium digital presence across verticals.",
       ogImage: "images/gm-digital-og-image.png",
-    },
-  },
-
-  //treato
-  {
-    id: "treatofood",
-    title: "Treato Food ",
-    subtitle: "A sleek website for a cloud kitchen.",
-    category: "Web Development",
-    year: "2025",
-    client: "Vikas Choudhary",
-    duration: "1 month",
-    services: ["Web Development", "UI/UX Design"],
-    featured: true,
-
-    // Images
-    images: {
-      hero: "images/food.avif",
-      gallery: ["images/blog.webp", "images/blog.webp", "images/blog.webp"],
-      before: "images/blog.webp",
-      after: "images/blog.webp",
-    },
-
-    // Case Study Content Sections
-    caseStudy: {
-      overview: {
-        heading: "Project Genesis",
-        content:
-          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
-      },
-
-      challenge: {
-        heading: "The Challenge",
-        content:
-          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
-      },
-
-      review: {
-        heading: "Client Feedback",
-        content:
-          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
-        author: "John Smith",
-        position: "CEO, Weularity",
-      },
-
-      solution: {
-        heading: "Our Solution",
-        content:
-          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
-      },
-    },
-
-    // Technical details
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
-
-    // Links
-    links: {
-      live: "https://www.treatofood.com/",
-      github: null, // Private project
-    },
-
-    // SEO
-    seo: {
-      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
-      metaDescription:
-        "Complete brand transformation resulting in 150% lead increase...",
-      ogImage: "images/blog.webp",
-    },
-  },
-
-  //ypgold
-  {
-    id: "ypgold-spices",
-    title: "YP Gold Spices ",
-    subtitle: "A spices website .",
-    category: "Web Development",
-    year: "2024",
-    client: "Nirupum Garg",
-    duration: "1 month",
-    services: ["Web Development", "UI/UX Design"],
-    featured: true,
-
-    // Images
-    images: {
-      hero: "images/spices.avif",
-      gallery: ["images/blog.webp", "images/blog.webp", "images/blog.webp"],
-      before: "images/blog.webp",
-      after: "images/blog.webp",
-    },
-
-    // Case Study Content Sections
-    caseStudy: {
-      overview: {
-        heading: "Project Genesis",
-        content:
-          "This project represents a comprehensive digital transformation, focusing on creating innovative solutions that drive meaningful results and exceptional user experiences. Our approach combines strategic thinking with creative execution to deliver outstanding results that exceed client expectations and industry standards.",
-      },
-
-      challenge: {
-        heading: "The Challenge",
-        content:
-          "The client needed a complete digital transformation that would modernize their brand presence while maintaining their core identity. The challenge was to create a solution that would resonate with both existing customers and attract new audiences in an increasingly competitive market, all while ensuring scalability and performance.",
-      },
-
-      review: {
-        heading: "Client Feedback",
-        content:
-          "Working with this team was an exceptional experience. They understood our vision immediately and delivered beyond our expectations. The attention to detail and creative approach resulted in a transformation that truly represents our brand.",
-        author: "Nirupam Garg",
-        position: "Owner",
-      },
-
-      solution: {
-        heading: "Our Solution",
-        content:
-          "Our solution involved a comprehensive approach that addressed both immediate needs and long-term goals. We developed a strategic framework that guided every design decision, ensuring consistency and effectiveness across all touchpoints. The implementation focused on user experience, performance optimization, and scalable architecture.",
-      },
-    },
-
-    // Technical details
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
-
-    // Links
-    links: {
-      live: "https://www.ypgoldspices.com/",
-      github: null, // Private project
-    },
-
-    // SEO
-    seo: {
-      metaTitle: "Weularity Rebrand Case Study - Modern Brand Identity",
-      metaDescription:
-        "Complete brand transformation resulting in 150% lead increase...",
-      ogImage: "images/blog.webp",
     },
   },
 

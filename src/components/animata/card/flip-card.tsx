@@ -1,5 +1,6 @@
 import { cn } from "@/lib/utils";
 import { LucideIcon } from "lucide-react";
+import Link from "next/link";
 
 interface FlipCardProps extends React.HTMLAttributes<HTMLDivElement> {
   icon: LucideIcon; // Lucide React icon component
@@ -7,6 +8,7 @@ interface FlipCardProps extends React.HTMLAttributes<HTMLDivElement> {
   description: string;
   subtitle?: string; // Optional heading inside back
   rotate?: "x" | "y";
+  slug: string;
 }
 
 export default function FlipCard({
@@ -15,6 +17,7 @@ export default function FlipCard({
   description,
   subtitle,
   rotate = "y",
+  slug,
   className,
   ...props
 }: FlipCardProps) {
@@ -59,15 +62,15 @@ export default function FlipCard({
               {description}
             </p>
 
-            <a
-              href="#"
+            <Link
+              href={`/services/${slug}`}
               className="flex items-center gap-2 text-sm font-medium text-white hover:text-gray-300 transition-colors group/link"
             >
               <span className="text-xl group-hover/link:translate-x-1 transition-transform">
                 →
               </span>
               Learn More
-            </a>
+            </Link>
           </div>
         </div>
 
@@ -92,15 +95,15 @@ export default function FlipCard({
               {description}
             </p>
 
-            <a
-              href="#"
+            <Link
+              href={`/services/${slug}`}
               className="flex items-center gap-2 text-sm font-medium text-white hover:text-gray-300 transition-colors group/link"
             >
-              <span className="text-lg group-hover/link:translate-x-1 transition-transform">
+              <span className="text-xl group-hover/link:translate-x-1 transition-transform">
                 →
               </span>
               Learn More
-            </a>
+            </Link>
           </div>
         </div>
       </div>

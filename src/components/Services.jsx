@@ -257,6 +257,7 @@ export default function Services() {
                   title="WEB & APP DEVELOPMENT"
                   description="We build fast, responsive, and scalable websites and applications tailored to your business goals."
                   subtitle="Custom Development"
+                  slug="web-app-development"
                 />
                 <div className="sr-only">
                   <h3 itemProp="name">Website Development & SaaS Solutions</h3>
@@ -281,6 +282,7 @@ export default function Services() {
                   title="BRANDING & IDENTITY"
                   description="We craft compelling brand visuals and guidelines that define and differentiate your presence."
                   subtitle="Brand Strategy"
+                  slug="branding-identity"
                 />
                 <div className="sr-only">
                   <h3 itemProp="name">Branding & Digital Identity</h3>
@@ -311,6 +313,7 @@ export default function Services() {
                   title="SOCIAL MEDIA & CONTENT"
                   description="We create and manage engaging content that builds community and drives meaningful interactions."
                   subtitle="Content Strategy"
+                  slug="social-media-content"
                 />
                 <div className="sr-only">
                   <h3 itemProp="name">Digital Marketing & Social Media</h3>
@@ -334,6 +337,7 @@ export default function Services() {
                   title="UI/UX DESIGN"
                   description="We design intuitive and visually striking interfaces that enhance user experience across web and mobile."
                   subtitle="Experience Design"
+                  slug="ui-ux-design"
                 />
                 <div className="sr-only">
                   <h3 itemProp="name">UI/UX Design Services</h3>

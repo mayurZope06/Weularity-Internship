@@ -80,7 +80,7 @@ const Footer = () => {
   const socialLinks = [
     {
       icon: FaInstagram,
-      href: "https://instagram.com/weularitydigitalmarketing",
+      href: "https://www.instagram.com/weularityagency/",
       label: "Follow Weularity on Instagram",
       color: "hover:bg-pink-500/20",
     },
@@ -115,12 +115,12 @@ const Footer = () => {
   ];
 
   const servicePages = [
-    { name: "Website Development", href: "/services/web-development" },
-    { name: "SaaS Solutions", href: "/services/saas-solutions" },
+    { name: "Website Development", href: "/services/web-app-development" },
+    { name: "SEO", href: "/services/seo" },
     { name: "Digital Marketing", href: "/services/digital-marketing" },
     { name: "UI/UX Design", href: "/services/ui-ux-design" },
-    { name: "Branding & Identity", href: "/services/branding" },
-    { name: "App Development", href: "/services/app-development" },
+    { name: "Branding & Identity", href: "/services/branding-identity" },
+    { name: "Social Media Management", href: "/services/social-media-content" },
   ];
 
   const companyPages = [
