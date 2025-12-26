@@ -129,7 +129,7 @@ const Footer = () => {
     { name: "Case Studies", href: "/works" },
     { name: "Our Process", href: "/process" },
     { name: "Get Quote", href: "/get-started" },
-    { name: "Support Center", href: "/support" },
+    { name: "Support", href: "/support" },
   ];
 
   return (
@@ -563,7 +563,7 @@ const Footer = () => {
                 </Link>
                 <span className="text-white">•</span>
                 <Link
-                  href="/sitemap"
+                  href="/site-map"
                   className="text-[#A7A4A4] hover:text-white transition-colors"
                 >
                   Sitemap
