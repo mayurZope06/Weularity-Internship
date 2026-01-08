@@ -578,5 +578,6 @@ const Footer = () => {
 };
 
 // Git/GitHub
+//2nd comment
 
 export default Footer;
