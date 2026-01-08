@@ -577,4 +577,6 @@ const Footer = () => {
   );
 };
 
+// Git/GitHub
+
 export default Footer;
