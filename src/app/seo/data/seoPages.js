@@ -2934,5 +2934,221 @@ export const seoPages = [
   `,
   },
 
+  // JEWELLERY WEBSITE
+  {
+    slug: "jewellery-website-design-india",
+    title:
+      "Jewellery Website Design India | Diamond, Gold & Silver Jewellery E-commerce Website Development – Weularity",
+    description:
+      "Professional jewellery website design and e-commerce development in India. Create stunning online jewellery stores with product catalogs, 360° views, try-on features, secure payments & SEO optimization. Perfect for jewellers, diamond merchants & ornament businesses.",
+    keywords: [
+      "jewellery website design India",
+      "jewellery e-commerce website",
+      "diamond jewellery website",
+      "gold jewellery website design",
+      "jewellery website development",
+      "online jewellery store website",
+      "jewellery shop website India",
+      "jewellery website designer",
+      "luxury jewellery website design",
+      "bridal jewellery website",
+      "diamond merchant website",
+      "jewellery catalog website",
+      "jewellery website with 360 view",
+      "custom jewellery website",
+      "silver jewellery website India",
+      "fashion jewellery website design",
+      "wholesale jewellery website",
+      "jewellery manufacturer website",
+      "jewellery export website India",
+      "artificial jewellery website",
+    ],
+    heading:
+      "Jewellery Website Design India – Luxury E-commerce for Diamond, Gold & Silver Jewellery",
+    content: `
+    <p>
+      Looking for <strong>professional jewellery website design in India?</strong> Weularity creates stunning, high-converting e-commerce websites for jewellers, diamond merchants, gold ornament shops, and jewellery manufacturers that showcase your collection beautifully and drive online sales.
+    </p>
+
+    <p>
+      From <em>traditional gold jewellery to contemporary diamond designs, bridal sets to fashion accessories</em>, we build websites that reflect luxury, trust, and craftsmanship. Our jewellery websites feature high-resolution product galleries, 360° views, virtual try-on, secure payment gateways, and SEO optimization for maximum visibility.
+    </p>
+
+    <h2>Complete Jewellery E-Commerce Solutions</h2>
+    <ul>
+      <li><strong>Premium Product Galleries</strong> – Showcase collections with stunning photography, multiple angles & zoom</li>
+      <li><strong>360° Product Views</strong> – Interactive rotation views for detailed examination</li>
+      <li><strong>Virtual Try-On (AR)</strong> – Augmented reality features to try jewellery virtually</li>
+      <li><strong>Custom Design Portal</strong> – Let customers design their own jewellery</li>
+      <li><strong>Online Shopping Cart</strong> – Secure checkout with multiple payment options</li>
+      <li><strong>Certification Display</strong> – Show BIS hallmarks, IGI, GIA diamond certificates</li>
+      <li><strong>Price Calculator</strong> – Real-time gold/diamond price updates</li>
+      <li><strong>Wishlist & Compare</strong> – Save favorites and compare designs</li>
+      <li><strong>Mobile-Optimized</strong> – 72% of jewellery browsing happens on phones</li>
+      <li><strong>SEO for Jewellery</strong> – Rank for "diamond earrings online", "gold necklace designs"</li>
+    </ul>
+
+    <h2>Essential Features for Jewellery Websites</h2>
+
+    <h3>Product Showcase & Catalog</h3>
+    <ul>
+      <li>High-Resolution Product Photography (Multiple Angles)</li>
+      <li>360° Rotation Views for Detailed Examination</li>
+      <li>Zoom Functionality for Intricate Details</li>
+      <li>Video Demonstrations (Product in Motion)</li>
+      <li>Product Collections (Bridal, Casual, Party Wear, Festival)</li>
+      <li>Filter by Metal (Gold, Silver, Platinum, Rose Gold)</li>
+      <li>Filter by Gemstone (Diamond, Ruby, Emerald, Sapphire)</li>
+      <li>Filter by Occasion (Wedding, Anniversary, Birthday, Gift)</li>
+      <li>Filter by Price Range</li>
+      <li>New Arrivals & Trending Designs Section</li>
+    </ul>
+
+    <h3>Virtual Try-On & AR Features</h3>
+    <ul>
+      <li>Augmented Reality Try-On for Earrings, Necklaces, Rings</li>
+      <li>Upload Photo to See How Jewellery Looks on You</li>
+      <li>Size Guide & Ring Size Calculator</li>
+      <li>Virtual Mirror Experience</li>
+      <li>Share Try-On Photos on Social Media</li>
+    </ul>
+
+    <h3>Custom Jewellery Design Portal</h3>
+    <ul>
+      <li>Design Your Own Ring/Necklace/Bracelet</li>
+      <li>Choose Metal Type & Purity</li>
+      <li>Select Gemstones & Diamond Quality</li>
+      <li>Customize Engraving & Personalization</li>
+      <li>Real-Time Price Calculation</li>
+      <li>3D Preview of Custom Design</li>
+      <li>Save & Share Custom Designs</li>
+      <li>Request Quote for Custom Orders</li>
+    </ul>
+
+    <h3>E-Commerce & Shopping Features</h3>
+    <ul>
+      <li>Add to Cart & Wishlist</li>
+      <li>Guest Checkout & User Accounts</li>
+      <li>Multiple Payment Gateways (Cards, UPI, Net Banking, EMI)</li>
+      <li>EMI Options & Buy Now Pay Later</li>
+      <li>Gold/Silver Exchange Calculator</li>
+      <li>Live Gold/Diamond Price Updates</li>
+      <li>Order Tracking & Delivery Status</li>
+      <li>Easy Returns & Exchange Policy</li>
+      <li>Gift Wrapping & Message Cards</li>
+      <li>Certified Shipping & Insurance</li>
+    </ul>
+
+    <h3>Trust & Certification</h3>
+    <ul>
+      <li>BIS Hallmark Certification Display</li>
+      <li>Diamond Certificates (GIA, IGI, HRD)</li>
+      <li>Gemstone Authenticity Certificates</li>
+      <li>Detailed Product Specifications</li>
+      <li>Metal Purity Information (22K, 18K, 14K)</li>
+      <li>Making Charges Transparency</li>
+      <li>Quality Assurance Guarantees</li>
+      <li>Customer Reviews & Ratings</li>
+      <li>Testimonials with Photos</li>
+    </ul>
+
+    <h2>SEO for Jewellery Websites – Rank #1 for High-Value Keywords</h2>
+    <p>Jewellery is a highly competitive online market. Our SEO strategies help you outrank competitors:</p>
+
+    <ul>
+      <li><strong>Product SEO</strong> – Optimize for "diamond earrings online", "gold necklace designs for women"</li>
+      <li><strong>Local SEO</strong> – Rank for "jewellery shop near me", "best jewellers in [city]"</li>
+      <li><strong>Long-Tail Keywords</strong> – "22k gold chain with pendant designs under 50000"</li>
+      <li><strong>Image SEO</strong> – Optimize product images for Google Image Search</li>
+      <li><strong>Content Marketing</strong> – Blogs on "How to choose engagement ring", "Gold vs Platinum"</li>
+      <li><strong>Schema Markup</strong> – Rich snippets showing price, ratings, availability</li>
+      <li><strong>Pinterest Optimization</strong> – Jewellery designs perform excellently on Pinterest</li>
+    </ul>
+
+    <h2>Types of Jewellery Businesses We Serve</h2>
+    <ul>
+      <li><strong>Gold Jewellery Shops</strong> – Traditional & contemporary gold ornaments</li>
+      <li><strong>Diamond Jewellers</strong> – Certified diamond jewellery & engagement rings</li>
+      <li><strong>Silver Jewellery Stores</strong> – Oxidized, contemporary, ethnic silver designs</li>
+      <li><strong>Platinum Jewellers</strong> – Premium platinum collections</li>
+      <li><strong>Bridal Jewellery</strong> – Wedding sets, mangalsutras, bridal collections</li>
+      <li><strong>Fashion Jewellery</strong> – Artificial, costume, fashion accessories</li>
+      <li><strong>Gemstone Jewellery</strong> – Ruby, emerald, sapphire collections</li>
+      <li><strong>Temple Jewellery</strong> – Traditional South Indian temple jewellery</li>
+      <li><strong>Kundan & Polki</strong> – Traditional Rajasthani jewellery</li>
+      <li><strong>Wholesale Jewellery</strong> – B2B portals for retailers</li>
+      <li><strong>Jewellery Manufacturers</strong> – Factory direct sales</li>
+      <li><strong>Custom Jewellery Designers</strong> – Bespoke & personalized jewellery</li>
+    </ul>
+
+    <h2>Mobile App Development for Jewellery Stores</h2>
+    <p>Give your customers a luxurious shopping experience on mobile:</p>
+    <ul>
+      <li>Native Android & iOS Apps</li>
+      <li>Push Notifications for New Collections & Offers</li>
+      <li>Virtual Try-On Features in App</li>
+      <li>Save Favorites & Sync Across Devices</li>
+      <li>In-App Chat with Jewellery Consultant</li>
+      <li>Easy Checkout with Saved Payment Methods</li>
+      <li>Augmented Reality Product Preview</li>
+    </ul>
+
+    <h2>Pricing & Packages</h2>
+
+    <h3>📦 Starter Package – ₹35,000</h3>
+    <ul>
+      <li>E-commerce Website (Up to 100 Products)</li>
+      <li>Product Gallery with Zoom</li>
+      <li>Shopping Cart & Checkout</li>
+      <li>Payment Gateway Integration</li>
+      <li>Mobile Responsive Design</li>
+      <li>Basic SEO</li>
+      <li>WhatsApp Integration</li>
+      <li>1 Year Hosting & Support</li>
+    </ul>
+
+    <h3>📦 Professional Package – ₹75,000</h3>
+    <ul>
+      <li>Unlimited Products</li>
+      <li>360° Product Views</li>
+      <li>Advanced Filtering & Search</li>
+      <li>Wishlist & Compare Features</li>
+      <li>Customer Accounts & Order History</li>
+      <li>Live Gold/Silver Price Updates</li>
+      <li>Multiple Payment Options (EMI, BNPL)</li>
+      <li>Advanced SEO & Google Shopping</li>
+      <li>Social Media Integration</li>
+      <li>Priority Support</li>
+    </ul>
+
+    <h3>📦 Luxury Package – ₹1,50,000</h3>
+    <ul>
+      <li>Premium Custom Design</li>
+      <li>Virtual Try-On (AR Technology)</li>
+      <li>Custom Jewellery Design Portal</li>
+      <li>Mobile App (Android + iOS)</li>
+      <li>AI-Powered Product Recommendations</li>
+      <li>Multi-Location Inventory Management</li>
+      <li>Advanced Analytics Dashboard</li>
+      <li>International Shipping Integration</li>
+      <li>Comprehensive SEO & Marketing</li>
+      <li>24/7 Premium Support</li>
+    </ul>
+
+    <h2>Success Stories</h2>
+    <ul>
+      <li>✅ <strong>Mumbai jeweller</strong> increased online sales by 240% with new e-commerce website</li>
+      <li>✅ <strong>Diamond merchant</strong> now ranks #1 for "diamond earrings online India"</li>
+      <li>✅ <strong>Traditional jewellery brand</strong> expanded to 12 states through website</li>
+      <li>✅ <strong>Bridal collection</strong> gets 500+ monthly inquiries through SEO</li>
+    </ul>
+
+    <h2>Get Your Jewellery Website Today</h2>
+    <p><strong>🎁 Special Offer:</strong> Book in January 2026 and get FREE professional product photography for 50 jewellery items (worth ₹25,000)!</p>
+
+    <a href="/contact" class="cta-button">Start Your Jewellery E-Commerce</a>
+  `,
+  },
+
   // ---- Add unlimited more here ----
 ];

@@ -106,4 +106,109 @@ export const servicesData = [
       },
     ],
   },
+
+  {
+    slug: "digital-marketing",
+    title: "DIGITAL MARKETING",
+    heroImage:
+      "https://images.unsplash.com/photo-1557838923-2985c318be48?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    info: ["India", "Growth", "Weularity", "Marketing"],
+    steps: [
+      {
+        id: "01",
+        title: "MARKETING STRATEGY",
+        description: "Define goals, audience, and channels.",
+      },
+      {
+        id: "02",
+        title: "PAID ADS",
+        description: "Google, Meta, and performance campaigns.",
+      },
+      {
+        id: "03",
+        title: "CONTENT MARKETING",
+        description: "Blogs, creatives, and brand messaging.",
+      },
+      {
+        id: "04",
+        title: "CONVERSION OPTIMIZATION",
+        description: "Improve leads and ROI.",
+      },
+      {
+        id: "05",
+        title: "ANALYTICS & REPORTING",
+        description: "Track performance and optimize results.",
+      },
+    ],
+  },
+
+  {
+    slug: "ui-ux-design",
+    title: "UI / UX DESIGN",
+    heroImage:
+      "https://images.unsplash.com/photo-1602576666092-bf6447a729fc?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    info: ["India", "Design", "Weularity", "UX/UI"],
+    steps: [
+      {
+        id: "01",
+        title: "USER RESEARCH",
+        description: "Understand user behavior and pain points.",
+      },
+      {
+        id: "02",
+        title: "WIREFRAMING",
+        description: "Create low-fidelity user flows and layouts.",
+      },
+      {
+        id: "03",
+        title: "UI DESIGN",
+        description: "Design visually appealing interfaces.",
+      },
+      {
+        id: "04",
+        title: "PROTOTYPING",
+        description: "Interactive prototypes for testing.",
+      },
+      {
+        id: "05",
+        title: "USABILITY TESTING",
+        description: "Improve experience based on feedback.",
+      },
+    ],
+  },
+
+  {
+    slug: "branding-identity",
+    title: "BRANDING & IDENTITY",
+    heroImage:
+      "https://images.unsplash.com/photo-1633533451638-32f1e337d254?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    info: ["India", "Branding", "Weularity", "Identity"],
+    steps: [
+      {
+        id: "01",
+        title: "BRAND DISCOVERY",
+        description: "We understand your vision, values, and target audience.",
+      },
+      {
+        id: "02",
+        title: "MARKET RESEARCH",
+        description: "Analyze competitors and industry trends.",
+      },
+      {
+        id: "03",
+        title: "LOGO & VISUAL DESIGN",
+        description: "Create logos, colors, and typography.",
+      },
+      {
+        id: "04",
+        title: "BRAND GUIDELINES",
+        description: "Define consistent brand usage rules.",
+      },
+      {
+        id: "05",
+        title: "BRAND APPLICATION",
+        description: "Apply branding across digital platforms.",
+      },
+    ],
+  },
 ];
