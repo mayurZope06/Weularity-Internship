@@ -372,162 +372,187 @@ export const seoPages = [
 
   // dental clinic
   {
-    slug: "dental-clinic-website-in-jammu",
+    slug: "dental-clinic-website-india",
     title:
-      "Dental Clinic Website Development in Jammu | Dentist Website Design with Online Booking – Weularity",
+      "Dental Clinic Website Development in India | Modern Dentist Websites with Online Appointments – Weularity",
     description:
-      "Professional dental clinic website development in Jammu. Get modern dentist websites with online appointment booking, patient portal, treatment info & digital marketing. Perfect for dental clinics, orthodontists & cosmetic dentistry centers.",
+      "Professional dental clinic website development in India. Get modern, patient-friendly dentist websites with online appointment booking, treatment pages, patient trust features, SEO optimization, and mobile-first design. Ideal for dental clinics, orthodontists, cosmetic dentists, and multi-specialty dental centers.",
     keywords: [
-      "dental clinic website jammu",
-      "dentist website design jammu",
-      "dental website development jammu",
-      "clinic website jammu",
+      "dental clinic website development india",
+      "dentist website development",
+      "dental clinic website",
+      "dentist website design",
+      "dental website india",
+      "orthodontist website",
+      "cosmetic dentist website",
+      "best dental clinic website",
+      "dental website with appointment booking",
+      "dentist online appointment website",
+      "dental clinic seo website",
       "dental practice website",
-      "best dental website design jammu",
-      "orthodontist website jammu",
-      "cosmetic dentistry website",
-      "dental clinic website with booking system",
-      "patient portal website dental",
-      "online appointment booking dental",
-      "dental website company jammu",
-      "affordable dentist website jammu",
-      "seo for dental clinic jammu",
-      "dental marketing website",
+      "dental hospital website",
+      "dental clinic online presence",
+      "dentist digital presence",
+      "dental clinic marketing website",
+      "patient appointment website dental",
+      "dental clinic patient portal",
     ],
     heading:
-      "Dental Clinic Website Development in Jammu – Attract More Patients Online",
+      "Dental Clinic Website Development – Build Trust, Get More Appointments & Grow Your Practice",
     content: `
     <p>
-      Looking for a <strong>professional dental clinic website in Jammu?</strong> Weularity creates stunning, patient-friendly websites for dentists, orthodontists, and dental clinics that attract new patients, build trust, and grow your practice.
+      In today’s digital-first world, a dental clinic without a professional website
+      is losing patients every single day. A <strong>modern dental clinic website</strong>
+      is no longer optional—it is the foundation of trust, visibility, and patient
+      acquisition.
     </p>
 
-    <h2>Complete Dental Website Solutions</h2>
-    <p>We build everything your dental practice needs online:</p>
+    <p>
+      At <strong>Weularity</strong>, we build high-performance dental websites that help
+      clinics attract new patients, build credibility, and simplify appointment
+      management. Whether you run a <em>single-chair dental clinic</em>, a
+      <em>multi-specialty dental hospital</em>, or a <em>cosmetic dentistry practice</em>,
+      your website should work as your strongest marketing and patient-engagement️ Experience tool.
+    </p>
+
+    <h2>Why Every Dental Clinic Needs a Professional Website</h2>
     <ul>
-      <li><strong>Online Appointment Booking</strong> – 24/7 patient scheduling with calendar sync</li>
-      <li><strong>Patient Portal</strong> – Secure access to treatment history, prescriptions & reports</li>
-      <li><strong>Treatment Information Pages</strong> – Detailed explanations of procedures (root canal, implants, braces)</li>
-      <li><strong>Before/After Gallery</strong> – Showcase successful cosmetic dentistry results</li>
-      <li><strong>Doctor Profiles</strong> – Qualifications, experience & specializations</li>
-      <li><strong>Blog Section</strong> – Dental health tips for SEO and patient education</li>
-      <li><strong>Insurance Information</strong> – Accepted insurance plans & payment options</li>
-      <li><strong>Emergency Contact</strong> – WhatsApp & call buttons for urgent care</li>
-      <li><strong>Google Reviews Integration</strong> – Display 5-star patient testimonials</li>
-      <li><strong>Mobile-Responsive Design</strong> – 73% of patients book appointments on mobile</li>
+      <li>🦷 Patients search online before choosing a dentist</li>
+      <li>📱 Most dental appointment searches happen on mobile devices</li>
+      <li>⭐ Google reviews & website credibility influence patient trust</li>
+      <li>⏰ A website works 24/7 to educate and convert visitors into patients</li>
+      <li>📍 Local search visibility brings nearby patients directly to your clinic</li>
     </ul>
 
-    <h2>Why Dental Practices Choose Weularity</h2>
+    <h2>Complete Dental Clinic Website Solutions</h2>
+    <p>
+      We build comprehensive dental websites designed to convert visitors into
+      long-term patients:
+    </p>
+
     <ul>
-      <li><strong>Patient-Centric Design</strong> – Easy navigation, calming colors, trust-building layouts</li>
-      <li><strong>SEO-Optimized</strong> – Rank for "best dentist in Jammu", "dental implants near me"</li>
-      <li><strong>HIPAA-Compliant</strong> – Secure patient data handling & privacy protection</li>
-      <li><strong>Online Booking System</strong> – Reduce phone calls, fill appointment slots automatically</li>
-      <li><strong>Payment Gateway</strong> – Accept online payments for consultations & treatments</li>
-      <li><strong>Fast Loading Speed</strong> – Patients won't wait for slow websites</li>
-      <li><strong>Google Business Setup</strong> – Appear on Google Maps with photos & directions</li>
-      <li><strong>Social Media Integration</strong> – Connect Instagram, Facebook for wider reach</li>
+      <li><strong>Online Appointment Booking</strong> – Patients can book consultations anytime</li>
+      <li><strong>Doctor & Dentist Profiles</strong> – Qualifications, experience, and specializations</li>
+      <li><strong>Treatment Pages</strong> – Root canal, implants, braces, cosmetic dentistry, whitening</li>
+      <li><strong>Patient Testimonials</strong> – Real reviews that build confidence</li>
+      <li><strong>Before & After Gallery</strong> – Showcase successful treatments</li>
+      <li><strong>Emergency Contact Buttons</strong> – Call & WhatsApp access for urgent cases</li>
+      <li><strong>Clinic Location & Map</strong> – Easy navigation to your clinic</li>
+      <li><strong>Mobile-Responsive Design</strong> – Perfect on phones, tablets & desktops</li>
+      <li><strong>Fast Page Speed</strong> – Patients don’t wait for slow websites</li>
     </ul>
 
-    <h2>Essential Features for Dental Websites</h2>
-    <h3>For Patients:</h3>
+    <h2>Dental Website Features Patients Expect in 2025</h2>
+
+    <h3>Patient-Centric Experience</h3>
     <ul>
-      <li>Online Appointment Booking with SMS/Email Confirmations</li>
-      <li>Virtual Consultation (Video Call Integration)</li>
-      <li>Treatment Cost Calculator</li>
-      <li>Patient Testimonials & Reviews</li>
-      <li>Dental Insurance Accepted</li>
-      <li>Emergency Services Information</li>
-      <li>Clinic Location with Google Maps</li>
-      <li>FAQ Section (Common Dental Questions)</li>
-      <li>Dental Health Blog & Tips</li>
-      <li>Live Chat Support</li>
+      <li>Easy navigation with clear treatment categories</li>
+      <li>Click-to-call and click-to-WhatsApp buttons</li>
+      <li>Clear clinic timings and availability</li>
+      <li>Simple appointment booking forms</li>
+      <li>FAQs answering common dental concerns</li>
+      <li>Multi-language support if needed</li>
     </ul>
 
-    <h3>For Clinic Management:</h3>
+    <h3>Clinic Management Benefits</h3>
     <ul>
-      <li>Appointment Management Dashboard</li>
-      <li>Patient Database & History</li>
-      <li>Treatment Plans & Notes</li>
-      <li>Billing & Invoice Generation</li>
-      <li>SMS/Email Reminders for Appointments</li>
-      <li>Analytics Dashboard (Website Traffic, Bookings)</li>
-      <li>Staff Management System</li>
+      <li>Automated appointment requests</li>
+      <li>Reduced phone call overload</li>
+      <li>Patient inquiry tracking</li>
+      <li>Easy content updates for treatments and notices</li>
+      <li>Better patient communication</li>
     </ul>
 
-    <h2>SEO for Dental Clinics – Get Found by Patients</h2>
-    <p>82% of patients search online before choosing a dentist. We ensure you rank first:</p>
+    <h2>SEO for Dental Clinics – Get Found by Nearby Patients</h2>
+    <p>
+      Most patients search phrases like:
+    </p>
+
     <ul>
-      <li><strong>Local SEO</strong> – Rank for "dentist near me", "best dental clinic Jammu"</li>
-      <li><strong>Google Business Profile</strong> – Show up on Maps with photos, reviews, hours</li>
-      <li><strong>Content Marketing</strong> – Blogs answering "How much does root canal cost?"</li>
-      <li><strong>Schema Markup</strong> – Rich snippets showing ratings & pricing in Google</li>
-      <li><strong>Mobile Optimization</strong> – Google prioritizes mobile-friendly sites</li>
+      <li>“dentist near me”</li>
+      <li>“best dental clinic near me”</li>
+      <li>“root canal specialist”</li>
+      <li>“braces treatment dentist”</li>
+      <li>“emergency dentist”</li>
+    </ul>
+
+    <p>
+      We optimize your dental website so it ranks for <strong>high-intent local searches</strong>
+      that actually bring patients, not just traffic.
+    </p>
+
+    <h3>Dental SEO Includes</h3>
+    <ul>
+      <li>Search-engine friendly website structure</li>
+      <li>Optimized treatment pages</li>
+      <li>Local SEO setup</li>
+      <li>Google Maps visibility optimization</li>
+      <li>Fast-loading, mobile-first design</li>
+      <li>Schema markup for clinics & reviews</li>
     </ul>
 
     <h2>Types of Dental Practices We Serve</h2>
     <ul>
-      <li>General Dentistry Clinics</li>
-      <li>Cosmetic Dentistry Centers</li>
-      <li>Orthodontic Practices (Braces & Invisalign)</li>
+      <li>General Dental Clinics</li>
+      <li>Cosmetic Dentistry Clinics</li>
+      <li>Orthodontic Clinics (Braces & Aligners)</li>
       <li>Pediatric Dentistry</li>
-      <li>Oral Surgery Clinics</li>
-      <li>Periodontics Specialists</li>
-      <li>Endodontics (Root Canal Specialists)</li>
-      <li>Multi-Specialty Dental Clinics</li>
+      <li>Implantology & Oral Surgery Clinics</li>
+      <li>Multi-Specialty Dental Hospitals</li>
+      <li>Dental Chains & Group Practices</li>
     </ul>
 
-    <h2>Pricing Packages</h2>
-    <h3>📦 Basic Package – ₹18,000</h3>
+    <h2>Trust-Building Elements That Increase Conversions</h2>
     <ul>
-      <li>5-Page Website (Home, Services, About, Contact, Gallery)</li>
-      <li>Mobile Responsive Design</li>
-      <li>Contact Forms</li>
-      <li>Google Maps Integration</li>
-      <li>1 Year Free Hosting</li>
+      <li>Doctor credentials & certifications</li>
+      <li>Clinic infrastructure photos</li>
+      <li>Patient testimonials with real names</li>
+      <li>Google review integration</li>
+      <li>Clear hygiene & safety standards</li>
+      <li>Professional design & branding</li>
     </ul>
 
-    <h3>📦 Professional Package – ₹35,000</h3>
+    <h2>Technology & Performance Standards</h2>
     <ul>
-      <li>10-Page Website</li>
-      <li>Online Appointment Booking</li>
-      <li>Patient Portal (Login System)</li>
-      <li>Before/After Gallery</li>
-      <li>Blog Section for SEO</li>
-      <li>WhatsApp Integration</li>
-      <li>Google Business Setup</li>
-      <li>Basic SEO</li>
+      <li>Fast-loading pages (under 3 seconds)</li>
+      <li>Secure HTTPS encryption</li>
+      <li>SEO-friendly code structure</li>
+      <li>Accessible design for all users</li>
+      <li>Future-ready scalable architecture</li>
     </ul>
 
-    <h3>📦 Premium Package – ₹65,000</h3>
+    <h2>Why Dental Clinics Trust Weularity</h2>
     <ul>
-      <li>Unlimited Pages</li>
-      <li>Advanced Booking System with Calendar</li>
-      <li>Patient Management Dashboard</li>
-      <li>Online Payment Gateway</li>
-      <li>SMS/Email Automation</li>
-      <li>Virtual Consultation Integration</li>
-      <li>Advanced SEO & Google Ads Setup</li>
-      <li>Priority Support</li>
+      <li>Healthcare-focused UX strategy</li>
+      <li>Conversion-driven design approach</li>
+      <li>SEO-first development</li>
+      <li>Clean, modern UI aesthetics</li>
+      <li>Long-term growth mindset</li>
     </ul>
 
-    <h2>Frequently Asked Questions</h2>
-    <h3>How much does a dental website cost in Jammu?</h3>
-    <p>Basic dental websites start from ₹18,000. Professional websites with booking systems cost ₹35,000-65,000 depending on features.</p>
+    <h2>Get Started with Your Dental Website</h2>
+    <p>
+      Whether you are launching a new dental clinic or upgrading an existing one,
+      a professional website will help you attract more patients, build authority,
+      and grow consistently.
+    </p>
 
-    <h3>Will patients be able to book appointments online?</h3>
-    <p>Yes! We integrate smart booking systems with calendar sync, automated confirmations, and reminder notifications.</p>
+    <p>
+      <strong>Book a free consultation</strong> to understand how a modern dental
+      website can transform your practice.
+    </p>
 
-    <h3>Can you help my clinic rank on Google?</h3>
-    <p>Absolutely. We provide local SEO services to help you rank for searches like "dentist near me" and "best dental clinic in Jammu".</p>
+    <a href="/contact" class="cta-button">Get Free Consultation</a>
 
-    <h3>Is patient data secure on the website?</h3>
-    <p>Yes, we use SSL certificates, encrypted databases, and follow HIPAA compliance guidelines to protect patient information.</p>
+    <hr />
 
-    <h2>Get Your Dental Website Today</h2>
-    <p><strong>Special Offer:</strong> Book in January 2026 and get 10% off + Free Google Business setup worth ₹5,000!</p>
-    
-    <a href="/contact">Get Free Consultation</a>
-  `,
+    <p>
+      <em>
+        Weularity – Helping dental clinics build trust, visibility, and long-term
+        patient relationships through powerful digital experiences.
+      </em>
+    </p>
+    `,
   },
 
   // MANUFACTURING COMPANY WEBSITE
@@ -1026,7 +1051,7 @@ export const seoPages = [
   `,
   },
 
-  // INSURANCE AGENT WEBSITE - MASSIVE CONTENT
+  // INSURANCE AGENT WEBSITE
   {
     slug: "insurance-agent-website-india",
     title:

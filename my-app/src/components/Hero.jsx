@@ -247,7 +247,7 @@ export default function HeroSection() {
                     ease: [0.25, 0.46, 0.45, 0.94],
                   }}
                 >
-                  <span className="sr-only">Weularity - </span>FULL-SERVICE
+                  <span className="sr-only">Weularity - </span>BUILD
                 </motion.div>
 
                 <div className="flex items-center text-4xl sm:text-5xl md:text-6xl lg:text-8xl xl:text-9xl overflow-hidden">
@@ -272,7 +272,7 @@ export default function HeroSection() {
                       ease: [0.25, 0.46, 0.45, 0.94],
                     }}
                   >
-                    DIGITAL
+                    MANAGE
                   </motion.div>
                 </div>
 
@@ -286,7 +286,7 @@ export default function HeroSection() {
                     ease: [0.25, 0.46, 0.45, 0.94],
                   }}
                 >
-                  AGENCY
+                  WEBSITES
                 </motion.div>
               </h1>
 
@@ -317,13 +317,12 @@ export default function HeroSection() {
                 className="text-white text-lg lg:text-xl font-light leading-relaxed text-left lg:text-left mb-8 lg:mb-12"
                 itemProp="description"
               >
-                At <strong itemProp="name">Weularity</strong>, we transform
-                ideas into <strong>impactful digital experiences</strong>{" "}
-                through <strong>custom website development</strong>,{" "}
-                <strong>SaaS solutions</strong>, and{" "}
-                <strong>strategic digital marketing</strong>.
+                At <strong itemProp="name">Weularity</strong>, we design,
+                develop, and manage
+                <strong> digital solutions</strong> that help 
+                <strong> businesses grow</strong>.
               </p>
-              
+
               <div className="flex flex-row gap-4">
                 <Link href="https://www.weularity.com/get-started">
                   <button className="flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300">
@@ -331,9 +330,9 @@ export default function HeroSection() {
                   </button>
                 </Link>
 
-                <Link href="https://www.weularity.com/contact">
+                <Link href="https://www.weularity.com/support">
                   <button className="flex items-center gap-2 border border-white text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-white hover:text-black transition-all duration-300">
-                    Contact Us
+                    Get Support
                   </button>
                 </Link>
               </div>
