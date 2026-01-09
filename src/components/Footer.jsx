@@ -580,3 +580,4 @@ const Footer = () => {
 export default Footer;
 
 //hi there...why so error?
+//dont know yet
