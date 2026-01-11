@@ -577,6 +577,9 @@ const Footer = () => {
   );
 };
 
+// Git/GitHub
+//2nd comment
+
 export default Footer;
 
 //hi there...why so error?
