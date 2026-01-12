@@ -189,7 +189,7 @@ export default function Reviews() {
         >
           <QuoteIcon />
         </motion.div>
-        <div className="w-full max-w-4xl h-[280px] md:h-[320px] flex items-center justify-center">
+        <div className="w-full max-w-4xl h-[535px] md:h-[320px] flex items-center justify-center">
           {/* Quote Carousel */}
           <AnimatePresence mode="wait">
             <motion.div

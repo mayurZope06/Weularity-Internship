@@ -5,9 +5,17 @@ import { motion } from "framer-motion";
 import AnimatedNumber from "@/components/AnimatedNumber";
 import Image from "next/image";
 
+import { projects } from "@/app/works/data/projectData";
+
 export default function Successful() {
   const ref = useRef(null);
   const [isInView, setIsInView] = useState(false);
+
+  const [totalProjects, setTotalProjects] = useState(0);
+
+  useEffect(() => {
+    setTotalProjects(projects.filter((project) => project.featured).length);
+  }, []);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -102,12 +110,12 @@ export default function Successful() {
             >
               <div
                 role="img"
-                aria-label="25 successful projects completed"
+                aria-label={`${totalProjects} successful projects completed`}
                 itemProp="value"
                 content="25"
               >
                 <AnimatedNumber
-                  value={25}
+                  value={totalProjects}
                   className="text-3xl sm:text-8xl font-bold"
                 />
               </div>

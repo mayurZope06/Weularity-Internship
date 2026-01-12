@@ -620,6 +620,8 @@ export const projects = [
     },
   },
 
+  // add here 
+  
   //gmdigital
   {
     id: "gm-digital-freelance-social-media-lead",
@@ -838,6 +840,7 @@ export const projects = [
   },
 
   // More projects...
+  
 ];
 
 // Helper functions

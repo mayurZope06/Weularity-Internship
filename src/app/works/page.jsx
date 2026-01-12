@@ -10,6 +10,12 @@ export default function WorkPage() {
   const [filteredProjects, setFilteredProjects] = useState([]);
   const [windowWidth, setWindowWidth] = useState(0);
 
+  const [totalProjects, setTotalProjects] = useState(0);
+
+  useEffect(() => {
+    setTotalProjects(projects.filter((project) => project.featured).length);
+  }, []);
+
   useEffect(() => {
     setWindowWidth(window.innerWidth);
 
@@ -168,7 +174,7 @@ export default function WorkPage() {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
               <div>
                 <div className="text-3xl md:text-4xl font-light mb-2 bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
-                  50+
+                  {totalProjects}
                 </div>
                 <div className="text-sm text-gray-400 uppercase tracking-wider">
                   Projects
