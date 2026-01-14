@@ -340,7 +340,7 @@ export default function HeroSection() {
                 </a>
 
                 <Link href="https://www.weularity.com/support">
-                  <button className="flex items-center gap-2 border border-white text-white px-6 py-3 rounded-full text-sm hover:bg-white hover:text-black transition-all duration-300">
+                  <button className="flex items-center gap-2 border border-white text-white px-6 py-3 rounded-full text-sm hover:bg-white/20 transition-all duration-300">
                     Get Support
                   </button>
                 </Link>
@@ -364,7 +364,7 @@ export default function HeroSection() {
               transition={{
                 duration: 0.8,
                 delay: 2.6,
-                ease: [0.25, 0.46, 0.45, 0.94], 
+                ease: [0.25, 0.46, 0.45, 0.94],
               }}
             ></motion.div>
           </section>

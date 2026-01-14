@@ -620,8 +620,331 @@ export const projects = [
     },
   },
 
-  // add here 
-  
+  // add here
+
+  //taletrove
+  {
+    id: "tale-trove-blog-template",
+    title: "Tale Trove",
+    subtitle: "A modern, minimal blog template for storytellers and writers.",
+    category: "Web Development",
+    year: "2026",
+    client: "Template Project",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Content Layout"],
+    featured: true,
+
+    images: {
+      hero: "images/TaleTroveHero.jpg",
+      gallery: [
+        "images/TaleTrove1.jpg",
+        "images/TaleTrove2.jpg",
+        "images/TaleTrove3.jpg",
+      ],
+      before: "images/TaleTroveB.jpg",
+      after: "images/TaleTroveA.jpg",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Tale Trove was envisioned as a sanctuary for long-form content — a space where words take center stage and design quietly supports storytelling. The goal was to create a blog template that feels calm, immersive, and timeless, allowing writers, journalists, and creators to publish meaningful content without distractions. Rather than chasing trends, Tale Trove focuses on clarity, typography, and reading comfort, making it ideal for essays, personal blogs, and editorial-style publications.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The primary challenge was designing a layout that supports extended reading sessions while remaining visually engaging. Long-form content can easily feel monotonous if typography, spacing, and hierarchy are not handled thoughtfully. Additionally, the template needed to scale — supporting categories, featured stories, author profiles, and future content formats — all without bloating the interface or compromising performance.",
+      },
+
+      review: {
+        heading: "Design Philosophy",
+        content:
+          "Tale Trove is built on the belief that good design should disappear behind great content. Every decision was made to enhance readability, flow, and focus.",
+        author: "Weularity Design Team",
+        position: "Editorial & UX Design",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "We designed Tale Trove using a modular content system with strong typographic foundations. Generous white space, consistent rhythm, and responsive layouts ensure a seamless reading experience across devices. Subtle motion is used sparingly to guide attention without disrupting focus. Performance optimization and SEO-friendly structure were built into the core, making Tale Trove both elegant and technically robust.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    links: {
+      live: "https://blog-template-one.vercel.app/",
+    },
+
+    seo: {
+      metaTitle: "Tale Trove Blog Template - Minimal Storytelling Website",
+      metaDescription:
+        "A clean and modern blog template designed for writers and creators who value storytelling, performance, and elegant design.",
+      ogImage: "images/taletrove-og.webp",
+    },
+  },
+
+  //gym
+  {
+    id: "gym-fitness-template",
+    title: "GYM Template",
+    subtitle: "A bold and energetic fitness website template.",
+    category: "Web Development",
+    year: "2026",
+    client: "Template Project",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design"],
+    featured: true,
+
+    images: {
+      hero: "images/gym-after.webp",
+      gallery: ["images/gym-1.webp", "images/gym-2.webp", "images/gym-3.webp"],
+      before: "images/gym-before.webp",
+      after: "images/gym-hero.avif",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Brand Energy Meets Digital Impact",
+        content:
+          "The GYM template was created for fitness brands that thrive on intensity, discipline, and motivation. The vision was to translate physical energy into a digital experience — one that immediately communicates strength, confidence, and professionalism. This template is designed for gyms, personal trainers, and wellness brands looking to convert visitors into members through impactful visuals and clear calls to action.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "Fitness websites often struggle to balance visual intensity with usability. Overuse of heavy imagery and animations can slow down performance and overwhelm users. The challenge was to create a high-energy interface that remains fast, readable, and conversion-focused — guiding users toward programs, memberships, and contact actions without friction.",
+      },
+
+      review: {
+        heading: "Template Insight",
+        content:
+          "This template reflects movement, power, and focus while maintaining a clean structure that keeps users engaged and motivated.",
+        author: "Weularity UI Team",
+        position: "Motion & Interface Design",
+      },
+
+      solution: {
+        heading: "Execution Strategy",
+        content:
+          "We used bold typography, strong visual hierarchy, and controlled motion to create an immersive fitness experience. Key sections such as programs, trainers, testimonials, and pricing are strategically positioned for maximum impact. The design is fully responsive and optimized for performance, ensuring fast load times even with visually rich content.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion"],
+
+    links: {
+      live: "https://gym-template-vert.vercel.app/",
+    },
+
+    seo: {
+      metaTitle: "GYM Fitness Website Template - High Impact Design",
+      metaDescription:
+        "A high-energy fitness website template designed for gyms, trainers, and wellness brands.",
+      ogImage: "images/gym-og.webp",
+    },
+  },
+
+  //digeai
+  {
+    id: "digeai-template",
+    title: "DIGEAI",
+    subtitle: "A futuristic AI landing page template.",
+    category: "Web Development",
+    year: "2026",
+    client: "Template Project",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Product Positioning"],
+    featured: true,
+
+    images: {
+      hero: "images/digeai-hero3.avif",
+      gallery: [
+        "images/digeai-1.webp",
+        "images/digeai-2.webp",
+        "images/digeai-3.webp",
+      ],
+      before: "images/digeai-before.webp",
+      after: "images/digeai-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Positioning AI With Clarity",
+        content:
+          "DIGEAI was conceptualized as a modern landing page template for AI-driven products and startups. The vision was to demystify artificial intelligence through clean design, clear messaging, and structured storytelling. Rather than overwhelming users with technical jargon, DIGEAI focuses on communicating value, trust, and real-world impact.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "AI products often struggle with perception — either appearing too complex or too abstract. The challenge was to strike the right balance between futuristic aesthetics and user-friendly communication, ensuring that both technical and non-technical audiences could understand the product’s value.",
+      },
+
+      review: {
+        heading: "Product Perspective",
+        content:
+          "DIGEAI simplifies AI storytelling without diluting its sophistication, making it suitable for startups, SaaS platforms, and enterprise tools.",
+        author: "Weularity Product Team",
+        position: "SaaS & AI Design",
+      },
+
+      solution: {
+        heading: "Design-Led Communication",
+        content:
+          "We structured the template around strong value propositions, feature explanations, and trust-building sections such as use cases and benefits. Subtle gradients, smooth transitions, and clean layouts reinforce a futuristic yet credible identity. The result is a landing page that converts curiosity into confidence.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "GSAP"],
+
+    links: {
+      live: "https://digital-agency-template-orcin.vercel.app/",
+    },
+
+    seo: {
+      metaTitle: "DIGEAI AI Landing Template - SaaS Website Design",
+      metaDescription:
+        "A futuristic AI landing page template designed for SaaS and tech startups.",
+      ogImage: "images/digeai-og.webp",
+    },
+  },
+
+  //timecraft
+  {
+    id: "timecraft-saas",
+    title: "TimeCraft",
+    subtitle: "A productivity SaaS for time tracking and optimization.",
+    category: "Web Development",
+    year: "2026",
+    client: "SaaS Concept",
+    duration: "2 months",
+    services: ["Web Development", "UI/UX Design", "SaaS Architecture"],
+    featured: true,
+
+    images: {
+      hero: "images/timecraft-hero.avif",
+      gallery: [
+        "images/timecraft-1.webp",
+        "images/timecraft-2.webp",
+        "images/timecraft-3.webp",
+      ],
+      before: "images/timecraft-before.webp",
+      after: "images/timecraft-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Reimagining Time Management",
+        content:
+          "TimeCraft was designed as a productivity-focused SaaS concept aimed at individuals and teams seeking better control over their time. The vision was to build a platform that transforms raw time data into meaningful insights — helping users understand where their time goes and how they can optimize it.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "Productivity tools often fail by overwhelming users with data. The challenge was to present analytics and tracking information in a way that feels intuitive, actionable, and motivating rather than complex or exhausting.",
+      },
+
+      review: {
+        heading: "Concept Evaluation",
+        content:
+          "TimeCraft emphasizes clarity and insight over raw metrics, making productivity improvement feel achievable.",
+        author: "Internal SaaS Review",
+        position: "Product Strategy",
+      },
+
+      solution: {
+        heading: "Our SaaS Approach",
+        content:
+          "We designed clean dashboards with visual summaries, trends, and focused insights. The interface prioritizes ease of use while allowing room for advanced features in the future. Scalability, modular design, and performance optimization were core considerations throughout development.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "Chart.js"],
+
+    links: {
+      live: "https://timecraft-nine.vercel.app/",
+    },
+
+    seo: {
+      metaTitle: "TimeCraft SaaS - Productivity & Time Tracking Platform",
+      metaDescription:
+        "A SaaS platform concept focused on time management, productivity, and analytics.",
+      ogImage: "images/timecraft-og.webp",
+    },
+  },
+
+  //sumri
+  {
+    id: "sum-ri-ai-summarizer",
+    title: "Sum-ri",
+    subtitle: "An AI-powered text summarization tool.",
+    category: "Web Development",
+    year: "2026",
+    client: "AI Concept Project",
+    duration: "2 months",
+    services: ["Web Development", "AI Integration", "UI/UX Design"],
+    featured: true,
+
+    images: {
+      hero: "images/sumri-hero1.avif",
+      gallery: [
+        "images/sumri-1.webp",
+        "images/sumri-2.webp",
+        "images/sumri-3.webp",
+      ],
+      before: "images/sumri-before.webp",
+      after: "images/sumri-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Making Information Digestible",
+        content:
+          "Sum-ri was created to address the growing challenge of information overload. The vision was to design an AI-powered summarization tool that helps users quickly understand large volumes of content — from articles and reports to notes and research material — without losing essential context.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "AI tools often feel intimidating or opaque. The challenge was to design an experience that feels instant, transparent, and trustworthy, ensuring users understand both the input and the output without friction.",
+      },
+
+      review: {
+        heading: "Design Reflection",
+        content:
+          "Sum-ri focuses on reducing cognitive load and helping users focus on what truly matters.",
+        author: "Weularity AI Team",
+        position: "AI UX Design",
+      },
+
+      solution: {
+        heading: "AI-First UX",
+        content:
+          "We designed a minimal interface where results take priority. Clear feedback loops, fast responses, and distraction-free layouts ensure a smooth experience. The product is structured to support future enhancements such as tone selection, length control, and document uploads.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "OpenAI API"],
+
+    links: {
+      live: "https://sum-ri.vercel.app/",
+    },
+
+    seo: {
+      metaTitle: "Sum-ri AI Summarizer - Smart Text Condensing Tool",
+      metaDescription:
+        "An AI-powered summarization tool designed for fast, clear, and efficient content understanding.",
+      ogImage: "images/sumri-og.webp",
+    },
+  },
+
+  // -----
+
   //gmdigital
   {
     id: "gm-digital-freelance-social-media-lead",
@@ -840,7 +1163,6 @@ export const projects = [
   },
 
   // More projects...
-  
 ];
 
 // Helper functions
