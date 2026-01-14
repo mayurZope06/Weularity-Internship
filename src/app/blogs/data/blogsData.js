@@ -1,6 +1,5 @@
 // blogsData.js
 const blogs = [
-  //web development blogs
   {
     id: "what-to-consider-for-website-2026",
     category: "TECHNOLOGY",
