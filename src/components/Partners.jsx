@@ -1,9 +1,10 @@
 "use client";
 
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import AnimatedNumber from "./AnimatedNumber";
+import { projects } from "@/app/works/data/projectData";
 
 const logos = [
   "/logos/aifblack.jpg",
@@ -21,6 +22,11 @@ const logos = [
 
 export default function Partners() {
   const containerRef = useRef(null);
+  const [totalProjects, setTotalProjects] = useState(0);
+
+  useEffect(() => {
+    setTotalProjects(projects.filter((project) => project.featured).length);
+  }, []);
 
   return (
     <>
@@ -52,7 +58,7 @@ export default function Partners() {
               {/* Stat 1 */}
               <div className="text-left">
                 <AnimatedNumber
-                  value={25}
+                  value={totalProjects}
                   className="text-5xl text-white sm:text-6xl md:text-8xl font-bold"
                 />
                 <p className="text-xs sm:text-sm md:text-base mt-2 font-light">
