@@ -6,12 +6,19 @@ import { usePathname } from "next/navigation";
 export default function useScrollToTop() {
   const pathname = usePathname();
 
+  // Disable browser scroll restoration ONCE
   useEffect(() => {
-    // Scroll to top whenever route changes
+    if ("scrollRestoration" in window.history) {
+      window.history.scrollRestoration = "manual";
+    }
+  }, []);
+
+  // Scroll to top on every route change
+  useEffect(() => {
     window.scrollTo({
       top: 0,
       left: 0,
-      behavior: "instant", // no animation
+      behavior: "instant",
     });
   }, [pathname]);
 }

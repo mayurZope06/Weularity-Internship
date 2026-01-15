@@ -1,9 +1,8 @@
 "use client";
 
 import useScrollToTop from "@/hooks/useScrollToTop";
-import type { ReactNode } from "react";
 
-export default function ScrollToTopProvider(): ReactNode {
+export default function ScrollToTopProvider() {
   useScrollToTop();
   return null;
 }
