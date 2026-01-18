@@ -5,6 +5,7 @@ import "./globals.css";
 import Footer from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import Clarity from "@/components/Clarity";
+import ScrollToTopProvider from "@/components/ScrollToTopProvider";
 
 // Urbanist font configuration
 const urbanist = Urbanist({
@@ -518,6 +519,9 @@ export default function RootLayout({
       </head>
 
       <body className="antialiased">
+        {/* Scroll to top on route change */}
+        <ScrollToTopProvider />
+
         {/* ✅ Load Clarity first (client-only) */}
         <Clarity />
 

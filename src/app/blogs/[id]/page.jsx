@@ -311,7 +311,7 @@ export default function BlogDetailsPage() {
 
         {/* Other Posts Section */}
         <div className="mt-32 md:p-10">
-          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-12">
+          <div className="flex  flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-12">
             <h2
               className="text-5xl md:text-6xl font-bold"
               style={{
@@ -326,7 +326,7 @@ export default function BlogDetailsPage() {
             <OurStoryButton />
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid  md:grid-cols-2 gap-8">
             {blogs
               .filter((b) => b.id !== blog.id)
               .slice(0, 2)
@@ -336,7 +336,7 @@ export default function BlogDetailsPage() {
                   key={otherBlog.id}
                   className="group relative overflow-hidden"
                 >
-                  <div className="relative h-100 overflow-hidden">
+                  <div className="relative  h-100 overflow-hidden">
                     <img
                       src={otherBlog.image}
                       alt={otherBlog.title}
@@ -350,14 +350,15 @@ export default function BlogDetailsPage() {
                   <div className="bg-[#222222] w-[90%] mx-auto -mt-7 p-6 flex justify-between items-center shadow-lg relative z-10">
                     <div>
                       <h3
-                        className="text-white font-extrabold text-lg leading-tight mb-2"
-                        style={{
-                          fontFamily: "Mangogrotesque",
-                          fontSize: "clamp(2rem, 3vw, 3vw)",
-                        }}
+                        className="
+      text-white font-extrabold leading-tight mb-2
+      text-xl sm:text-2xl md:text-3xl lg:text-2xl
+    "
+                        style={{ fontFamily: "Mangogrotesque" }}
                       >
                         {otherBlog.title}
                       </h3>
+
                       <div className="flex items-center gap-2 text-[#AEAEAE] text-sm">
                         <Clock className="w-4 h-4 text-white" />
                         <span>

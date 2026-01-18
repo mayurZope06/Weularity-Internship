@@ -581,3 +581,6 @@ const Footer = () => {
 //2nd comment
 
 export default Footer;
+
+//hi there...why so error?
+//dont know yet
