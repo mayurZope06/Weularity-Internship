@@ -313,8 +313,7 @@ const blogs = [
     author: {
       name: "Mayur Zope",
       role: "Developer",
-      image:
-        "/images/mayur.jpeg",
+      image: "/images/mayur1.png",
       instagram: "#",
       twitter: "#",
       linkedin: "#",
@@ -473,8 +472,7 @@ const blogs = [
     author: {
       name: "Mayur Zope",
       role: "Developer",
-      image:
-        "/images/mayur.jpeg",
+      image: "/images/mayur1.png",
       instagram: "#",
       twitter: "#",
       linkedin: "#",
@@ -537,8 +535,7 @@ const blogs = [
     author: {
       name: "Mayur Zope",
       role: "Developer",
-      image:
-        "/images/mayur.jpeg",
+      image: "/images/mayur1.png",
       instagram: "#",
       twitter: "#",
       linkedin: "#",
@@ -591,8 +588,7 @@ const blogs = [
     author: {
       name: "Mayur Zope",
       role: "Developer",
-      image:
-        "/images/mayur.jpeg",
+      image: "/images/mayur1.png",
       instagram: "#",
       twitter: "#",
       linkedin: "#",
