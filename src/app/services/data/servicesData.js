@@ -198,7 +198,7 @@ export const servicesData = [
     slug: "ui-ux-design",
     title: "UI / UX DESIGN",
     heroImage:
-      "https://images.unsplash.com/photo-1602576666092-bf6447a729fc?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://admin.wac.co/uploads/Blog%20Media/ux_ui-01-3_5915c7e99f7fc2e0.jpg",
     info: ["India", "Design", "Weularity", "UX/UI"],
     steps: [
       {
