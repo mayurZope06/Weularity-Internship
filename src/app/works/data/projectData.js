@@ -622,6 +622,70 @@ export const projects = [
 
   // add here
 
+  //jaithakur
+  {
+    id: "jai-thakur",
+    title: "Jai Thakur",
+    subtitle:
+      "A bold personal portfolio showcasing digital craftsmanship, motion, and modern web experiences.",
+    category: "Web Development",
+    year: "2025",
+    client: "Jai Thakur",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Personal Branding"],
+    featured: true,
+
+    images: {
+      hero: "images/jaiP.avif",
+      gallery: ["images/jai.png", "images/jaiGallery.avif", "images/"],
+      before: "images/jai-before.webp",
+      after: "images/jai-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Jai Thakur — founder of Weularity and a creative frontend developer — wanted a portfolio that reflected more than just skills. The vision was to build a digital identity that communicates taste, precision, and storytelling through motion and interaction. The portfolio needed to feel immersive, confident, and unmistakably personal, positioning Jai not only as a developer, but as a digital craftsman who understands brand, design, and experience.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The challenge was to strike the perfect balance between creativity and restraint. The website needed to feel visually powerful without becoming overwhelming or gimmicky. Every animation, transition, and layout decision had to serve a purpose — reinforcing credibility while maintaining a refined, premium aesthetic suitable for both clients and collaborators.",
+      },
+
+      review: {
+        heading: "Self Reflection",
+        content:
+          "This portfolio represents my design philosophy and technical approach at its core. Every interaction, animation, and layout decision was intentional — crafted to reflect how I think about digital experiences.",
+        author: "Jai Thakur",
+        position: "Founder, Weularity | Frontend Developer",
+        img: "/images/jai.png",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "The portfolio was built using Next.js and Tailwind CSS, with GSAP-powered animations to create smooth, cinematic interactions. A modular layout system allows each project to stand out while maintaining consistency across the site. Performance, responsiveness, and scalability were prioritized, resulting in a portfolio that feels polished, expressive, and future-ready.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "GSAP", "Vercel"],
+
+    links: {
+      live: "https://jai-thakur.vercel.app/",
+    },
+
+    seo: {
+      metaTitle:
+        "Jai Thakur Portfolio - Creative Frontend Developer & Founder of Weularity",
+      metaDescription:
+        "Explore Jai Thakur’s personal portfolio showcasing immersive web experiences, modern UI/UX design, and GSAP-powered animations built with Next.js and Tailwind CSS.",
+      ogImage: "images/jai.png",
+    },
+  },
+
   //taletrove
   {
     id: "tale-trove-blog-template",
@@ -748,68 +812,70 @@ export const projects = [
     },
   },
 
-  //digeai
+  //gayatrideshpande
   {
-    id: "digeai-template",
-    title: "DIGEAI",
-    subtitle: "A futuristic AI landing page template.",
+    id: "gayatri-deshpande",
+    title: "Gayatri Deshpande",
+    subtitle:
+      "A refined portfolio showcasing architecture, design sensibility, and spatial storytelling.",
     category: "Web Development",
-    year: "2026",
-    client: "Template Project",
+    year: "2025",
+    client: "Gayatri Deshpande",
     duration: "1 month",
-    services: ["Web Development", "UI/UX Design", "Product Positioning"],
+    services: ["Web Development", "UI/UX Design", "Portfolio Experience"],
     featured: true,
 
     images: {
-      hero: "images/digeai-hero3.avif",
+      hero: "images/gauri.avif",
       gallery: [
-        "images/digeai-1.webp",
-        "images/digeai-2.webp",
-        "images/digeai-3.webp",
+        "images/gayatri2.avif",
+        "images/gayatri3.avif",
+        "images/gayatri-3.webp",
       ],
-      before: "images/digeai-before.webp",
-      after: "images/digeai-after.webp",
+      before: "images/gayatri-before.webp",
+      after: "images/gayatri-after.webp",
     },
 
     caseStudy: {
       overview: {
-        heading: "Positioning AI With Clarity",
+        heading: "The Vision",
         content:
-          "DIGEAI was conceptualized as a modern landing page template for AI-driven products and startups. The vision was to demystify artificial intelligence through clean design, clear messaging, and structured storytelling. Rather than overwhelming users with technical jargon, DIGEAI focuses on communicating value, trust, and real-world impact.",
+          "Gayatri Deshpande — an architect and design professional — sought a portfolio that reflects her eye for detail, proportion, and spatial thinking. The vision was to translate architectural sensibilities into a digital medium, creating a calm, elegant experience that allows her work to speak for itself.",
       },
 
       challenge: {
         heading: "The Challenge",
         content:
-          "AI products often struggle with perception — either appearing too complex or too abstract. The challenge was to strike the right balance between futuristic aesthetics and user-friendly communication, ensuring that both technical and non-technical audiences could understand the product’s value.",
+          "Architectural portfolios demand restraint. The challenge was to design a website that feels sophisticated and minimal, while still being engaging. Visual balance, whitespace, and image presentation had to be handled with precision to avoid distraction from the work.",
       },
 
       review: {
-        heading: "Product Perspective",
+        heading: "Client Reflection",
         content:
-          "DIGEAI simplifies AI storytelling without diluting its sophistication, making it suitable for startups, SaaS platforms, and enterprise tools.",
-        author: "Weularity Product Team",
-        position: "SaaS & AI Design",
+          "The portfolio feels thoughtful and refined — exactly how I approach design. It presents my work with clarity and elegance without unnecessary noise.",
+        author: "Gayatri Deshpande",
+        position: "Architect & Designer",
+        img: "/images/gauri.avif",
       },
 
       solution: {
-        heading: "Design-Led Communication",
+        heading: "Our Approach",
         content:
-          "We structured the template around strong value propositions, feature explanations, and trust-building sections such as use cases and benefits. Subtle gradients, smooth transitions, and clean layouts reinforce a futuristic yet credible identity. The result is a landing page that converts curiosity into confidence.",
+          "We created a minimal, grid-based layout with careful attention to spacing and typography. The design emphasizes large visuals, smooth transitions, and a neutral palette, ensuring the projects remain the focal point. The result is a timeless digital portfolio aligned with architectural values.",
       },
     },
 
-    tech: ["Next.js", "Tailwind CSS", "GSAP"],
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
 
     links: {
-      live: "https://digital-agency-template-orcin.vercel.app/",
+      live: "https://www.gayatriedeshpande.in",
     },
 
     seo: {
-      metaTitle: "DIGEAI AI Landing Template - SaaS Website Design",
+      metaTitle: "Gayatri Deshpande Portfolio - Architecture & Design Works",
       metaDescription:
-        "A futuristic AI landing page template designed for SaaS and tech startups.",
-      ogImage: "images/digeai-og.webp",
+        "A minimalist digital portfolio showcasing architectural projects and design sensibility by Gayatri Deshpande, built with modern web technologies.",
+      ogImage: "images/gayatri-og.webp",
     },
   },
 
@@ -942,6 +1008,289 @@ export const projects = [
       ogImage: "images/sumri-og.webp",
     },
   },
+
+  //digeai
+  {
+    id: "digeai-template",
+    title: "DIGEAI",
+    subtitle: "A futuristic AI landing page template.",
+    category: "Web Development",
+    year: "2026",
+    client: "Template Project",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Product Positioning"],
+    featured: true,
+
+    images: {
+      hero: "images/digeai-hero3.avif",
+      gallery: [
+        "images/digeai-1.webp",
+        "images/digeai-2.webp",
+        "images/digeai-3.webp",
+      ],
+      before: "images/digeai-before.webp",
+      after: "images/digeai-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "Positioning AI With Clarity",
+        content:
+          "DIGEAI was conceptualized as a modern landing page template for AI-driven products and startups. The vision was to demystify artificial intelligence through clean design, clear messaging, and structured storytelling. Rather than overwhelming users with technical jargon, DIGEAI focuses on communicating value, trust, and real-world impact.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "AI products often struggle with perception — either appearing too complex or too abstract. The challenge was to strike the right balance between futuristic aesthetics and user-friendly communication, ensuring that both technical and non-technical audiences could understand the product’s value.",
+      },
+
+      review: {
+        heading: "Product Perspective",
+        content:
+          "DIGEAI simplifies AI storytelling without diluting its sophistication, making it suitable for startups, SaaS platforms, and enterprise tools.",
+        author: "Weularity Product Team",
+        position: "SaaS & AI Design",
+      },
+
+      solution: {
+        heading: "Design-Led Communication",
+        content:
+          "We structured the template around strong value propositions, feature explanations, and trust-building sections such as use cases and benefits. Subtle gradients, smooth transitions, and clean layouts reinforce a futuristic yet credible identity. The result is a landing page that converts curiosity into confidence.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "GSAP"],
+
+    links: {
+      live: "https://digital-agency-template-orcin.vercel.app/",
+    },
+
+    seo: {
+      metaTitle: "DIGEAI AI Landing Template - SaaS Website Design",
+      metaDescription:
+        "A futuristic AI landing page template designed for SaaS and tech startups.",
+      ogImage: "images/digeai-og.webp",
+    },
+  },
+
+  //rhidyagupta
+  {
+    id: "rhidya-gupta",
+    title: "Rhidya Gupta",
+    subtitle:
+      "A creative portfolio highlighting strategy-driven social media and digital storytelling.",
+    category: "Web Development",
+    year: "2025",
+    client: "Rhidya Gupta",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Personal Portfolio"],
+    featured: true,
+
+    images: {
+      hero: "images/rhidya1.avif",
+      gallery: [
+        "images/rdhiya1010.png",
+        "images/rdhiya2.avif",
+        "images/rhidya-3.webp",
+      ],
+      before: "images/rhidya-before.webp",
+      after: "images/rhidya-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Rhidya Gupta — a social media strategist and creative lead — needed a portfolio that communicated clarity, credibility, and creativity. The vision was to design a digital space that reflects her strategic mindset, content sensibility, and brand storytelling skills. The portfolio was meant to feel confident yet approachable, appealing to agencies, founders, and brands alike.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The key challenge was translating social media work — which is often dynamic and platform-dependent — into a structured, timeless portfolio format. The website needed to present campaigns, visuals, and strategy in a way that felt cohesive and professional without losing the energy of the content itself.",
+      },
+
+      review: {
+        heading: "Client Reflection",
+        content:
+          "The website perfectly captures my work and personality. It’s clean, strategic, and visually aligned with how I approach content and branding. The experience feels effortless yet impactful.",
+        author: "Rhidya Gupta",
+        position: "Social Media Strategist & Creative Lead",
+        img: "/images/rdhiya1010.png",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "We designed a clean, content-forward layout with clear hierarchy and storytelling flow. Each section highlights strategy, execution, and results, allowing visitors to quickly understand the value behind the visuals. Subtle motion enhances engagement while keeping the focus on clarity and professionalism.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    links: {
+      live: "https://www.rhidyagupta.in",
+    },
+
+    seo: {
+      metaTitle:
+        "Rhidya Gupta Portfolio - Social Media Strategist & Creative Lead",
+      metaDescription:
+        "A personal portfolio for Rhidya Gupta showcasing strategy-led social media work, content design, and digital storytelling through a clean, modern web experience.",
+      ogImage: "images/rhidya-og.webp",
+    },
+  },
+
+  //denta
+  {
+    id: "denta-dental-clinic",
+    title: "Denta",
+    subtitle:
+      "A modern dental clinic website designed to build trust, clarity, and patient confidence.",
+    category: "Web Development",
+    year: "2025",
+    client: "Denta Dental Clinic",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Healthcare Branding"],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/denta1.avif",
+      gallery: [
+        "images/dentaG.avif",
+        "images/dentaG2.avif",
+        "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=1600&q=80",
+      ],
+      before:
+        "https://images.unsplash.com/photo-1579684453423-f84349ef60b0?auto=format&fit=crop&w=1600&q=80",
+      after:
+        "https://images.unsplash.com/photo-1600959907703-125ba1374a12?auto=format&fit=crop&w=1600&q=80",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Denta is a modern dental clinic focused on providing high-quality, patient-first dental care in a calm and reassuring environment. The vision for the website was to mirror this experience digitally — creating a platform that immediately builds trust, communicates professionalism, and reduces the anxiety often associated with dental visits. The clinic wanted a clean, welcoming website that educates patients while encouraging them to take the next step with confidence.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "Healthcare websites demand a careful balance between warmth and credibility. The challenge was to present medical information in a way that feels approachable and easy to understand, without compromising accuracy or professionalism. Additionally, the website needed to work seamlessly across devices, load quickly, and guide users effortlessly toward booking appointments or making inquiries.",
+      },
+
+      review: {
+        heading: "Client Reflection",
+        content:
+          "The website perfectly reflects how we want our patients to feel — calm, informed, and confident. The design is clean, professional, and easy to navigate. It has significantly improved how new patients perceive our clinic before even stepping inside.",
+        author: "Dr. Ananya Mehta",
+        position: "Founder & Chief Dentist, Denta",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "We designed a minimal, healthcare-focused interface with soft color tones, generous spacing, and clear content hierarchy. Service sections explain treatments in a patient-friendly manner, while strong calls-to-action encourage appointment bookings. Built using Next.js and Tailwind CSS, the website ensures performance, accessibility, and scalability — resulting in a digital presence that feels trustworthy, modern, and human.",
+      },
+    },
+
+    // Technical details
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    // Links
+    links: {
+      live: "https://dental-sigma.vercel.app/",
+    },
+
+    // SEO
+    seo: {
+      metaTitle:
+        "Denta Dental Clinic Website - Modern Healthcare Experience by Weularity",
+      metaDescription:
+        "Weularity designed a modern dental clinic website for Denta, focused on patient trust, clarity, and seamless appointment booking using Next.js and Tailwind CSS.",
+      ogImage:
+        "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1600&q=80",
+    },
+  },
+
+  //furnit
+{
+  id: "furnit-furniture-brand",
+  title: "Furnit",
+  subtitle:
+    "A refined digital experience for a contemporary furniture and interiors brand.",
+  category: "Web Development",
+  year: "2025",
+  client: "Furnit",
+  duration: "1 month",
+  services: ["Web Development", "UI/UX Design", "Brand Experience"],
+  featured: true,
+
+  // Images
+  images: {
+    hero: "images/furnit.avif",
+    gallery: [
+      "images/furnitG.avif",
+      "images/furnitG1.avif",
+      "",
+    ],
+    before:
+      "",
+    after:
+      "",
+  },
+
+  // Case Study Content Sections
+  caseStudy: {
+    overview: {
+      heading: "The Vision",
+      content:
+        "Furnit is a modern furniture brand rooted in craftsmanship, functionality, and timeless aesthetics. The vision for the website was to create a digital showroom — a space where users can experience the brand’s design philosophy before experiencing the furniture itself. The website needed to feel premium yet warm, minimal yet expressive, allowing products to shine while reinforcing Furnit’s identity as a thoughtful interiors brand.",
+    },
+
+    challenge: {
+      heading: "The Challenge",
+      content:
+        "Furniture websites often struggle with visual overload or catalog-style layouts that lack emotion. The challenge was to design a platform that feels aspirational while remaining easy to navigate. High-resolution visuals, performance optimization, and a seamless browsing experience had to coexist without slowing down the site or distracting users from the products.",
+    },
+
+    review: {
+      heading: "Client Reflection",
+      content:
+        "The website captures our brand beautifully. It feels elegant, calm, and premium — exactly how we want customers to perceive Furnit. The layout, visuals, and overall flow present our products with clarity and sophistication.",
+      author: "Furnit Design Team",
+      position: "Brand & Interiors",
+    },
+
+    solution: {
+      heading: "Our Approach",
+      content:
+        "We designed a clean, grid-based layout that prioritizes imagery, spacing, and material textures. Large visuals, subtle animations, and soft transitions help create an immersive browsing experience. Built with Next.js and Tailwind CSS, the website delivers high performance while maintaining a luxurious feel — resulting in a digital presence that complements Furnit’s physical products.",
+    },
+  },
+
+  // Technical details
+  tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+  // Links
+  links: {
+    live: "https://furnit-silk.vercel.app/",
+  },
+
+  // SEO
+  seo: {
+    metaTitle:
+      "Furnit Furniture Website - Contemporary Interiors Experience by Weularity",
+    metaDescription:
+      "Weularity designed a premium furniture brand website for Furnit, combining minimal design, immersive visuals, and modern web technology to create a refined digital showroom.",
+    ogImage:
+      "/images/furnit.avif",
+  },
+},
 
   // -----
 
