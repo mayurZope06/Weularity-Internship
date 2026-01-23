@@ -1285,6 +1285,92 @@ export const projects = [
     },
   },
 
+  //weularity
+  {
+    id: "weularity-agency-website",
+    title: "Weularity",
+    subtitle:
+      "Crafting stunning websites and digital experiences that drive engagement and growth.",
+    category: "Web Development",
+    year: "2026",
+    client: "Weularity",
+    duration: "Ongoing",
+    services: [
+      "Web Development",
+      "Digital Marketing",
+      "SEO Optimization",
+    ],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/weularity.avif",
+      gallery: [
+        "images/weularityG.avif",
+        "images/weularityG2.avif",
+        "",
+      ],
+      before:
+        "",
+      after:
+        "",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Weularity was envisioned as more than a digital agency — it was built to be a long-term digital growth partner for businesses worldwide. The goal was to create a platform that clearly communicates expertise across design, development, and marketing while inspiring trust through real results, testimonials, and a strong portfolio. The website needed to feel modern, confident, and scalable — capable of growing alongside the agency itself.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "Designing an agency website comes with a unique challenge: it must represent multiple disciplines without feeling cluttered. The platform needed to clearly showcase services, projects, testimonials, and trust indicators while maintaining clarity, performance, and visual balance. Additionally, the site had to support SEO, scalability, and future expansion into blogs, case studies, and lead generation funnels.",
+      },
+
+      review: {
+        heading: "Client Reflection",
+        content:
+          "Weularity’s website truly reflects who we are as a team. It communicates our expertise, showcases our work, and builds instant credibility with clients. The structure, visuals, and performance align perfectly with our vision of being a premium digital partner.",
+        author: "Weularity Team",
+        position: "Design, Development & Marketing",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "We designed and developed the Weularity website using a modular, component-driven architecture that allows flexibility and scalability. The experience combines bold typography, smooth motion, and clear content hierarchy to guide users through services, projects, and testimonials. Performance optimization, responsive design, and SEO best practices were baked in from day one — resulting in a platform that not only looks powerful but performs exceptionally across devices and regions.",
+      },
+    },
+
+    // Technical details
+    tech: [
+      "Next.js",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Node.js",
+      "SEO",
+      "Vercel",
+    ],
+
+    // Links
+    links: {
+      live: "https://weularity-frontend.vercel.app/",
+    },
+
+    // SEO
+    seo: {
+      metaTitle:
+        "Weularity - Digital Agency for Web Design, Development & Marketing",
+      metaDescription:
+        "Weularity is a full-service digital agency crafting stunning websites and digital experiences. We specialize in web development, UI/UX design, SEO, and digital marketing to help businesses grow online.",
+      ogImage:
+        "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1600&q=80",
+    },
+  },
+
   // -----
 
   //gmdigital
