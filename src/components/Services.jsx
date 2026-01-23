@@ -8,9 +8,6 @@ import {
   Send,
   Palette,
   Code,
-  TrendingUp,
-  Search,
-  Mail,
 } from "lucide-react";
 import FlipCard from "./animata/card/flip-card";
 
@@ -211,7 +208,7 @@ export default function Services() {
           variants={containerStagger}
           aria-label="Our digital services and client satisfaction"
         >
-          <div className="grid grid-cols-1 lg:grid-cols-3 auto-rows-max gap-6 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 lg:grid-cols-3 lg:grid-rows-2 gap-6 max-w-7xl mx-auto">
             {/* Top Left - Statistics */}
             <motion.aside
               className="lg:row-span-1 flex items-center justify-center lg:justify-start"
@@ -302,7 +299,7 @@ export default function Services() {
 
             {/* Second Row - Cards */}
             <motion.section
-              className="lg:col-start-1 lg:row-start-2 lg:col-span-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+              className="lg:col-start-1 lg:row-start-2 lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-4"
               variants={containerStagger}
               aria-label="Digital marketing and design services"
             >
@@ -353,88 +350,11 @@ export default function Services() {
                   <span itemProp="category">Design</span>
                 </div>
               </motion.article>
-
-              {/* Refer This */}
-              <motion.article
-                variants={fadeUp}
-                itemScope
-                itemType="https://schema.org/Service"
-              >
-                <FlipCard
-                  icon={TrendingUp}
-                  title="DIGITAL MARKETING"
-                  description="We drive traffic, leads, and conversions through performance-driven digital marketing strategies."
-                  subtitle="Growth Marketing"
-                  slug="digital-marketing"
-                />
-                <div className="sr-only">
-                  <h3 itemProp="name">Digital Marketing</h3>
-                  <p itemProp="description">
-                    SEO, paid ads, content marketing, and social media
-                    strategies to grow your business online.
-                  </p>
-                  <span itemProp="serviceType">Digital Marketing</span>
-                  <span itemProp="category">Marketing</span>
-                </div>
-              </motion.article>
-            </motion.section>
-
-            {/* Third Row - Cards */}
-            <motion.section
-              className="lg:col-start-1 lg:row-start-3 lg:col-span-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
-              variants={containerStagger}
-              aria-label="Seo"
-            >
-              <motion.article
-                variants={fadeUp}
-                itemScope
-                itemType="https://schema.org/Service"
-              >
-                <FlipCard
-                  icon={Search}
-                  title="SEO OPTIMIZATION"
-                  description="We improve your search rankings and organic visibility to drive long-term growth."
-                  subtitle="Search Visibility"
-                  slug="seo"
-                />
-                <div className="sr-only">
-                  <h3 itemProp="name">SEO Optimization</h3>
-                  <p itemProp="description">
-                    Technical SEO, on-page optimization, and content strategy to
-                    rank higher on Google.
-                  </p>
-                  <span itemProp="serviceType">SEO</span>
-                  <span itemProp="category">Marketing</span>
-                </div>
-              </motion.article>
-              <motion.article
-                variants={fadeUp}
-                itemScope
-                itemType="https://schema.org/Service"
-              >
-                <FlipCard
-                  icon={Mail} // you can change to Mail icon later
-                  title="BUSINESS EMAIL"
-                  description="Professional business email setup for secure, reliable, and branded communication."
-                  subtitle="Email Infrastructure"
-                  slug="business-email"
-                />
-                <div className="sr-only">
-                  <h3 itemProp="name">Business Email Setup</h3>
-                  <p itemProp="description">
-                    Professional business email solutions including domain-based
-                    email, Google Workspace or Microsoft 365 setup, security
-                    configuration, and team onboarding.
-                  </p>
-                  <span itemProp="serviceType">Business Email</span>
-                  <span itemProp="category">Infrastructure</span>
-                </div>
-              </motion.article>
             </motion.section>
 
             {/* Bottom Right - Button */}
             <motion.aside
-              className="lg:col-start-3 lg:row-start-3 flex md:py-6 items-end justify-center"
+              className="lg:col-start-3 lg:row-start-2 flex md:py-6 items-end justify-center"
               variants={fadeUp}
               role="complementary"
             >
