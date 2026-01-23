@@ -45,6 +45,58 @@ export const servicesData = [
   },
 
   {
+    slug: "business-email",
+    title: "BUSINESS EMAIL",
+    heroImage:
+      "https://images.unsplash.com/photo-1746289970668-0d9a59a87e27?q=80&w=1111&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    info: ["India", "Infrastructure", "Weularity", "Email Systems"],
+    steps: [
+      {
+        id: "01",
+        title: "REQUIREMENT ANALYSIS",
+        description:
+          "We understand your business size, team structure, and communication needs.",
+      },
+      {
+        id: "02",
+        title: "DOMAIN & EMAIL PLANNING",
+        description:
+          "Setup or configure your domain for professional email usage.",
+      },
+      {
+        id: "03",
+        title: "EMAIL PLATFORM SETUP",
+        description:
+          "Google Workspace, Microsoft 365, or custom email server configuration.",
+      },
+      {
+        id: "04",
+        title: "SECURITY & AUTHENTICATION",
+        description:
+          "SPF, DKIM, DMARC, and anti-spam configuration for secure delivery.",
+      },
+      {
+        id: "05",
+        title: "ACCOUNT CREATION & MIGRATION",
+        description:
+          "Create team email IDs and migrate existing emails if required.",
+      },
+      {
+        id: "06",
+        title: "DEVICE & CLIENT CONFIGURATION",
+        description:
+          "Setup emails on mobile, desktop, Outlook, and web clients.",
+      },
+      {
+        id: "07",
+        title: "TRAINING & SUPPORT",
+        description:
+          "Basic usage training, best practices, and ongoing support.",
+      },
+    ],
+  },
+
+  {
     slug: "seo",
     title: "SEO OPTIMIZATION",
     heroImage: "/images/seo.png",
@@ -146,7 +198,7 @@ export const servicesData = [
     slug: "ui-ux-design",
     title: "UI / UX DESIGN",
     heroImage:
-      "https://images.unsplash.com/photo-1602576666092-bf6447a729fc?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+      "https://admin.wac.co/uploads/Blog%20Media/ux_ui-01-3_5915c7e99f7fc2e0.jpg",
     info: ["India", "Design", "Weularity", "UX/UI"],
     steps: [
       {
