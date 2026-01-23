@@ -34,6 +34,13 @@ export default function ProjectsCarousel() {
 
   const projects = [
     {
+      id: "rhidya-gupta",
+      type: "image",
+      title: "Rhidya Gupta - 2026",
+      img: "images/rhidya1.avif",
+      categories: ["Design", "Web Design"],
+    },
+    {
       id: "jhanvi-gupta",
       type: "image",
       title: "Jhanvi Gupta - 2025",
@@ -45,14 +52,6 @@ export default function ProjectsCarousel() {
       type: "image",
       title: "AV GaLche - 2025",
       img: "images/avgalche.avif",
-      categories: ["Design", "Web Design"],
-    },
-
-    {
-      id: "the-aesthetic-trove",
-      type: "image",
-      title: "THE AESTHETIC TROVE - 2025",
-      img: "images/aes.avif",
       categories: ["Design", "Web Design"],
     },
 

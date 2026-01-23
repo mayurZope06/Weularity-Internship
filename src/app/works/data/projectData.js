@@ -1,5 +1,73 @@
 // src/data/projectData.js
 export const projects = [
+  //rhidyagupta
+  {
+    id: "rhidya-gupta",
+    title: "Rhidya Gupta",
+    subtitle:
+      "A creative portfolio highlighting strategy-driven social media and digital storytelling.",
+    category: "Web Development",
+    year: "2025",
+    client: "Rhidya Gupta",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Personal Portfolio"],
+    featured: true,
+
+    images: {
+      hero: "images/rhidya1.avif",
+      gallery: [
+        "images/rdhiya1010.png",
+        "images/rdhiya2.avif",
+        "images/rhidya-3.webp",
+      ],
+      before: "images/rhidya-before.webp",
+      after: "images/rhidya-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Rhidya Gupta — a social media strategist and creative lead — needed a portfolio that communicated clarity, credibility, and creativity. The vision was to design a digital space that reflects her strategic mindset, content sensibility, and brand storytelling skills. The portfolio was meant to feel confident yet approachable, appealing to agencies, founders, and brands alike.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The key challenge was translating social media work — which is often dynamic and platform-dependent — into a structured, timeless portfolio format. The website needed to present campaigns, visuals, and strategy in a way that felt cohesive and professional without losing the energy of the content itself.",
+      },
+
+      review: {
+        heading: "Client Reflection",
+        content:
+          "The website perfectly captures my work and personality. It’s clean, strategic, and visually aligned with how I approach content and branding. The experience feels effortless yet impactful.",
+        author: "Rhidya Gupta",
+        position: "Social Media Strategist & Creative Lead",
+        img: "/images/rdhiya1010.png",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "We designed a clean, content-forward layout with clear hierarchy and storytelling flow. Each section highlights strategy, execution, and results, allowing visitors to quickly understand the value behind the visuals. Subtle motion enhances engagement while keeping the focus on clarity and professionalism.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    links: {
+      live: "https://www.rhidyagupta.in",
+    },
+
+    seo: {
+      metaTitle:
+        "Rhidya Gupta Portfolio - Social Media Strategist & Creative Lead",
+      metaDescription:
+        "A personal portfolio for Rhidya Gupta showcasing strategy-led social media work, content design, and digital storytelling through a clean, modern web experience.",
+      ogImage: "images/rhidya-og.webp",
+    },
+  },
+
   //jhanvigupta
   {
     id: "jhanvi-gupta",
@@ -1071,74 +1139,6 @@ export const projects = [
       metaDescription:
         "A futuristic AI landing page template designed for SaaS and tech startups.",
       ogImage: "images/digeai-og.webp",
-    },
-  },
-
-  //rhidyagupta
-  {
-    id: "rhidya-gupta",
-    title: "Rhidya Gupta",
-    subtitle:
-      "A creative portfolio highlighting strategy-driven social media and digital storytelling.",
-    category: "Web Development",
-    year: "2025",
-    client: "Rhidya Gupta",
-    duration: "1 month",
-    services: ["Web Development", "UI/UX Design", "Personal Portfolio"],
-    featured: true,
-
-    images: {
-      hero: "images/rhidya1.avif",
-      gallery: [
-        "images/rdhiya1010.png",
-        "images/rdhiya2.avif",
-        "images/rhidya-3.webp",
-      ],
-      before: "images/rhidya-before.webp",
-      after: "images/rhidya-after.webp",
-    },
-
-    caseStudy: {
-      overview: {
-        heading: "The Vision",
-        content:
-          "Rhidya Gupta — a social media strategist and creative lead — needed a portfolio that communicated clarity, credibility, and creativity. The vision was to design a digital space that reflects her strategic mindset, content sensibility, and brand storytelling skills. The portfolio was meant to feel confident yet approachable, appealing to agencies, founders, and brands alike.",
-      },
-
-      challenge: {
-        heading: "The Challenge",
-        content:
-          "The key challenge was translating social media work — which is often dynamic and platform-dependent — into a structured, timeless portfolio format. The website needed to present campaigns, visuals, and strategy in a way that felt cohesive and professional without losing the energy of the content itself.",
-      },
-
-      review: {
-        heading: "Client Reflection",
-        content:
-          "The website perfectly captures my work and personality. It’s clean, strategic, and visually aligned with how I approach content and branding. The experience feels effortless yet impactful.",
-        author: "Rhidya Gupta",
-        position: "Social Media Strategist & Creative Lead",
-        img: "/images/rdhiya1010.png",
-      },
-
-      solution: {
-        heading: "Our Approach",
-        content:
-          "We designed a clean, content-forward layout with clear hierarchy and storytelling flow. Each section highlights strategy, execution, and results, allowing visitors to quickly understand the value behind the visuals. Subtle motion enhances engagement while keeping the focus on clarity and professionalism.",
-      },
-    },
-
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
-
-    links: {
-      live: "https://www.rhidyagupta.in",
-    },
-
-    seo: {
-      metaTitle:
-        "Rhidya Gupta Portfolio - Social Media Strategist & Creative Lead",
-      metaDescription:
-        "A personal portfolio for Rhidya Gupta showcasing strategy-led social media work, content design, and digital storytelling through a clean, modern web experience.",
-      ogImage: "images/rhidya-og.webp",
     },
   },
 
