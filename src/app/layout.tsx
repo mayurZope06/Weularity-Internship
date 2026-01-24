@@ -520,7 +520,6 @@ export default function RootLayout({
 
       <body className="antialiased">
         {/* Scroll to top on route change */}
-        <ScrollToTopProvider />
 
         {/* ✅ Load Clarity first (client-only) */}
         <Clarity />
