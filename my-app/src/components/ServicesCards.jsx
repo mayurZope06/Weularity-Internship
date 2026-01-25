@@ -10,6 +10,7 @@ import {
   Code,
   TrendingUp,
   Search,
+  Mail,
 } from "lucide-react";
 import FlipCard from "./animata/card/flip-card";
 
@@ -245,7 +246,7 @@ export default function Services() {
 
             {/* Top Right - Cards */}
             <motion.section
-              className="lg:col-span-2 lg:row-span-1 grid grid-cols-1 md:grid-cols-2  gap-4"
+              className="lg:col-span-2 lg:row-span-1 grid grid-cols-1 md:grid-cols-2 gap-4"
               variants={containerStagger}
               aria-label="Core development and branding services"
             >
@@ -376,14 +377,21 @@ export default function Services() {
                   <span itemProp="category">Marketing</span>
                 </div>
               </motion.article>
+            </motion.section>
 
+            {/* Third Row - Cards */}
+            <motion.section
+              className="lg:col-start-1 lg:row-start-3 lg:col-span-3 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
+              variants={containerStagger}
+              aria-label="Seo"
+            >
               <motion.article
                 variants={fadeUp}
                 itemScope
                 itemType="https://schema.org/Service"
               >
                 <FlipCard
-                  icon={Search } //or smartphone
+                  icon={Search}
                   title="SEO OPTIMIZATION"
                   description="We improve your search rankings and organic visibility to drive long-term growth."
                   subtitle="Search Visibility"
@@ -397,6 +405,29 @@ export default function Services() {
                   </p>
                   <span itemProp="serviceType">SEO</span>
                   <span itemProp="category">Marketing</span>
+                </div>
+              </motion.article>
+              <motion.article
+                variants={fadeUp}
+                itemScope
+                itemType="https://schema.org/Service"
+              >
+                <FlipCard
+                  icon={Mail} // you can change to Mail icon later
+                  title="BUSINESS EMAIL"
+                  description="Professional business email setup for secure, reliable, and branded communication."
+                  subtitle="Email Infrastructure"
+                  slug="business-email"
+                />
+                <div className="sr-only">
+                  <h3 itemProp="name">Business Email Setup</h3>
+                  <p itemProp="description">
+                    Professional business email solutions including domain-based
+                    email, Google Workspace or Microsoft 365 setup, security
+                    configuration, and team onboarding.
+                  </p>
+                  <span itemProp="serviceType">Business Email</span>
+                  <span itemProp="category">Infrastructure</span>
                 </div>
               </motion.article>
             </motion.section>

@@ -247,7 +247,7 @@ export default function HeroSection() {
                     ease: [0.25, 0.46, 0.45, 0.94],
                   }}
                 >
-                  <span className="sr-only">Weularity - </span>BUILD
+                  <span className="sr-only">Weularity - </span>WE - BUILD &
                 </motion.div>
 
                 <div className="flex items-center text-4xl sm:text-5xl md:text-6xl lg:text-8xl xl:text-9xl overflow-hidden">
@@ -324,14 +324,22 @@ export default function HeroSection() {
               </p>
 
               <div className="flex flex-row gap-4">
-                <Link href="https://www.weularity.com/get-started">
-                  <button className="flex items-center gap-2 bg-white text-black px-6 py-3 rounded-full text-sm font-semibold hover:bg-gray-200 transition-all duration-300">
-                    Get Quote
-                  </button>
-                </Link>
+                <a
+                href="/get-started"
+                className="bg-white text-black px-6 py-3 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors duration-300 flex items-center group"
+                aria-label="Start your digital transformation project with Weularity"
+                itemProp="url"
+              >
+                <span
+                  className="mr-2 group-hover:translate-x-1 transition-transform duration-300"
+                  aria-hidden="true"
+                >
+                </span>
+                Get Quote
+              </a>
 
                 <Link href="https://www.weularity.com/support">
-                  <button className="flex items-center gap-2 border border-white text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-white hover:text-black transition-all duration-300">
+                  <button className="flex items-center gap-2 border border-white text-white px-6 py-3 rounded-full text-sm hover:bg-white hover:text-black transition-all duration-300">
                     Get Support
                   </button>
                 </Link>
@@ -358,7 +366,7 @@ export default function HeroSection() {
                 ease: [0.25, 0.46, 0.45, 0.94],
               }}
             >
-              <a
+              {/* <a
                 href="/get-started"
                 className="bg-white text-black px-8 py-3 rounded-full text-sm font-medium hover:bg-gray-200 transition-colors duration-300 flex items-center group"
                 aria-label="Start your digital transformation project with Weularity"
@@ -371,7 +379,7 @@ export default function HeroSection() {
                   →
                 </span>
                 Get Quote
-              </a>
+              </a> */}
             </motion.div>
           </section>
         </div>

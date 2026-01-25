@@ -2,16 +2,21 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { usePathname } from "next/navigation"; // Add this import
+import { ShoppingBag } from "lucide-react";
 import Dropdown from "./Dropdown";
+import CartModal from "./CartModal";
 import Link from "next/link";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isCartOpen, setIsCartOpen] = useState(false);
   const pathname = usePathname(); // Get current pathname
 
   const toggleMenu = () => setIsMenuOpen((prev) => !prev);
   const closeMenu = () => setIsMenuOpen(false);
+  const openCart = () => setIsCartOpen(true);
+  const closeCart = () => setIsCartOpen(false);
 
   // Check if we're on the get-started page
   const isGetStartedPage = pathname === "/get-started";
@@ -25,6 +30,7 @@ const Navbar = () => {
     const handleKeyDown = (e) => {
       if (e.key === "Escape") {
         setIsMenuOpen(false);
+        setIsCartOpen(false);
       }
     };
     document.addEventListener("keydown", handleKeyDown);
@@ -84,6 +90,19 @@ const Navbar = () => {
               </Link>
             )}
 
+            {/* Cart Icon */}
+            <motion.button
+              onClick={openCart}
+              className="relative w-10 h-10 rounded-full bg-[#151517] text-white flex items-center justify-center hover:bg-neutral-900 transition-all duration-300 relative z-[61]"
+              whileHover={{ scale: 1.1 }}
+              whileTap={{ scale: 0.9 }}
+            >
+              <ShoppingBag size={18} />
+              <span className="absolute -top-1 -right-1 w-4 h-4 text-[10px] bg-white text-[#151517] rounded-full flex items-center justify-center font-semibold">
+                0
+              </span>
+            </motion.button>
+
             <button
               onClick={toggleMenu}
               className="flex items-center w-[130px] gap-3 bg-[#151517] text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-neutral-900 transition-all duration-300 relative z-[61]"
@@ -105,6 +124,19 @@ const Navbar = () => {
               </Link>
             )}
 
+            {/* Cart Icon - Mobile */}
+            <motion.button
+              onClick={openCart}
+              className="relative w-11 h-11 rounded-full bg-[#151517] text-white flex items-center justify-center hover:bg-neutral-900 transition-all duration-300 relative z-[61]"
+              whileHover={{ scale: 1.1 }}
+              whileTap={{ scale: 0.9 }}
+            >
+              <ShoppingBag size={18} />
+              <span className="absolute -top-1 -right-1 w-4 h-4 text-[10px] bg-white text-[#151517] rounded-full flex items-center justify-center font-semibold">
+                0
+              </span>
+            </motion.button>
+
             <button
               onClick={toggleMenu}
               className="flex items-center justify-center w-11 h-11 bg-[#151517] text-white rounded-full hover:bg-neutral-900 transition-all duration-300 relative z-[61]"
@@ -125,6 +157,9 @@ const Navbar = () => {
           onClick={closeMenu}
         ></div>
       )}
+
+      {/* Cart Modal */}
+      <CartModal isOpen={isCartOpen} onClose={closeCart} />
     </>
   );
 };
