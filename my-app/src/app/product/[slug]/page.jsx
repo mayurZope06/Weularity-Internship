@@ -1,224 +1,174 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import Image from "next/image";
+import Link from "next/link";
 import { useParams } from "next/navigation";
-import { motion } from "framer-motion";
+import { useMemo, useState } from "react";
 import { products } from "../data/productData";
+
+function formatUsd(value) {
+  const n = Number(value);
+  if (Number.isNaN(n)) return String(value);
+  return `$ ${n.toFixed(2)} USD`;
+}
+
+function kindDisplay(kind) {
+  if (!kind) return "";
+  return kind.charAt(0).toUpperCase() + kind.slice(1).toLowerCase();
+}
 
 export default function ProductPage() {
   const params = useParams();
-  const [product, setProduct] = useState(null);
+  const slug = params?.slug;
 
-  useEffect(() => {
-    const foundProduct = products.find((p) => p.slug === params.slug);
-    setProduct(foundProduct);
-  }, [params.slug]);
+  const product = useMemo(
+    () => products.find((p) => p.slug === slug),
+    [slug]
+  );
 
-  // Animation variants
-  const containerVariants = {
-    hidden: { opacity: 0 },
-    visible: {
-      opacity: 1,
-      transition: {
-        staggerChildren: 0.2,
-        delayChildren: 0.1,
-      },
-    },
-  };
-
-  const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
-    visible: {
-      opacity: 1,
-      y: 0,
-      transition: {
-        duration: 0.6,
-        ease: "easeOut",
-      },
-    },
-  };
-
-  const imageVariants = {
-    hidden: { opacity: 0, scale: 0.8, rotate: -5 },
-    visible: {
-      opacity: 1,
-      scale: 1,
-      rotate: 0,
-      transition: {
-        duration: 0.8,
-        ease: "easeOut",
-      },
-    },
-    hover: {
-      scale: 1.05,
-      transition: {
-        duration: 0.3,
-        ease: "easeInOut",
-      },
-    },
-  };
-
-  const titleVariants = {
-    hidden: { opacity: 0, x: -50 },
-    visible: {
-      opacity: 1,
-      x: 0,
-      transition: {
-        duration: 0.7,
-        ease: "easeOut",
-      },
-    },
-  };
-
-  const buttonVariants = {
-    rest: { scale: 1 },
-    hover: {
-      scale: 1.05,
-      backgroundColor: "#8b6f4f",
-      transition: {
-        duration: 0.2,
-        ease: "easeInOut",
-      },
-    },
-    tap: { scale: 0.95 },
-  };
+  const [qty, setQty] = useState(1);
 
   if (!product) {
     return (
-      <div className="bg-[#f4ede7] min-h-screen flex items-center justify-center">
-        <div className="text-center">
-          <h1 className="text-3xl font-serif text-[#6b4f3a] mb-4">
+      <main
+        className="min-h-screen text-white flex items-center justify-center px-6"
+        style={{ background: "radial-gradient(circle at top, #4a4a48, #2f2e2c)" }}
+      >
+        <div className="text-center max-w-md">
+          <h1 className="text-3xl font-extrabold tracking-widest uppercase">
             Product not found
           </h1>
-          <p className="text-[#3b2a1a]">The product you're looking for doesn't exist.</p>
+          <p className="mt-3 text-white/70">
+            The product you&apos;re looking for doesn&apos;t exist.
+          </p>
+          <Link
+            href="/"
+            className="inline-block mt-8 bg-white text-black px-6 py-3 font-bold tracking-[0.2em] uppercase"
+          >
+            Back home
+          </Link>
         </div>
-      </div>
+      </main>
     );
   }
 
+  const title = String(product.title || "").toUpperCase();
+  const isKetoTitle = title.startsWith("KETO ");
+  const titleLine1 = isKetoTitle ? "KETO" : title.split(" ")[0] || title;
+  const titleLine2 = isKetoTitle ? title.replace(/^KETO\s+/, "") : title;
+
   return (
-    <div className="bg-[#f4ede7] min-h-screen text-[#3b2a1a]">
-      {/* Navbar */}
-      {/* <nav className="h-20 bg-[#f6efe9] flex items-center justify-center">
-        <h1 className="text-3xl font-serif tracking-wide text-[#3b2a1a]">
-          CARESKIN
-        </h1>
-      </nav> */}
+    <main
+      className="min-h-screen text-white"
+      style={{ background: "radial-gradient(circle at top, #4a4a48, #2f2e2c)" }}
+    >
+      {/* NAVBAR */}
+      <nav className="fixed top-0 left-0 w-full h-[80px] px-6 md:px-16 flex items-center justify-between bg-transparent z-50">
+        <Link href="/" className="text-2xl font-bold tracking-widest text-white">
+          KETO
+        </Link>
 
-      {/* Main Section */}
-      <motion.div
-        className="px-24 py-20 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center"
-        variants={containerVariants}
-        initial="hidden"
-        animate="visible"
-      >
-        {/* LEFT SIDE */}
-        <motion.div variants={containerVariants}>
-          <motion.h1
-            className="text-[64px] leading-tight font-serif text-[#6b4f3a]"
-            variants={titleVariants}
-          >
-            {product.title}
-          </motion.h1>
+        <div className="flex items-center gap-6">
+          <span className="text-sm tracking-wider text-white">CART 0</span>
+          <div className="flex flex-col gap-[6px] cursor-pointer">
+            <span className="w-6 h-[2px] bg-white"></span>
+            <span className="w-6 h-[2px] bg-white"></span>
+          </div>
+        </div>
+      </nav>
 
-          <motion.div
-            className="mt-6 text-2xl text-[#3b2a1a]"
-            variants={itemVariants}
-          >
-            <span className="font-semibold">$ {product.price}.00 USD</span>
-            <motion.span
-              className="line-through ml-4 text-[#7a5a44]"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              transition={{ delay: 0.5, duration: 0.5 }}
-            >
-              $ {product.oldPrice}.00 USD
-            </motion.span>
-          </motion.div>
+      {/* CONTENT */}
+      <section className="px-6 md:px-16 pt-[110px] pb-16">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 xl:gap-16 items-center">
+          {/* LEFT: PRODUCT IMAGE CARD */}
+          <div className="w-full max-w-[720px] mx-auto lg:mx-0">
+            <div className="relative bg-[#2b2a28]/70 rounded-lg overflow-hidden p-8 sm:p-10 md:p-12">
+              <div className="relative aspect-square w-full">
+                <Image
+                  src={product.image}
+                  alt={product.title}
+                  fill
+                  priority
+                  sizes="(max-width: 1024px) 92vw, 46vw"
+                  className="object-contain"
+                />
+              </div>
 
-          <motion.p
-            className="mt-6 max-w-xl leading-relaxed text-[#3b2a1a]"
-            variants={itemVariants}
-          >
-            {product.description}
-          </motion.p>
+              {/* bottom-left label (like the screenshot) */}
+              <div className="absolute left-8 sm:left-10 bottom-8 sm:bottom-10">
+                <div className="text-2xl sm:text-3xl font-extrabold tracking-widest">
+                  KETO
+                </div>
+                <div className="text-2xl sm:text-3xl font-serif italic text-white/70 -mt-1">
+                  {kindDisplay(product.kind)}
+                </div>
+              </div>
+            </div>
+          </div>
 
-          {/* Quantity + Button */}
-          <motion.div
-            className="mt-10 flex items-center border border-[#6b4f3a] rounded-xl overflow-hidden max-w-md text-[#3b2a1a]"
-            variants={itemVariants}
-          >
-            <span className="px-6">Quantity</span>
+          {/* RIGHT: DETAILS */}
+          <div className="w-full max-w-[760px] mx-auto lg:mx-0">
+            <div className="uppercase font-extrabold leading-[0.92] tracking-tight">
+              <div className="text-[44px] sm:text-[56px] md:text-[72px]">
+                {titleLine1}
+              </div>
+              <div className="text-[52px] sm:text-[64px] md:text-[84px]">
+                {titleLine2}
+              </div>
+            </div>
 
-            <motion.input
-              type="number"
-              defaultValue={1}
-              className="w-16 text-center outline-none bg-transparent text-[#3b2a1a]"
-              whileFocus={{ scale: 1.05 }}
-              transition={{ duration: 0.2 }}
-            />
+            <div className="mt-10 text-xl font-extrabold tracking-wider uppercase">
+              {product.kind}
+            </div>
 
-            <motion.button
-              className="ml-auto bg-[#6b4f3a] text-white px-10 py-4 text-lg"
-              variants={buttonVariants}
-              initial="rest"
-              whileHover="hover"
-              whileTap="tap"
-            >
-              Add to Cart
-            </motion.button>
-          </motion.div>
+            <div className="mt-4 flex items-center gap-5">
+              <div className="text-2xl sm:text-3xl font-semibold line-through text-white/70">
+                {formatUsd(product.oldPrice)}
+              </div>
+              <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-full border-2 border-white/80 flex items-center justify-center font-extrabold text-lg">
+                %
+              </div>
+            </div>
 
-          {/* Description Bar */}
-          <motion.div
-            className="mt-16 border-t border-[#6b4f3a] pt-6 flex justify-between items-center text-lg text-[#3b2a1a] cursor-pointer"
-            variants={itemVariants}
-            whileHover="hover"
-            initial="rest"
-          >
-            <span>Description</span>
-            <motion.span
-              className="text-2xl"
-              whileHover={{ rotate: 90 }}
-              transition={{ duration: 0.3 }}
-            >
-              +
-            </motion.span>
-          </motion.div>
+            <div className="mt-2 text-3xl sm:text-4xl font-extrabold tracking-wide">
+              {formatUsd(product.price)}
+            </div>
 
-          {/* Information Bar */}
-          <motion.div
-            className="mt-6 border-t border-[#6b4f3a] pt-6 flex justify-between items-center text-lg text-[#3b2a1a] cursor-pointer"
-            variants={itemVariants}
-            whileHover="hover"
-            initial="rest"
-          >
-            <span>Information</span>
-            <motion.span
-              className="text-2xl"
-              whileHover={{ rotate: 90 }}
-              transition={{ duration: 0.3 }}
-            >
-              +
-            </motion.span>
-          </motion.div>
-        </motion.div>
+            <p className="mt-6 text-white/75 max-w-[560px] leading-relaxed">
+              {product.description}
+            </p>
 
-        {/* RIGHT SIDE IMAGE */}
-        <motion.div
-          className="bg-white rounded-3xl p-12 flex justify-center"
-          variants={imageVariants}
-          whileHover="hover"
-        >
-          <motion.img
-            src={product.image}
-            alt={product.title}
-            className="h-[480px] object-contain"
-            whileHover={{ scale: 1.05 }}
-            transition={{ duration: 0.3 }}
-          />
-        </motion.div>
-      </motion.div>
-    </div>
+            <div className="mt-12">
+              <div className="text-sm font-extrabold tracking-[0.25em] uppercase">
+                Quantity
+              </div>
+
+              <div className="mt-3 flex items-center gap-10">
+                <input
+                  type="number"
+                  min={1}
+                  value={qty}
+                  onChange={(e) => {
+                    const next = Number(e.target.value);
+                    setQty(Number.isFinite(next) && next > 0 ? next : 1);
+                  }}
+                  className="w-[180px] h-[54px] bg-transparent border border-white/45 text-white px-5 text-lg outline-none"
+                />
+
+                {/* small circle accent */}
+                <div className="w-[14px] h-[14px] border-2 border-white rounded-full opacity-80" />
+              </div>
+
+              <button
+                type="button"
+                className="mt-8 w-full sm:w-[360px] h-[54px] bg-white text-black font-extrabold tracking-[0.18em] uppercase hover:opacity-90 transition-opacity"
+              >
+                Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   );
 }

@@ -1,112 +1,167 @@
 "use client";
-
-import { useState, useEffect } from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { Search, ShoppingBag } from "lucide-react";
-import { motion } from "framer-motion";
-import { products } from "./product/data/productData";
-import CartModal from "../components/CartModal";
 
-export default function Page() {
-  const [isCartOpen, setIsCartOpen] = useState(false);
-
-  const openCart = () => setIsCartOpen(true);
-  const closeCart = () => setIsCartOpen(false);
-
-  useEffect(() => {
-    const handleKeyDown = (e) => {
-      if (e.key === "Escape") {
-        setIsCartOpen(false);
-      }
-    };
-    document.addEventListener("keydown", handleKeyDown);
-    return () => {
-      document.removeEventListener("keydown", handleKeyDown);
-    };
-  }, []);
-
+export default function Home() {
   return (
-    <div className="bg-[#F1EBE7] min-h-screen">
-      {/* Navbar */}
-      <nav className="h-20 bg-[#f6efe9] flex items-center justify-between px-16">
-        <div className="text-black text-3xl font-serif">CARESKIN</div>
+    <main className="min-h-screen text-white">
+      {/* TOP SECTION (Hero + Products Gradient) */}
+      <div
+        style={{
+          background: "radial-gradient(circle at top, #4a4a48, #2f2e2c)",
+        }}
+      >
+        {/* NAVBAR */}
+        <nav className="fixed top-0 left-0 w-full h-[80px] px-6 md:px-16 flex items-center justify-between bg-transparent z-50">
+          <div className="flex items-center gap-5">
+            <h1 className="text-2xl font-bold tracking-widest text-white">
+              KETO
+            </h1>
+          </div>
 
-        <div className="flex items-center gap-4">
-          <button className="w-10 h-10 rounded-full bg-[#6b4f3a] flex items-center justify-center text-white">
-            <Search size={18} />
-          </button>
-
-          <motion.button
-            onClick={openCart}
-            className="relative w-10 h-10 rounded-full bg-[#6b4f3a] flex items-center justify-center text-white"
-            whileHover={{ scale: 1.1 }}
-            whileTap={{ scale: 0.9 }}
-          >
-            <ShoppingBag size={18} />
-            <span className="absolute -top-1 -right-1 w-4 h-4 text-[10px] bg-white text-[#6b4f3a] rounded-full flex items-center justify-center font-semibold">
-              0
-            </span>
-          </motion.button>
-        </div>
-      </nav>
-
-      {/* Hero */}
-      <section className="relative w-full h-[420px]">
-        <img
-          src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=2070&auto=format&fit=crop"
-          alt="Skincare hero"
-          className="w-full h-full object-cover"
-        />
-      </section>
-
-      {/* Products Section */}
-      <section className="px-16 py-20 ">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-          {products.map((product) => (
-            <div
-              key={product.slug}
-              className="group relative bg-white rounded-2xl p-8 pb-24 text-center overflow-hidden"
-            >
-              <img
-                src={product.image}
-                alt={product.title}
-                className="mx-auto h-48 object-contain"
-              />
-
-              <div className="mt-6 text-[#6b4f3a]">
-                <p className="text-sm">
-                  $ {product.price}.00 USD
-                  <span className="line-through ml-2 opacity-60">
-                    $ {product.oldPrice}.00 USD
-                  </span>
-                </p>
-                <h3 className="mt-3 text-lg leading-snug">{product.title}</h3>
-              </div>
-
-              {/* Hover Button */}
-              <div className="absolute bottom-6 left-1/2 -translate-x-1/2 opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300">
-                <Link href={`/product/${product.slug}`}>
-                  <button className="bg-[#f6efe9] text-[#6b4f3a] px-10 py-3 rounded-md font-serif hover:bg-[#695240] hover:text-[#f6efe9]">
-                    Shop now
-                  </button>
-                </Link>
-              </div>
+          <div className="flex items-center gap-6">
+            <span className="text-sm tracking-wider text-white">CART 0</span>
+            <div className="flex flex-col gap-[6px] cursor-pointer">
+              <span className="w-6 h-[2px] bg-white"></span>
+              <span className="w-6 h-[2px] bg-white"></span>
             </div>
-          ))}
-        </div>
-      </section>
+          </div>
+        </nav>
 
-      {/* Footer */}
-      <footer className="bg-[#c2a283] text-white">
-        <div className="px-16 py-10">
-          <p className="text-sm tracking-wide">
-            Designed by <span className="underline">Weularity</span>
-          </p>
-        </div>
+        {/* HERO */}
+        <section className="w-full py-12 md:py-20 pt-[100px] min-h-[60vh]">
+          <div className="relative w-full h-full flex justify-center items-center">
+            <Image
+              src="/hero.png"
+              alt="Hero"
+              width={1920}
+              height={1080}
+              className="w-full h-auto object-contain"
+              priority
+            />
+          </div>
+        </section>
+
+        {/* TITLE */}
+        <section className="w-full flex justify-center items-center pb-16">
+          {" "}
+          <h2 className="text-[32px] sm:text-[48px] md:text-[64px] font-bold tracking-[0.4em] text-transparent stroke-text">
+            {" "}
+            BOX&nbsp;FRUIT&nbsp;MIX&nbsp;SNACK{" "}
+          </h2>{" "}
+        </section>
+
+        {/* PRODUCTS */}
+        <section className="px-6 md:px-20 pb-24">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <Product
+              slug="keto-strawberries"
+              img="/p1.png"
+              title="KETO STRAWBERRIES"
+              type="Keto Fruit"
+              price="$25.00 USD"
+            />
+            <Product
+              slug="keto-salad"
+              img="/p2.png"
+              title="KETO SALAD"
+              type="Keto Mix"
+              price="$25.00 USD"
+            />
+            <Product
+              slug="keto-snack-blueberries"
+              img="/p3.png"
+              title="KETO SNACK BLUEBERRIES"
+              type="Keto Snack"
+              price="$20.00 USD"
+            />
+            <Product
+              slug="keto-snack-citrus-fruits"
+              img="/p4.png"
+              title="KETO SNACK CITRUS FRUITS"
+              type="Keto Snack"
+              price="$35.00 USD"
+            />
+            <Product
+              slug="keto-cherries"
+              img="/p5.png"
+              title="KETO CHERRIES"
+              type="Keto Fruit"
+              price="$25.00 USD"
+            />
+            <Product
+              slug="keto-egg-mix"
+              img="/p6.png"
+              title="KETO EGG MIX"
+              type="Keto Mix"
+              price="$30.00 USD"
+            />
+            <Product
+              slug="keto-box"
+              img="/p7.png"
+              title="KETO BOX"
+              type="Keto Box"
+              price="$35.00 USD"
+            />
+            <Product
+              slug="keto-tropical-mix"
+              img="/p8.png"
+              title="KETO TROPICAL MIX"
+              type="Keto Fruit"
+              price="$20.00 USD"
+            />
+            <Product
+              slug="keto-snack-strawberries"
+              img="/p9.png"
+              title="KETO SNACK STRAWBERRIES"
+              type="Keto Snack"
+              price="$37.00 USD"
+            />
+          </div>
+        </section>
+      </div>
+
+      {/* FOOTER (Bottom Gradient, NO LINE) */}
+      <footer
+        className="w-full py-10 text-center text-sm text-gray-300"
+        style={{ background: "#363636" }}
+      >
+        Created by <span className="text-white font-semibold">Weularity</span>
       </footer>
 
-      {/* Cart Modal */}
-      <CartModal isOpen={isCartOpen} onClose={closeCart} />
+      {/* Stroke text */}
+      <style jsx global>{`
+        .stroke-text {
+          -webkit-text-stroke: 1px white;
+          color: transparent;
+        }
+      `}</style>
+    </main>
+  );
+}
+
+/* Product Card */
+function Product({ slug, img, title, type, price }) {
+  return (
+    <div>
+      <Link href={`/product/${slug}`} className="block">
+        <div className="bg-[#2b2a28] p-10 rounded-lg flex justify-center">
+          <Image
+            src={img}
+            alt={title}
+            width={250}
+            height={250}
+            className="object-contain"
+          />
+        </div>
+      </Link>
+      <div className="mt-6 flex justify-between items-start">
+        <div>
+          <h3 className="font-bold text-xl text-white">{title}</h3>
+          <p className="text-gray-400 mt-1">{type}</p>
+        </div>
+        <span className="text-white">{price}</span>
+      </div>
     </div>
   );
 }
