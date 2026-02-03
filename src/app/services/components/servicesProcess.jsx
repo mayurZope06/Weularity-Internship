@@ -4,34 +4,36 @@ import { Monitor, Lightbulb, Layout, Briefcase } from "lucide-react";
 
 const steps = [
   {
-    icon: <Monitor size={40} strokeWidth={1} />,
-    step: "Step -01",
-    title: "Analysis to drive insights",
-    description:
-      "We dive deep into data to uncover patterns, trends, opportunities, every decision is backed by strategic insights.",
-  },
-  {
     icon: <Lightbulb size={40} strokeWidth={1} />,
-    step: "Step -02",
-    title: "Validation for reliable results",
+    step: "Step -01",
+    title: "Discovery Call",
     description:
-      "Thorough testing ensures every solution performs with accuracy and consistency. We don’t guess — we prove, refine.",
+      "We start with a focused discovery call to understand your business goals, target audience, and project requirements. This allows us to create a clear strategy before moving forward.",
   },
   {
     icon: <Layout size={40} strokeWidth={1} />,
-    step: "Step -03",
-    title: "Engaging User Interface Designs",
+    step: "Step -02",
+    title: "Design",
     description:
-      "Our interfaces are built to delight, guide, and convert effortlessly, visually appealing and intuitively crafted for every user.",
+      "Our designers create visually engaging and user-friendly interfaces tailored to your brand. Every design decision is made to enhance usability and leave a strong first impression.",
+  },
+  {
+    icon: <Monitor size={40} strokeWidth={1} />,
+    step: "Step -03",
+    title: "Development",
+    description:
+      "We build your product using modern, reliable technologies to ensure performance, scalability, and security. Clean code and functionality are our top priorities.",
   },
   {
     icon: <Briefcase size={40} strokeWidth={1} />,
     step: "Step -04",
-    title: "Reality with Expert Implementation",
+    title: "Deploy & Host",
     description:
-      "From concept to execution, we bring ideas to life with precision. Our hands-on expertise ensures seamless, real-world implementation.",
+      "After thorough testing, we deploy your project and set up hosting for a smooth launch. We make sure everything runs flawlessly in real-world conditions.",
   },
 ];
+
+
 
 const riseUpVariant = {
   hidden: { opacity: 0, y: 40 },

@@ -1,73 +1,5 @@
 // src/data/projectData.js
 export const projects = [
-  //rhidyagupta
-  {
-    id: "rhidya-gupta",
-    title: "Rhidya Gupta",
-    subtitle:
-      "A creative portfolio highlighting strategy-driven social media and digital storytelling.",
-    category: "Web Development",
-    year: "2025",
-    client: "Rhidya Gupta",
-    duration: "1 month",
-    services: ["Web Development", "UI/UX Design", "Personal Portfolio"],
-    featured: true,
-
-    images: {
-      hero: "images/rhidya1.avif",
-      gallery: [
-        "images/rdhiya1010.png",
-        "images/rdhiya2.avif",
-        "images/rhidya-3.webp",
-      ],
-      before: "images/rhidya-before.webp",
-      after: "images/rhidya-after.webp",
-    },
-
-    caseStudy: {
-      overview: {
-        heading: "The Vision",
-        content:
-          "Rhidya Gupta — a social media strategist and creative lead — needed a portfolio that communicated clarity, credibility, and creativity. The vision was to design a digital space that reflects her strategic mindset, content sensibility, and brand storytelling skills. The portfolio was meant to feel confident yet approachable, appealing to agencies, founders, and brands alike.",
-      },
-
-      challenge: {
-        heading: "The Challenge",
-        content:
-          "The key challenge was translating social media work — which is often dynamic and platform-dependent — into a structured, timeless portfolio format. The website needed to present campaigns, visuals, and strategy in a way that felt cohesive and professional without losing the energy of the content itself.",
-      },
-
-      review: {
-        heading: "Client Reflection",
-        content:
-          "The website perfectly captures my work and personality. It’s clean, strategic, and visually aligned with how I approach content and branding. The experience feels effortless yet impactful.",
-        author: "Rhidya Gupta",
-        position: "Social Media Strategist & Creative Lead",
-        img: "/images/rdhiya1010.png",
-      },
-
-      solution: {
-        heading: "Our Approach",
-        content:
-          "We designed a clean, content-forward layout with clear hierarchy and storytelling flow. Each section highlights strategy, execution, and results, allowing visitors to quickly understand the value behind the visuals. Subtle motion enhances engagement while keeping the focus on clarity and professionalism.",
-      },
-    },
-
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
-
-    links: {
-      live: "https://www.rhidyagupta.in",
-    },
-
-    seo: {
-      metaTitle:
-        "Rhidya Gupta Portfolio - Social Media Strategist & Creative Lead",
-      metaDescription:
-        "A personal portfolio for Rhidya Gupta showcasing strategy-led social media work, content design, and digital storytelling through a clean, modern web experience.",
-      ogImage: "images/rhidya-og.webp",
-    },
-  },
-
   //jhanvigupta
   {
     id: "jhanvi-gupta",
@@ -697,7 +629,7 @@ export const projects = [
     subtitle:
       "A bold personal portfolio showcasing digital craftsmanship, motion, and modern web experiences.",
     category: "Web Development",
-    year: "2025",
+    year: "2026",
     client: "Jai Thakur",
     duration: "1 month",
     services: ["Web Development", "UI/UX Design", "Personal Branding"],
@@ -887,7 +819,7 @@ export const projects = [
     subtitle:
       "A refined portfolio showcasing architecture, design sensibility, and spatial storytelling.",
     category: "Web Development",
-    year: "2025",
+    year: "2026",
     client: "Gayatri Deshpande",
     duration: "1 month",
     services: ["Web Development", "UI/UX Design", "Portfolio Experience"],
@@ -1142,6 +1074,74 @@ export const projects = [
     },
   },
 
+  //rhidyagupta
+  {
+    id: "rhidya-gupta",
+    title: "Rhidya Gupta",
+    subtitle:
+      "A creative portfolio highlighting strategy-driven social media and digital storytelling.",
+    category: "Web Development",
+    year: "2026",
+    client: "Rhidya Gupta",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Personal Portfolio"],
+    featured: true,
+
+    images: {
+      hero: "images/rhidya1.avif",
+      gallery: [
+        "images/rdhiya1010.png",
+        "images/rdhiya2.avif",
+        "images/rhidya-3.webp",
+      ],
+      before: "images/rhidya-before.webp",
+      after: "images/rhidya-after.webp",
+    },
+
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Rhidya Gupta — a social media strategist and creative lead — needed a portfolio that communicated clarity, credibility, and creativity. The vision was to design a digital space that reflects her strategic mindset, content sensibility, and brand storytelling skills. The portfolio was meant to feel confident yet approachable, appealing to agencies, founders, and brands alike.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "The key challenge was translating social media work — which is often dynamic and platform-dependent — into a structured, timeless portfolio format. The website needed to present campaigns, visuals, and strategy in a way that felt cohesive and professional without losing the energy of the content itself.",
+      },
+
+      review: {
+        heading: "Client Reflection",
+        content:
+          "The website perfectly captures my work and personality. It’s clean, strategic, and visually aligned with how I approach content and branding. The experience feels effortless yet impactful.",
+        author: "Rhidya Gupta",
+        position: "Social Media Strategist & Creative Lead",
+        img: "/images/rdhiya1010.png",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "We designed a clean, content-forward layout with clear hierarchy and storytelling flow. Each section highlights strategy, execution, and results, allowing visitors to quickly understand the value behind the visuals. Subtle motion enhances engagement while keeping the focus on clarity and professionalism.",
+      },
+    },
+
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    links: {
+      live: "https://www.rhidyagupta.in",
+    },
+
+    seo: {
+      metaTitle:
+        "Rhidya Gupta Portfolio - Social Media Strategist & Creative Lead",
+      metaDescription:
+        "A personal portfolio for Rhidya Gupta showcasing strategy-led social media work, content design, and digital storytelling through a clean, modern web experience.",
+      ogImage: "images/rhidya-og.webp",
+    },
+  },
+
   //denta
   {
     id: "denta-dental-clinic",
@@ -1149,7 +1149,7 @@ export const projects = [
     subtitle:
       "A modern dental clinic website designed to build trust, clarity, and patient confidence.",
     category: "Web Development",
-    year: "2025",
+    year: "2026",
     client: "Denta Dental Clinic",
     duration: "1 month",
     services: ["Web Development", "UI/UX Design", "Healthcare Branding"],
@@ -1216,6 +1216,75 @@ export const projects = [
         "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1600&q=80",
     },
   },
+
+  //furnit
+  {
+    id: "furnit-furniture-brand",
+    title: "Furnit",
+    subtitle:
+      "A refined digital experience for a contemporary furniture and interiors brand.",
+    category: "Web Development",
+    year: "2026",
+    client: "Furnit",
+    duration: "1 month",
+    services: ["Web Development", "UI/UX Design", "Brand Experience"],
+    featured: true,
+
+    // Images
+    images: {
+      hero: "images/furnit.avif",
+      gallery: ["images/furnitG.avif", "images/furnitG1.avif", ""],
+      before: "",
+      after: "",
+    },
+
+    // Case Study Content Sections
+    caseStudy: {
+      overview: {
+        heading: "The Vision",
+        content:
+          "Furnit is a modern furniture brand rooted in craftsmanship, functionality, and timeless aesthetics. The vision for the website was to create a digital showroom — a space where users can experience the brand’s design philosophy before experiencing the furniture itself. The website needed to feel premium yet warm, minimal yet expressive, allowing products to shine while reinforcing Furnit’s identity as a thoughtful interiors brand.",
+      },
+
+      challenge: {
+        heading: "The Challenge",
+        content:
+          "Furniture websites often struggle with visual overload or catalog-style layouts that lack emotion. The challenge was to design a platform that feels aspirational while remaining easy to navigate. High-resolution visuals, performance optimization, and a seamless browsing experience had to coexist without slowing down the site or distracting users from the products.",
+      },
+
+      review: {
+        heading: "Client Reflection",
+        content:
+          "The website captures our brand beautifully. It feels elegant, calm, and premium — exactly how we want customers to perceive Furnit. The layout, visuals, and overall flow present our products with clarity and sophistication.",
+        author: "Furnit Design Team",
+        position: "Brand & Interiors",
+      },
+
+      solution: {
+        heading: "Our Approach",
+        content:
+          "We designed a clean, grid-based layout that prioritizes imagery, spacing, and material textures. Large visuals, subtle animations, and soft transitions help create an immersive browsing experience. Built with Next.js and Tailwind CSS, the website delivers high performance while maintaining a luxurious feel — resulting in a digital presence that complements Furnit’s physical products.",
+      },
+    },
+
+    // Technical details
+    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Vercel"],
+
+    // Links
+    links: {
+      live: "https://furnit-silk.vercel.app/",
+    },
+
+    // SEO
+    seo: {
+      metaTitle:
+        "Furnit Furniture Website - Contemporary Interiors Experience by Weularity",
+      metaDescription:
+        "Weularity designed a premium furniture brand website for Furnit, combining minimal design, immersive visuals, and modern web technology to create a refined digital showroom.",
+      ogImage: "/images/furnit.avif",
+    },
+  },
+
   // -----
 
   //gmdigital

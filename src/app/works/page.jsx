@@ -6,6 +6,8 @@ import ImageCard from "@/components/ImageCard";
 import { projects } from "./data/projectData";
 
 export default function WorkPage() {
+  const [visibleCount, setVisibleCount] = useState(6);
+
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [filteredProjects, setFilteredProjects] = useState([]);
   const [windowWidth, setWindowWidth] = useState(0);
@@ -48,18 +50,21 @@ export default function WorkPage() {
   }));
 
   useEffect(() => {
+    let result = [];
+
     if (selectedCategory === "All") {
-      setFilteredProjects(transformedProjects);
+      result = transformedProjects;
     } else {
-      setFilteredProjects(
-        transformedProjects.filter(
-          (project) =>
-            project.categories.includes(selectedCategory) ||
-            projects.find((p) => p.id === project.id)?.category ===
-              selectedCategory
-        )
+      result = transformedProjects.filter(
+        (project) =>
+          project.categories.includes(selectedCategory) ||
+          projects.find((p) => p.id === project.id)?.category ===
+            selectedCategory,
       );
     }
+
+    setFilteredProjects(result);
+    setVisibleCount(6); 
   }, [selectedCategory]);
 
   return (
@@ -135,7 +140,7 @@ export default function WorkPage() {
 
           {/* Masonry Grid Layout - Projects align properly */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 md:gap-y-8">
-            {filteredProjects.map((project, index) => (
+            {filteredProjects.slice(0, visibleCount).map((project) => (
               <div key={project.id} className="w-full">
                 {/* Your existing ImageCard component */}
                 <ImageCard p={project} size={cardSize} />
@@ -144,9 +149,12 @@ export default function WorkPage() {
           </div>
 
           {/* Load More Button */}
-          {filteredProjects.length > 8 && (
+          {visibleCount < filteredProjects.length && (
             <div className="text-center mt-16">
-              <button className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded-full hover:bg-white/20 transition-all duration-300 font-medium">
+              <button
+                onClick={() => setVisibleCount(filteredProjects.length)}
+                className="inline-flex items-center gap-3 bg-white/10 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded-full hover:bg-white/20 transition-all duration-300 font-medium"
+              >
                 <span>Load More Projects</span>
                 <svg
                   className="w-5 h-5"
