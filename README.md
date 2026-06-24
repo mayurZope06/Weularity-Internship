@@ -31,21 +31,27 @@ This website is built using modern web technologies to ensure optimal performanc
 ## 🎨 Services We Offer
 
 ### Web & App Development
+
 Custom development of fast, responsive, and scalable websites and applications tailored to business goals.
 
 ### SaaS Solutions
+
 End-to-end SaaS platform development with cloud integration and scalable architecture.
 
 ### UI/UX Design
+
 Intuitive and visually striking interfaces that enhance user experience across web and mobile platforms.
 
 ### Branding & Identity
+
 Comprehensive brand strategy, logo design, and visual identity development.
 
 ### Digital Marketing & SEO
+
 Strategic digital marketing campaigns, SEO optimization, and social media management.
 
 ### Social Media & Content
+
 Engaging content creation and community management that drives meaningful interactions.
 
 ## 🚀 Getting Started
@@ -156,4 +162,4 @@ Copyright © 2025 Weularity. All rights reserved.
 
 **Built with ❤️ by Weularity Team**
 
-*Empowering businesses to succeed online through customized web development solutions.*
+_Empowering businesses to succeed online through customized web development solutions._
